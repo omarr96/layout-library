@@ -5373,24 +5373,6 @@ window.DESIGNS = {
     },
     {
       "cat": "site-builder",
-      "slug": "references-admin",
-      "title": "References admin (redesign)",
-      "desc": "The AI builder's reference library, redesigned: coverage sidebar per page part, slim add bar, status filter, clean cards with quick approve/avoid, an edit drawer and a bulk bar that only shows when something is ticked.",
-      "tags": [
-        "AI builder",
-        "Admin",
-        "Redesign"
-      ],
-      "date": "2026-11-30",
-      "pages": [
-        {
-          "label": "Admin",
-          "href": "site-builder/references-admin/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "site-builder",
       "slug": "ai-builder",
       "title": "AI Site Builder",
       "desc": "Chat with an agent on the left, edit the live site on the right. Includes shared header and footer edits.",
