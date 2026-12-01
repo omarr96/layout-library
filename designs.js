@@ -5510,6 +5510,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "gallery-studio",
+      "title": "Gallery studio · 27 image galleries",
+      "desc": "All 27 gallery wireframes with real photos: single, 2-, 3- and 4-column grids, big-plus-small layouts, masonry, edge-to-edge tiles and sliders showing one to four photos with arrows, dots, peeking slides and drag-to-scroll. Every photo opens in a full-screen viewer with keyboard and swipe.",
+      "tags": [
+        "Gallery",
+        "Slider"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 27 galleries",
+          "href": "sections/gallery-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
