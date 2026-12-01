@@ -5407,6 +5407,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "team-studio",
+      "title": "Team studio · 20 team sections",
+      "desc": "Twenty team sections with real portraits, one per wireframe: zigzag, 4- and 3-column grids with round or square photos, two carousels, two-column round, landscape and side-by-side cards, and three split layouts — for a school, law firm, agency, startup, clinic, restaurant and more.",
+      "tags": [
+        "Team",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 20 team sections",
+          "href": "sections/team-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
