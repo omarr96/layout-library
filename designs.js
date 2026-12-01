@@ -5544,6 +5544,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "countdown-studio",
+      "title": "Countdown studio · 10 live countdowns",
+      "desc": "Ten live countdown sections: flip-digit app launch with notify form, conference split, flash-sale bar with copyable code, festival over a photo, progress rings, wedding, restaurant opening with menu photos, webinar with add-to-calendar, workshop with seats left and a giant single-number drop.",
+      "tags": [
+        "Countdown",
+        "Events"
+      ],
+      "date": "2026-12-02",
+      "pages": [
+        {
+          "label": "All 10 countdowns",
+          "href": "sections/countdown-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
