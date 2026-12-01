@@ -5424,6 +5424,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "testimonial-studio",
+      "title": "Testimonial studio · 20 sections",
+      "desc": "Twenty testimonial sections with real portraits and made-up client logos, one per wireframe: cards, single big quotes, 2- and 3-column quotes, person-and-logo rows, nine sliders, photo, video and photo-slider splits and a masonry wall.",
+      "tags": [
+        "Testimonials",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 20 testimonials",
+          "href": "sections/testimonial-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
