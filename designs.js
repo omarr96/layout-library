@@ -5285,6 +5285,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "header-studio-2",
+      "title": "Header studio 2 · 6 headers",
+      "desc": "Six headers shown in place: floating rounded bars (SaaS white pill, agency dark glass, beauty cream card), sidebars (interior designer, wine bar) and a see-through bar over a travel hero.",
+      "tags": [
+        "Header",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 6 headers",
+          "href": "sections/header-studio-2/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
