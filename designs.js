@@ -5441,6 +5441,41 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "event-studio",
+      "title": "Event studio · 37 event sections",
+      "desc": "All 37 event wireframes with real photos: event lists with date blocks and working category tabs, webinar lists, event cards with a date badge or date-and-place icons (grids and sliders), webinar cards with speakers, and seven schedule layouts with day tabs.",
+      "tags": [
+        "Events",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 37 event sections",
+          "href": "sections/event-studio/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "event-header-studio",
+      "title": "Event header studio · 11 headers",
+      "desc": "Eleven event page headers with real photos: live countdowns with email forms, meta rows with two buttons, details grids and a registration form beside the event details.",
+      "tags": [
+        "Events",
+        "Hero",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 11 headers",
+          "href": "sections/event-header-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
