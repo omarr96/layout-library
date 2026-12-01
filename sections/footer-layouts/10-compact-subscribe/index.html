@@ -1,0 +1,139 @@
+<!doctype html>
+<!-- Template hint: Footer: logo with an inline row of five page links on the left; a Subscribe label, email field, button and consent line on the right; a rule, then legal links on the left and copyright on the right. Learn: a compact two-zone footer works when the links are few; keep it short and let generous whitespace do the calming. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="template-hint" content="Footer: logo with an inline row of five page links on the left; a Subscribe label, email field, button and consent line on the right; a rule, then legal links on the left and copyright on the right. Learn: a compact two-zone footer works when the links are few; keep it short and let generous whitespace do the calming.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moss footer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --page:#E9EBDF; --bg:#F3F1E8; --ink:#2F3A2E; --muted:#5D685B;
+    --accent:#6E8B65; --accent-dark:#56704E; --accent-2:#D8CDB8; --line:#D3D3C3; --error:#A23A2A;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;background:var(--page);color:var(--ink);font:400 15px/1.6 "Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  footer{background:var(--bg);border-radius:28px 28px 0 0}
+  .wrap{width:100%;max-width:1200px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(16px,4vw,48px) 28px}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;padding-bottom:clamp(40px,5vw,64px);border-bottom:1px solid var(--line)}
+  .logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:400 30px/1 "Fraunces",serif;letter-spacing:-.01em}
+  .logo svg{color:var(--accent);flex:none}
+  .nav ul{display:flex;flex-wrap:wrap;gap:0 28px;list-style:none;margin:22px 0 0;padding:0}
+  .nav a{display:inline-flex;align-items:center;min-height:40px;font-weight:600;text-decoration:none;position:relative}
+  .nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+  .nav a:hover{color:var(--accent-dark)}
+  .nav a:hover::after{transform:scaleX(1)}
+  .sub{width:min(100%,380px);flex:none}
+  .sub h2{margin:0 0 12px;font:500 17px/1.3 "Fraunces",serif}
+  .row{display:flex;gap:8px}
+  .row input{flex:1;min-width:0;height:48px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:#FBFAF5;color:var(--ink);font:inherit}
+  .row input::placeholder{color:#8B9387}
+  .row input:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .row input[aria-invalid="true"]{border-color:var(--error)}
+  .row button{height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--accent);color:#fff;font:600 15px/1 "Nunito Sans",sans-serif;cursor:pointer;transition:background .2s}
+  .row button:hover{background:var(--accent-dark)}
+  .msg{margin:8px 0 0;font-size:14px;color:var(--error)}
+  .msg:empty{margin:0}
+  .msg.ok{color:var(--ink);background:#E3E8D8;padding:12px 18px;border-radius:16px;font-weight:600}
+  .consent{margin:12px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+  .consent a{text-underline-offset:3px}
+  .consent a:hover{color:var(--accent-dark)}
+  .bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 24px;padding-top:16px;font-size:14px;color:var(--muted)}
+  .bottom p{margin:0}
+  .legal{display:flex;flex-wrap:wrap;gap:0 22px;list-style:none;margin:0;padding:0}
+  .legal a{display:inline-flex;align-items:center;min-height:40px;text-underline-offset:4px;text-decoration-color:var(--accent-2)}
+  .legal a:hover{color:var(--accent-dark);text-decoration-color:var(--accent)}
+  @media (max-width:900px){
+    .top{flex-direction:column;gap:36px}
+    .sub{width:min(100%,460px)}
+  }
+  @media (max-width:600px){
+    footer{border-radius:22px 22px 0 0}
+    .nav ul{gap:0 20px}
+    .row{flex-direction:column}
+    .row input{flex:none;width:100%}
+    .row button{width:100%}
+    .bottom{flex-direction:column;align-items:flex-start}
+  }
+</style>
+</head>
+<body>
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="logo" href="#" aria-label="Moss yoga studio home">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 22c4 0 6-3 6-7 0 4 2 7 6 7s6-3 6-7c0 4 2 7 6 7"/><circle cx="16" cy="8" r="3"/></svg>
+          moss
+        </a>
+        <nav class="nav" aria-label="Footer">
+          <ul>
+            <li><a href="#">Classes</a></li>
+            <li><a href="#">Timetable</a></li>
+            <li><a href="#">Teachers</a></li>
+            <li><a href="#">Retreats</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="sub">
+        <h2 id="f-sub">Subscribe</h2>
+        <form class="nl" novalidate aria-labelledby="f-sub">
+          <label class="sr-only" for="nl-email">Email address</label>
+          <div class="row">
+            <input id="nl-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" aria-describedby="nl-msg">
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="msg" id="nl-msg" aria-live="polite"></p>
+        </form>
+        <p class="consent">By subscribing you agree to our <a href="#">Privacy Policy</a>.</p>
+      </div>
+    </div>
+    <div class="bottom">
+      <ul class="legal" aria-label="Legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Cookie Settings</a></li>
+      </ul>
+      <p>&copy; 2026 Moss. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll('form.nl').forEach(function (form) {
+    var input = form.querySelector('input[type="email"]');
+    var row = form.querySelector('.row');
+    var msg = form.querySelector('.msg');
+    var pattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var value = input.value.trim();
+      var error = '';
+      if (!value) error = 'Please enter your email address.';
+      else if (!pattern.test(value)) error = 'That email doesn’t look right. Try name@example.com.';
+      if (error) {
+        msg.className = 'msg';
+        msg.textContent = error;
+        input.setAttribute('aria-invalid', 'true');
+        input.focus();
+        return;
+      }
+      input.removeAttribute('aria-invalid');
+      row.hidden = true;
+      msg.className = 'msg ok';
+      msg.textContent = 'Thank you. Our monthly timetable letter will find you soon.';
+    });
+    input.addEventListener('input', function () {
+      if (input.getAttribute('aria-invalid')) { input.removeAttribute('aria-invalid'); msg.textContent = ''; }
+    });
+  });
+</script>
+</body>
+</html>

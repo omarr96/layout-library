@@ -1,0 +1,101 @@
+<!doctype html>
+<!-- Template hint: Footer: one row with logo, centred links and social icons, then a centred copyright and legal line. Learn: give the logo and icon groups equal-width outer columns so the middle links sit truly centred. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="template-hint" content="Footer: one row with logo, centred links and social icons, then a centred copyright and legal line. Learn: give the logo and icon groups equal-width outer columns so the middle links sit truly centred.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pebble footer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --page:#F5EBDD;
+    --bg:#FFF8EF;
+    --ink:#22201C;
+    --muted:#6B645A;
+    --line:#EADCC8;
+    --accent:#FF5A36;
+    --violet:#7B61FF;
+    --tint:#FFE6DD;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;background:var(--page);font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:999px}
+
+  .footer{background:var(--bg);border-radius:28px 28px 0 0}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,5vw,64px)}
+
+  .row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding:48px 0 44px}
+  .logo{justify-self:start;display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:1.75rem;letter-spacing:-.03em}
+  .logo svg{width:38px;height:32px;flex:none;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+  .logo:hover svg{transform:rotate(-12deg) scale(1.06)}
+  .logo .dot{color:var(--accent)}
+
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;list-style:none;margin:0;padding:0}
+  .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;transition:background .15s,color .15s}
+  .links a:hover{background:var(--tint);color:#C93A1A}
+  .links .live{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(255,90,54,.2)}
+
+  .social{justify-self:end;display:flex;gap:6px;list-style:none;margin:0;padding:0}
+  .social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--ink);transition:background .15s,color .15s,transform .2s}
+  .social a:hover{background:var(--ink);color:var(--bg);transform:translateY(-2px)}
+  .social svg{width:20px;height:20px}
+
+  .bottom{border-top:1.5px dashed var(--line);padding:20px 0 28px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:24px;row-gap:2px;font-size:.88rem;color:var(--muted)}
+  .bottom p{margin:0}
+  .bottom ul{display:flex;flex-wrap:wrap;justify-content:center;column-gap:24px;list-style:none;margin:0;padding:0}
+  .bottom a{display:inline-flex;align-items:center;min-height:40px;text-underline-offset:3px;text-decoration-thickness:1px}
+  .bottom a:hover{color:var(--accent);text-decoration-thickness:2px}
+  .bottom a:focus-visible{border-radius:6px}
+
+  @media (max-width:900px){
+    .row{grid-template-columns:1fr;justify-items:center;text-align:center;gap:20px;padding:40px 0 36px}
+    .logo,.social{justify-self:center}
+  }
+  @media (max-width:600px){
+    .links{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6px}
+    .links li:last-child{grid-column:1/-1}
+    .links a{width:100%;justify-content:center;background:#fff;border:1px solid var(--line)}
+    .bottom{flex-direction:column;text-align:center}
+    .bottom ul{column-gap:18px}
+  }
+</style>
+</head>
+<body>
+<footer class="footer">
+  <div class="wrap">
+    <div class="row">
+      <a href="#" class="logo" aria-label="Pebble podcast home">
+        <svg viewBox="0 0 38 32" aria-hidden="true"><path d="M6 20c-3-6 2-15 12-16 9-1 17 3 18 11 1 9-8 14-17 14C12 29 8 25 6 20Z" fill="#FF5A36"/><path d="M13 10.5c2-1.6 5-2.4 8-2" stroke="#FFF8EF" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="29" cy="23" r="3.2" fill="#7B61FF"/></svg>
+        <span>pebble<span class="dot">.</span></span>
+      </a>
+      <nav aria-label="Footer">
+        <ul class="links">
+          <li><a href="#"><span class="live" aria-hidden="true"></span>Episodes</a></li>
+          <li><a href="#">Hosts</a></li>
+          <li><a href="#">Merch</a></li>
+          <li><a href="#">Advertise</a></li>
+          <li><a href="#">Send a question</a></li>
+        </ul>
+      </nav>
+      <ul class="social" aria-label="Listen and follow">
+        <li><a href="#" aria-label="Listen to Pebble on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M6.2 9.2c3.9-1.2 8.3-.8 11.7 1.1M6.9 12.6c3.2-.9 6.6-.6 9.5.9M7.6 15.8c2.5-.6 5-.4 7.2.7" fill="none" stroke="var(--bg)" stroke-width="1.7" stroke-linecap="round"/></svg></a></li>
+        <li><a href="#" aria-label="Watch Pebble on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg></a></li>
+        <li><a href="#" aria-label="Pebble on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li><a href="#" aria-label="Pebble on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg></a></li>
+        <li><a href="#" aria-label="Pebble on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41Z"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="bottom">
+      <p>&copy; 2026 Pebble. All rights reserved.</p>
+      <nav aria-label="Legal"><ul>
+        <li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookies Settings</a></li>
+      </ul></nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -4945,6 +4945,295 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "footer-gallery",
+      "title": "Footer layouts · all 17",
+      "desc": "Gallery of 17 footers, each a finished design from a wireframe.",
+      "tags": [
+        "Footer",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/footer-layouts/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-01-newsletter-giant-name",
+      "title": "Footer 01 · Fieldnote",
+      "desc": "Newsletter + columns + follow list · giant brand name · notes app.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/01-newsletter-giant-name/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-02-contact-giant-name",
+      "title": "Footer 02 · Larkspur Studio",
+      "desc": "Address & contact + two columns · giant name · architects.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/02-contact-giant-name/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-03-contact-giant-name-dark",
+      "title": "Footer 03 · Ostra",
+      "desc": "Dark · contact + columns · outlined giant name · seafood restaurant.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/03-contact-giant-name-dark/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-04-cta-six-columns",
+      "title": "Footer 04 · Kindred Health",
+      "desc": "Closing call to action · six columns · patient avatar stack.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/04-cta-six-columns/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-05-boxed-cta",
+      "title": "Footer 05 · Paperplane",
+      "desc": "Boxed call to action + two columns · travel agency.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/05-boxed-cta/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-06-cta-avatar-stack",
+      "title": "Footer 06 · Brightside Solar",
+      "desc": "Call to action + columns · rating with avatar stack · solar installer.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/06-cta-avatar-stack/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-07-boxed-contact",
+      "title": "Footer 07 · Willow & Pine",
+      "desc": "Boxed contact details + two columns · interior design.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/07-boxed-contact/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-08-boxed-columns-subscribe",
+      "title": "Footer 08 · Copperline",
+      "desc": "Boxed three columns + subscribe · coffee roaster.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/08-boxed-columns-subscribe/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-09-boxed-newsletter-follow",
+      "title": "Footer 09 · The Long Run",
+      "desc": "Boxed newsletter + columns + follow list · running club.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/09-boxed-newsletter-follow/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-10-compact-subscribe",
+      "title": "Footer 10 · Moss",
+      "desc": "Compact links row + subscribe · yoga studio.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/10-compact-subscribe/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-11-centered-minimal",
+      "title": "Footer 11 · Atelier Rue",
+      "desc": "Centred minimal logo + links · wedding photographer.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/11-centered-minimal/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-12-newsletter-six-columns",
+      "title": "Footer 12 · Stackwise",
+      "desc": "Dark · newsletter row + six columns · developer platform.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/12-newsletter-six-columns/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-13-newsletter-logo-five-columns",
+      "title": "Footer 13 · Greenhouse",
+      "desc": "Newsletter row + logo with five columns · plant shop.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/13-newsletter-logo-five-columns/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-14-one-row",
+      "title": "Footer 14 · Pebble",
+      "desc": "One row: logo, links, socials · podcast.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/14-one-row/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-15-contact-two-columns",
+      "title": "Footer 15 · Oakmere School",
+      "desc": "Address & contact + two columns · primary school.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/15-contact-two-columns/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-16-columns-subscribe",
+      "title": "Footer 16 · Lumen Books",
+      "desc": "Three columns + subscribe · bookshop.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/16-columns-subscribe/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-17-newsletter-follow-us",
+      "title": "Footer 17 · Tidewater",
+      "desc": "Newsletter + columns + follow list · surf school.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/17-newsletter-follow-us/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Footer Layouts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #111113; --tx: #52525b; --mut: #8a8a93; --line: #e7e7ea; --soft: #f7f7f8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.6 Inter, system-ui, sans-serif; color: var(--tx); background: #fff; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 56px 28px 80px; }
+h1 { margin: 0; font-size: 34px; color: var(--ink); letter-spacing: -.025em; }
+.sub { margin: 8px 0 0; max-width: 680px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 22px; margin-top: 40px; }
+.card { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: box-shadow .25s, transform .25s, border-color .25s; display: flex; flex-direction: column; }
+.card:hover { box-shadow: 0 20px 40px -24px rgba(0,0,0,.35); transform: translateY(-3px); border-color: #d4d4d8; }
+.shot { position: relative; aspect-ratio: 16/10; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
+.shot iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; pointer-events: none; }
+.b { padding: 16px 18px 18px; display: flex; gap: 14px; align-items: flex-start; }
+.n { font-size: 13px; font-weight: 700; color: var(--mut); padding-top: 2px; }
+.b h3 { margin: 0; font-size: 16px; color: var(--ink); }
+.b p { margin: 4px 0 10px; font-size: 13.5px; }
+.sw { display: flex; gap: 5px; }
+.sw i { width: 16px; height: 16px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+@media (max-width: 600px) { .wrap { padding: 36px 16px 60px; } .grid { grid-template-columns: minmax(0, 1fr); } h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Footer layouts</h1>
+  <p class="sub">Seventeen footers, each a finished take on one wireframe, each for a different kind of business. Click one to open it full size.</p>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+const T = [
+  ["01-newsletter-giant-name", "Fieldnote", "Newsletter + columns + follow list · giant brand name · notes app", ["#FAF7F1", "#22201C", "#E0592A", "#8A8172"]],
+  ["02-contact-giant-name", "Larkspur Studio", "Address & contact + two columns · giant name · architects", ["#EEECE5", "#2B2E2A", "#6F8466", "#B9A88A"]],
+  ["03-contact-giant-name-dark", "Ostra", "Dark · contact + columns · outlined giant name · seafood restaurant", ["#0F1A2B", "#F1E8D6", "#E8896B", "#8FB8C9"]],
+  ["04-cta-six-columns", "Kindred Health", "Closing call to action · six columns · patient avatar stack", ["#F7FAFA", "#15303A", "#1F7A8C", "#3E6FB0"]],
+  ["05-boxed-cta", "Paperplane", "Boxed call to action + two columns · travel agency", ["#F4EDE3", "#2A2522", "#E8664F", "#2F6F73"]],
+  ["06-cta-avatar-stack", "Brightside Solar", "Call to action + columns · rating with avatar stack · solar installer", ["#FFFDF6", "#1B1F24", "#F5B800", "#2E5E4E"]],
+  ["07-boxed-contact", "Willow & Pine", "Boxed contact details + two columns · interior design", ["#F5F4EE", "#24302A", "#5F7A61", "#C9B79C"]],
+  ["08-boxed-columns-subscribe", "Copperline", "Boxed three columns + subscribe · coffee roaster", ["#F6EFE4", "#2B1D14", "#B4643A", "#E7D3BB"]],
+  ["09-boxed-newsletter-follow", "The Long Run", "Boxed newsletter + columns + follow list · running club", ["#FBF8F4", "#1C1A17", "#F2561D", "#FFE3D4"]],
+  ["10-compact-subscribe", "Moss", "Compact links row + subscribe · yoga studio", ["#F3F1E8", "#2F3A2E", "#6E8B65", "#D8CDB8"]],
+  ["11-centered-minimal", "Atelier Rue", "Centred minimal logo + links · wedding photographer", ["#FBF8F5", "#2A2522", "#A88B6A", "#E8DCD3"]],
+  ["12-newsletter-six-columns", "Stackwise", "Dark · newsletter row + six columns · developer platform", ["#0B0D10", "#E8EAED", "#7CFFB2", "#8B93A1"]],
+  ["13-newsletter-logo-five-columns", "Greenhouse", "Newsletter row + logo with five columns · plant shop", ["#F4F7F0", "#1E2B20", "#2F6B3A", "#C2693E"]],
+  ["14-one-row", "Pebble", "One row: logo, links, socials · podcast", ["#FFF8EF", "#22201C", "#FF5A36", "#7B61FF"]],
+  ["15-contact-two-columns", "Oakmere School", "Address & contact + two columns · primary school", ["#FBFAF6", "#14254A", "#F2B632", "#2F5D9A"]],
+  ["16-columns-subscribe", "Lumen Books", "Three columns + subscribe · bookshop", ["#F6EFE3", "#2A211C", "#9E2A2B", "#C89B3C"]],
+  ["17-newsletter-follow-us", "Tidewater", "Newsletter + columns + follow list · surf school", ["#F3F8FB", "#0F2A3A", "#0E7FB8", "#F4B860"]]
+];
+document.getElementById('grid').innerHTML = T.map(([f, n, d, c], i) => `<a class="card" href="${f}/index.html" target="_blank" rel="noopener">
+  <div class="shot"><iframe data-src="${f}/index.html" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></div>
+  <div class="b"><span class="n">${String(i + 1).padStart(2, '0')}</span><div><h3>${n}</h3><p>${d}</p><div class="sw">${c.map(x => `<i style="background:${x}"></i>`).join('')}</div></div></div></a>`).join('');
+const ro = new ResizeObserver(es => es.forEach(e => e.target.querySelector('iframe').style.transform = `scale(${e.contentRect.width / 1440})`));
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const f = e.target.querySelector('iframe'); f.src = f.dataset.src; io.unobserve(e.target); } }), { rootMargin: '200px' });
+document.querySelectorAll('.shot').forEach(s => { ro.observe(s); io.observe(s); });
+</script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<!-- Template hint: Footer: logo, newsletter form, two link columns, labelled social links, copyright and legal links. Learn: social links with text labels are easier to scan and tap than a row of bare icons. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="template-hint" content="Footer: logo, newsletter form, two link columns, labelled social links, copyright and legal links. Learn: social links with text labels are easier to scan and tap than a row of bare icons.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater footer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --page:#DDEAF1;
+    --bg:#F3F8FB;
+    --ink:#0F2A3A;
+    --muted:#4E6676;
+    --line:#CCDCE6;
+    --accent:#0E7FB8;
+    --accent-dark:#0A6797;
+    --sand:#F4B860;
+    --tint:#E2F0F8;
+    --error:#B3261E;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;background:var(--page);font-family:"Figtree",system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+  .footer{position:relative;background:var(--bg)}
+  .wave{display:block;width:100%;height:28px;color:var(--bg);background:var(--page)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,5vw,64px)}
+
+  .main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,.2fr) repeat(3,minmax(0,1fr));gap:32px;padding:48px 0 72px}
+  .brand{grid-column:1}
+  .logo{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-family:"Outfit",system-ui,sans-serif;font-weight:700;font-size:1.65rem;letter-spacing:-.02em}
+  .logo svg{width:34px;height:34px;flex:none}
+  .logo:hover{color:var(--accent)}
+  .brand .lead{margin:20px 0 22px;color:var(--muted);font-size:1rem;line-height:1.6;max-width:42ch}
+  .nl form{display:flex;gap:10px;max-width:460px}
+  .field{flex:1;min-width:0}
+  .nl input{width:100%;height:50px;padding:0 16px;font:inherit;font-size:.95rem;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;transition:border-color .15s,box-shadow .15s}
+  .nl input::placeholder{color:#7F95A3}
+  .nl input:hover{border-color:#A9C3D3}
+  .nl input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(14,127,184,.18)}
+  .nl input[aria-invalid="true"]{border-color:var(--error)}
+  .btn{height:50px;padding:0 22px;font-family:"Outfit",system-ui,sans-serif;font-weight:600;font-size:1rem;color:#fff;background:var(--accent);border:0;border-radius:12px;cursor:pointer;transition:background .15s,transform .15s}
+  .btn:hover{background:var(--accent-dark)}
+  .btn:active{transform:translateY(1px)}
+  .err{margin:8px 0 0 4px;font-size:.85rem;color:var(--error)}
+  .err:empty{display:none}
+  .consent{margin:12px 0 0;font-size:.8rem;line-height:1.55;color:var(--muted);max-width:460px}
+  .consent a{color:var(--ink);text-underline-offset:2px}
+  .consent a:hover{color:var(--accent)}
+  .ok{margin:0;max-width:460px;padding:14px 16px;border-radius:12px;background:var(--tint);color:var(--accent-dark);font-weight:500;line-height:1.45}
+  .ok:empty{display:none}
+
+  .col{grid-column:auto}
+  .col h2{margin:0 0 12px;font-family:"Outfit",system-ui,sans-serif;font-size:1.02rem;font-weight:600}
+  .col ul{list-style:none;margin:0;padding:0}
+  .col a{display:inline-flex;align-items:center;gap:12px;min-height:40px;text-decoration:none;color:var(--muted);font-size:.95rem;transition:color .15s}
+  .col a:hover{color:var(--accent)}
+  .links a:hover{text-decoration:underline;text-underline-offset:4px}
+  .follow svg{width:20px;height:20px;flex:none;color:var(--ink);transition:color .15s,transform .2s}
+  .follow a:hover svg{color:var(--accent);transform:translateY(-1px)}
+  .main > .col:nth-of-type(1){grid-column:3}
+
+  .bottom{display:flex;justify-content:space-between;align-items:center;gap:8px 32px;flex-wrap:wrap;border-top:1px solid var(--line);padding:22px 0 30px;font-size:.88rem;color:var(--muted)}
+  .bottom p{margin:0}
+  .bottom ul{display:flex;flex-wrap:wrap;column-gap:24px;list-style:none;margin:0;padding:0}
+  .bottom a{display:inline-flex;align-items:center;min-height:40px;text-underline-offset:3px}
+  .bottom a:hover{color:var(--accent)}
+
+  @media (max-width:900px){
+    .main{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:48px}
+    .brand{grid-column:1/-1}
+    .main > .col:nth-of-type(1){grid-column:auto}
+  }
+  @media (max-width:600px){
+    .main{grid-template-columns:1fr 1fr;gap:36px 20px;padding:40px 0 52px}
+    .main > .follow{grid-column:1/-1}
+    .follow ul{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+    .nl form{flex-direction:column}
+    .btn{width:100%}
+    .bottom{flex-direction:column;align-items:flex-start;gap:4px}
+    .bottom ul{column-gap:20px}
+  }
+</style>
+</head>
+<body>
+<footer class="footer">
+  <svg class="wave" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18c120-14 240-14 360 0s240 14 360 0 240-14 360 0 240 14 360 0V28H0Z" fill="currentColor"/></svg>
+  <div class="wrap">
+    <div class="main">
+      <div class="brand">
+        <a href="#" class="logo" aria-label="Tidewater surf school home">
+          <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#0E7FB8"/><circle cx="23" cy="11" r="4" fill="#F4B860"/><path d="M4 22c3-6 8-8 12-5 2.5 1.9 1.5 5-1 5 4 1 9-1 14-4v3c-5 5-14 7-21 5-2-.7-3.3-2-4-4Z" fill="#F3F8FB"/></svg>
+          Tidewater
+        </a>
+        <p class="lead">Swell reports, new lesson dates and early-bird camp offers, straight to your inbox once a fortnight.</p>
+        <div class="nl">
+          <form novalidate data-newsletter>
+            <div class="field">
+              <label for="nl-email" class="sr-only">Email address</label>
+              <input id="nl-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" aria-describedby="nl-err">
+              <p class="err" id="nl-err" aria-live="polite"></p>
+            </div>
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+          <p class="ok" role="status" aria-live="polite"></p>
+          <p class="consent">By subscribing you agree to our <a href="#">Privacy Policy</a> and consent to receive updates from Tidewater.</p>
+        </div>
+      </div>
+      <nav class="col links" aria-labelledby="c1"><h2 id="c1">Lessons</h2><ul>
+        <li><a href="#">Beginner lessons</a></li><li><a href="#">Private coaching</a></li><li><a href="#">Kids&rsquo; camps</a></li><li><a href="#">Surf retreats</a></li><li><a href="#">Gift vouchers</a></li>
+      </ul></nav>
+      <nav class="col links" aria-labelledby="c2"><h2 id="c2">The school</h2><ul>
+        <li><a href="#">Our coaches</a></li><li><a href="#">Surf report</a></li><li><a href="#">Board &amp; wetsuit hire</a></li><li><a href="#">Ocean safety</a></li><li><a href="#">Contact</a></li>
+      </ul></nav>
+      <nav class="col follow" aria-labelledby="c3"><h2 id="c3">Follow us</h2><ul>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"/></svg>Facebook</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41Z"/></svg>X</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>TikTok</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>YouTube</a></li>
+      </ul></nav>
+    </div>
+    <div class="bottom">
+      <p>&copy; 2026 Tidewater. All rights reserved.</p>
+      <nav aria-label="Legal"><ul>
+        <li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookies Settings</a></li>
+      </ul></nav>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('form[data-newsletter]').forEach(function (form) {
+  var input = form.querySelector('input[type="email"]');
+  var err = form.querySelector('.err');
+  var ok = form.parentNode.querySelector('.ok');
+  var pattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function clear() { err.textContent = ''; input.removeAttribute('aria-invalid'); }
+  input.addEventListener('input', clear);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var value = input.value.trim();
+    var msg = '';
+    if (!value) msg = 'Please enter your email address.';
+    else if (!pattern.test(value)) msg = 'That email doesn’t look quite right. Please check it.';
+    if (msg) { err.textContent = msg; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
+    clear();
+    form.hidden = true;
+    ok.textContent = 'You’re in. The next swell report lands in your inbox soon.';
+  });
+});
+</script>
+</body>
+</html>
