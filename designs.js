@@ -5390,6 +5390,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "bento-studio",
+      "title": "Bento studio · 10 bento styles",
+      "desc": "Ten bento grids with real photos: classic SaaS feature grid, photo-led hotel, magazine restaurant, dark neon fintech, pastel bakery, black-and-white agency stats, furniture product shop, photographer profile, Bali trip itinerary and a property listing.",
+      "tags": [
+        "Bento",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 10 bentos",
+          "href": "sections/bento-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
