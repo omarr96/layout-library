@@ -5493,6 +5493,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "cta-studio",
+      "title": "CTA studio · 67 calls to action",
+      "desc": "All 67 call-to-action wireframes with real photos: split, left-aligned, one-line rows, heading-left two-column, centred, inset cards, full-width photos, a logo strip, two CTAs side by side, hover link lists and a moving photo wall — each with a buttons version and a working email sign-up version on light, dark and photo backgrounds.",
+      "tags": [
+        "CTA",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 67 CTAs",
+          "href": "sections/cta-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
