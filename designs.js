@@ -5337,6 +5337,24 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "bars-studio-2",
+      "title": "Bars studio 2 · 8 bars",
+      "desc": "Eight bars shown in place: card promo with code chip (skincare), countdown strip (electronics), giant outlined/filled marquee (agency), warm icon marquee (coffee), page titles for a hotel, a law firm and a blog journal, and sticky pill section tabs (course).",
+      "tags": [
+        "Header",
+        "Bars",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 8 bars",
+          "href": "sections/bars-studio-2/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
