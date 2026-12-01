@@ -5268,6 +5268,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "faq-studio-set",
+      "title": "FAQ studio set · 5 types",
+      "desc": "Five FAQ types on one page: classic accordion (dental), split with sticky contact card (SaaS), category tabs (leather shop), live search with highlights (travel) and an all-open answer grid (gym).",
+      "tags": [
+        "FAQ",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 5 FAQs",
+          "href": "sections/faq-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
