@@ -5234,6 +5234,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "footer-studio-set",
+      "title": "Footer studio set · 10 footers",
+      "desc": "Ten footers on one page: map panels (dental, café, two-branch salon), contact-first (agency, photographer), shop (leather bags, plants), SaaS, dark quote band (construction) and a minimal portfolio row.",
+      "tags": [
+        "Footer",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 10 footers",
+          "href": "sections/footer-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
