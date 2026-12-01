@@ -1,0 +1,305 @@
+<!doctype html>
+<!-- Template hint: Bars: five thin page bars shown in place: a utility top bar (delivery area, language, help), a dismissible promo banner with a copy-code button, a two-row scrolling marquee, a page title bar with breadcrumbs, count and sort, and a sticky section tabs bar that tracks scrolling. Learn: thin bars carry one job each; stack them and they turn into noise. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="template-hint" content="Bars: five thin page bars shown in place: a utility top bar (delivery area, language, help), a dismissible promo banner with a copy-code button, a two-row scrolling marquee, a page title bar with breadcrumbs, count and sort, and a sticky section tabs bar that tracks scrolling. Learn: thin bars carry one job each; stack them and they turn into noise.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bars Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F4F2;font:15px/1.5 Inter,system-ui,sans-serif;color:#222;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+button,select{font:inherit;cursor:pointer}
+.page-head{max-width:1440px;margin:0 auto;padding:72px 72px 0}
+.page-head h1{font:700 30px/1.2 Inter;letter-spacing:-.02em;color:#18181B}
+.page-head p{margin-top:8px;color:#6B6B70}
+.label{max-width:1440px;margin:80px auto 14px;padding:0 72px;font:500 13px/1 Inter;color:#8A8A90}
+.demo{max-width:1440px;margin:0 auto;position:relative;overflow:hidden;background:#fff}
+.in{padding:0 72px}
+svg.i{width:16px;height:16px;flex:none}
+:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:6px}
+/* faint stand-in for the rest of the page */
+.ghost{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 72px;border-bottom:1px solid #EFEFED}
+.ghost i{display:block;height:12px;border-radius:6px;background:#ECECEA}
+.ghost .g1{width:130px;height:20px}
+.ghost span{display:flex;gap:26px}.ghost span i{width:64px}
+.gpage{padding:44px 72px 56px}
+.gpage i{display:block;height:22px;width:440px;max-width:80%;border-radius:8px;background:#F0F0EE;margin-bottom:14px}
+.gpage i+i{height:14px;width:320px;background:#F4F4F2}
+
+/* 1 · Utility top bar · grocery */
+.b1 .top{background:#0F3D2E;color:#DDEFE5;font-family:Manrope,sans-serif;font-size:14px}
+.b1 .top .in{height:42px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.b1 .loc{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:0;color:#fff;padding:6px 12px;border-radius:999px;font-weight:600;font-size:14px}
+.b1 .loc:hover{background:rgba(255,255,255,.16)}
+.b1 .loc small{font-weight:500;color:#9BC9B1;font-size:14px}
+.b1 .mid{display:flex;align-items:center;gap:8px}
+.b1 .mid b{color:#B8F26B;font-weight:700}
+.b1 .right{display:flex;align-items:center;gap:22px}
+.b1 .right a{display:flex;align-items:center;gap:6px}
+.b1 .right a:hover{color:#fff}
+.b1 .lang{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:3px}
+.b1 .lang button{border:0;background:none;color:#BFD9CB;font-size:14px;font-weight:600;padding:3px 10px;border-radius:999px}
+.b1 .lang button[aria-pressed=true]{background:#B8F26B;color:#0F3D2E}
+
+/* 2 · Promo banner · fashion */
+.b2 .promo{background:linear-gradient(90deg,#F7E9DD,#F3DCCB 55%,#EFD2C7);color:#3B2320;font-family:"DM Sans",sans-serif;position:relative}
+.b2 .promo::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 8% 50%,rgba(255,255,255,.6) 0 60px,transparent 61px),radial-gradient(circle at 92% 30%,rgba(196,98,74,.12) 0 90px,transparent 91px)}
+.b2 .promo .in{position:relative;height:76px;display:flex;align-items:center;justify-content:center;gap:28px}
+.b2 .tag{font-family:Fraunces,serif;font-size:22px;letter-spacing:-.01em}
+.b2 .tag i{color:#B0503A}
+.b2 .txt{font-size:15px;color:#6B4A43}
+.b2 .code{display:flex;align-items:center;border:1.5px dashed #B0503A;border-radius:10px;background:rgba(255,255,255,.6);overflow:hidden}
+.b2 .code span{font-family:"Space Grotesk";font-weight:700;letter-spacing:.12em;padding:7px 12px;font-size:15px}
+.b2 .code button{border:0;border-left:1.5px dashed #B0503A;background:none;color:#B0503A;font-weight:700;font-size:14px;padding:8px 12px;display:flex;align-items:center;gap:6px;min-width:84px;justify-content:center}
+.b2 .code button:hover{background:#B0503A;color:#fff}
+.b2 .shop{font-weight:700;font-size:15px;border-bottom:2px solid #3B2320;padding-bottom:1px}
+.b2 .shop:hover{color:#B0503A;border-color:#B0503A}
+.b2 .x{position:absolute;right:24px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:none;border-radius:50%;display:grid;place-items:center;color:#6B4A43}
+.b2 .x:hover{background:rgba(59,35,32,.08)}
+.b2 .x svg{width:18px;height:18px}
+.b2 .restore{display:none;position:absolute;left:50%;top:12px;transform:translateX(-50%);font-size:14px;color:#8A8A90;background:#fff;border:1px solid #E5E5E2;border-radius:999px;padding:5px 12px}
+
+/* 3 · Marquee · sneaker shop */
+.b3 .mq{background:#111;color:#fff;font-family:"Archivo Black",sans-serif;overflow:hidden}
+.b3 .row{display:flex;width:max-content;animation:mq 32s linear infinite}
+.b3 .row.rev{animation-direction:reverse;animation-duration:38s}
+.b3 .mq:hover .row{animation-play-state:paused}
+.b3 .row span{display:flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;text-transform:uppercase}
+.b3 .r1{height:58px;font-size:24px;letter-spacing:.01em}
+.b3 .r1 em{font-style:normal;color:#D4FF3F}
+.b3 .r2{font-family:"Archivo Black",sans-serif;overflow:hidden;background:#D4FF3F;color:#111;height:40px;font-size:15px;letter-spacing:.08em;transform:rotate(-1.2deg);margin:-4px -20px 6px;padding:0 20px;box-shadow:0 8px 20px -10px rgba(0,0,0,.4)}
+.b3 .r2 .row{height:40px;align-items:center}
+.b3 .r1 .row{height:58px;align-items:center}
+.b3 .star{width:18px;height:18px;flex:none}
+.b3 .r2 .star{width:12px;height:12px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.b3 .row{animation:none}}
+
+/* 4 · Page title bar · furniture category */
+.b4 .title{background:#F6F1EA;color:#2B2520;font-family:"Plus Jakarta Sans",sans-serif;position:relative;border-bottom:1px solid #EAE2D7}
+.b4 .title::after{content:"";position:absolute;right:72px;top:0;bottom:0;width:360px;background:radial-gradient(circle at 70% 120%,#E8D9C5 0 120px,transparent 121px),radial-gradient(circle at 30% -20%,#EFE4D5 0 90px,transparent 91px)}
+.b4 .title .in{position:relative;z-index:1;padding-top:28px;padding-bottom:30px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.b4 nav ol{list-style:none;margin:0;padding:0;display:flex;gap:8px;font-size:14px;color:#8C8178}
+.b4 nav li{display:flex;gap:8px;align-items:center}
+.b4 nav li+li::before{content:"/";color:#C9BFB4}
+.b4 nav a:hover{color:#2B2520}
+.b4 nav [aria-current]{color:#2B2520;font-weight:600}
+.b4 h1{margin-top:12px;font-size:44px;font-weight:800;letter-spacing:-.035em;line-height:1}
+.b4 .desc{margin-top:10px;font-size:16px;color:#6E645B;max-width:540px}
+.b4 .tools{display:flex;align-items:center;gap:14px;font-size:15px}
+.b4 .count{color:#6E645B}
+.b4 .count b{color:#2B2520}
+.b4 .sort{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #E2D8CB;border-radius:12px;padding:0 6px 0 14px;height:44px}
+.b4 .sort label{color:#8C8178;font-size:14px}
+.b4 .sort select{border:0;background:none;font-weight:600;font-size:15px;color:#2B2520;padding:8px 4px}
+.b4 .sort select:focus{outline:none}
+.b4 .sort:focus-within{border-color:#B86B3C}
+.b4 .chips{display:flex;gap:8px;margin-top:18px}
+.b4 .chips a{font-size:14px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid #E2D8CB;color:#4B423A}
+.b4 .chips a:hover{border-color:#2B2520}
+.b4 .chips a[aria-current]{background:#2B2520;border-color:#2B2520;color:#fff}
+
+/* 5 · Section tabs bar · product page */
+.b5{font-family:Inter,sans-serif;color:#111827}
+.b5 .scroller{height:460px;overflow-y:auto;scroll-behavior:smooth;position:relative;background:#fff}
+.b5 .hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:40px 72px}
+.b5 .img{height:220px;border-radius:20px;background:radial-gradient(circle at 50% 40%,#fff 0 60px,transparent 61px),linear-gradient(160deg,#E6F0FB,#CFE0F5);position:relative}
+.b5 .img::after{content:"";position:absolute;left:50%;top:38px;width:96px;height:150px;margin-left:-48px;border-radius:24px;background:linear-gradient(180deg,#F8FAFC,#DCE6F2);box-shadow:inset 0 -14px 0 #C3D3E7,0 20px 30px -16px rgba(30,64,120,.4)}
+.b5 .hero small{font-size:14px;font-weight:600;color:#2563EB}
+.b5 .hero h2{margin-top:6px;font-size:36px;font-weight:700;letter-spacing:-.03em}
+.b5 .hero p{margin-top:8px;color:#4B5563;font-size:16px}
+.b5 .tabs{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid #EEF0F3;border-bottom:1px solid #E5E7EB}
+.b5 .tabs .in{height:60px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.b5 .tabs nav{display:flex;gap:4px;height:100%}
+.b5 .tabs nav a{position:relative;display:flex;align-items:center;padding:0 16px;font-size:15px;font-weight:500;color:#6B7280;transition:color .2s}
+.b5 .tabs nav a::after{content:"";position:absolute;left:16px;right:16px;bottom:-1px;height:2px;border-radius:2px;background:#111827;transform:scaleX(0);transition:transform .25s}
+.b5 .tabs nav a:hover{color:#111827}
+.b5 .tabs nav a[aria-current]{color:#111827}
+.b5 .tabs nav a[aria-current]::after{transform:scaleX(1)}
+.b5 .buy{display:flex;align-items:center;gap:16px}
+.b5 .buy .p{text-align:right;line-height:1.2}
+.b5 .buy .p b{display:block;font-size:16px}
+.b5 .buy .p small{font-size:14px;color:#6B7280}
+.b5 .buy a{background:#111827;color:#fff;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px}
+.b5 .buy a:hover{background:#2563EB}
+.b5 .sec{padding:44px 72px;border-bottom:1px solid #F3F4F6;min-height:240px}
+.b5 .sec h3{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.b5 .sec p{margin-top:8px;color:#4B5563;max-width:620px;font-size:16px}
+.b5 .sec .bars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.b5 .sec .bars i{display:block;height:90px;border-radius:14px;background:#F3F6FA}
+.b5 .hint{position:absolute;right:16px;bottom:12px;font-size:14px;color:#9CA3AF;background:#fff;padding:4px 10px;border-radius:999px;border:1px solid #EEE;pointer-events:none;z-index:6}
+
+@media (max-width:1000px){
+  .label,.page-head,.in,.ghost,.gpage{padding-left:20px;padding-right:20px}
+  .b1 .mid,.b1 .right a:first-child{display:none}
+  .b2 .txt{display:none}.b2 .promo .in{gap:14px;justify-content:flex-start}
+  .b4 .title .in{flex-direction:column;align-items:flex-start}.b4 .title::after{display:none}.b4 h1{font-size:34px}
+  .b5 .hero{grid-template-columns:1fr;padding:24px 20px}.b5 .sec{padding:32px 20px}
+  .b5 .tabs nav{overflow-x:auto}.b5 .buy .p{display:none}
+}
+@media (max-width:600px){
+  .b1 .loc small{display:none}
+  .b2 .tag{font-size:18px}.b2 .shop{display:none}.b2 .promo .in{padding-right:56px}
+  .b2 .x{right:8px}
+  .b3 .r1{font-size:18px}
+  .b4 .tools{flex-wrap:wrap}.b4 .chips{flex-wrap:wrap}
+  .b5 .buy{display:none}.b5 .tabs nav a{padding:0 10px;font-size:14px}.b5 .tabs nav a::after{left:10px;right:10px}
+  .b5 .sec .bars{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2.5 6h11v10h-11zM13.5 9.5h4l3 3.5v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.3M12 17h.01"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></symbol>
+</svg>
+
+<header class="page-head">
+  <h1>Bars studio</h1>
+  <p>Five thin bars that sit around headers and page tops — each shown in place on a short page.</p>
+</header>
+
+<!-- 1 -->
+<div class="label">Bar 1 — Top bar — Online grocery</div>
+<section class="demo b1">
+  <div class="top"><div class="in">
+    <button class="loc" type="button"><svg class="i"><use href="#i-pin"/></svg><small>Deliver to</small> Dhanmondi 27 <svg class="i"><use href="#i-down"/></svg></button>
+    <div class="mid"><svg class="i"><use href="#i-truck"/></svg>Order before 2pm for <b>same-day delivery</b></div>
+    <div class="right">
+      <a href="#"><svg class="i"><use href="#i-box"/></svg>Track order</a>
+      <a href="#"><svg class="i"><use href="#i-help"/></svg>Help</a>
+      <div class="lang" role="group" aria-label="Language"><button type="button" aria-pressed="true">EN</button><button type="button" aria-pressed="false">বাংলা</button></div>
+    </div>
+  </div></div>
+  <div class="ghost"><i class="g1"></i><span><i></i><i></i><i></i><i></i></span></div>
+  <div class="gpage"><i></i><i></i></div>
+</section>
+
+<!-- 2 -->
+<div class="label">Bar 2 — Promo banner — Clothing shop</div>
+<section class="demo b2">
+  <div class="promo" id="promo"><div class="in">
+    <p class="tag">The <i>Eid edit</i> is here</p>
+    <p class="txt">20% off kurtas, sarees and panjabis until Friday.</p>
+    <div class="code"><span id="code">EID20</span><button type="button" id="copy"><svg class="i"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+    <a class="shop" href="#">Shop the edit</a>
+    <button class="x" type="button" aria-label="Close banner" id="close"><svg><use href="#i-x"/></svg></button>
+  </div></div>
+  <button class="restore" type="button" id="restore">Show the banner again</button>
+  <div class="ghost"><i class="g1"></i><span><i></i><i></i><i></i><i></i></span></div>
+  <div class="gpage"><i></i><i></i></div>
+</section>
+
+<!-- 3 -->
+<div class="label">Bar 3 — Marquee — Sneaker shop</div>
+<section class="demo b3">
+  <div class="ghost" style="border:0"><i class="g1"></i><span><i></i><i></i><i></i><i></i></span></div>
+  <div class="mq" aria-label="New drop Friday 8pm. Free returns for 14 days. Cash on delivery across Bangladesh.">
+    <div class="r1" aria-hidden="true"><div class="row">
+      <span>New drop <em>Friday 8pm</em><svg class="star"><use href="#i-star"/></svg>Free returns 14 days<svg class="star"><use href="#i-star"/></svg>Cash on delivery<svg class="star"><use href="#i-star"/></svg>Authentic or your money back<svg class="star"><use href="#i-star"/></svg></span>
+      <span>New drop <em>Friday 8pm</em><svg class="star"><use href="#i-star"/></svg>Free returns 14 days<svg class="star"><use href="#i-star"/></svg>Cash on delivery<svg class="star"><use href="#i-star"/></svg>Authentic or your money back<svg class="star"><use href="#i-star"/></svg></span>
+    </div></div>
+  </div>
+  <div class="b3 r2" aria-hidden="true"><div class="row rev">
+    <span>Runners<svg class="star"><use href="#i-star"/></svg>Court<svg class="star"><use href="#i-star"/></svg>Skate<svg class="star"><use href="#i-star"/></svg>Trail<svg class="star"><use href="#i-star"/></svg>Slides<svg class="star"><use href="#i-star"/></svg>Kids<svg class="star"><use href="#i-star"/></svg>Restocks<svg class="star"><use href="#i-star"/></svg>Runners<svg class="star"><use href="#i-star"/></svg>Court<svg class="star"><use href="#i-star"/></svg>Skate<svg class="star"><use href="#i-star"/></svg></span>
+    <span>Runners<svg class="star"><use href="#i-star"/></svg>Court<svg class="star"><use href="#i-star"/></svg>Skate<svg class="star"><use href="#i-star"/></svg>Trail<svg class="star"><use href="#i-star"/></svg>Slides<svg class="star"><use href="#i-star"/></svg>Kids<svg class="star"><use href="#i-star"/></svg>Restocks<svg class="star"><use href="#i-star"/></svg>Runners<svg class="star"><use href="#i-star"/></svg>Court<svg class="star"><use href="#i-star"/></svg>Skate<svg class="star"><use href="#i-star"/></svg></span>
+  </div></div>
+  <div class="gpage"><i></i><i></i></div>
+</section>
+
+<!-- 4 -->
+<div class="label">Bar 4 — Page title bar — Furniture shop category</div>
+<section class="demo b4">
+  <div class="ghost"><i class="g1"></i><span><i></i><i></i><i></i><i></i></span></div>
+  <div class="title"><div class="in">
+    <div>
+      <nav aria-label="Breadcrumb"><ol><li><a href="#">Home</a></li><li><a href="#">Furniture</a></li><li><span aria-current="page">Living room</span></li></ol></nav>
+      <h1>Living room</h1>
+      <p class="desc">Sofas, coffee tables and shelves in solid mango and teak — made in Gazipur, delivered assembled.</p>
+      <div class="chips"><a href="#" aria-current="true">All</a><a href="#">Sofas</a><a href="#">Coffee tables</a><a href="#">TV units</a><a href="#">Shelves</a></div>
+    </div>
+    <div class="tools">
+      <span class="count"><b>128</b> products</span>
+      <div class="sort"><label for="sort">Sort</label><select id="sort"><option>Most popular</option><option>Newest</option><option>Price: low to high</option><option>Price: high to low</option></select></div>
+    </div>
+  </div></div>
+  <div class="gpage"><i></i><i></i></div>
+</section>
+
+<!-- 5 -->
+<div class="label">Bar 5 — Section tabs bar — Product page (scroll inside the box)</div>
+<section class="demo b5">
+  <div class="scroller" id="scroller">
+    <div class="hero">
+      <div class="img" aria-hidden="true"></div>
+      <div><small>Air purifiers</small><h2>Nimbus Air 2</h2><p>Quiet HEPA purifier for rooms up to 40 m². Cleans the air in 12 minutes.</p></div>
+    </div>
+    <div class="tabs"><div class="in">
+      <nav aria-label="On this page">
+        <a href="#s-over" aria-current="true">Overview</a><a href="#s-feat">Features</a><a href="#s-spec">Specs</a><a href="#s-rev">Reviews</a><a href="#s-faq">FAQ</a>
+      </nav>
+      <div class="buy"><div class="p"><b>৳18,900</b><small>or ৳1,575/month</small></div><a href="#">Add to cart</a></div>
+    </div></div>
+    <div class="sec" id="s-over"><h3>Overview</h3><p>Three-layer filter catches dust, pollen and smoke. The light ring shows air quality at a glance.</p><div class="bars"><i></i><i></i><i></i></div></div>
+    <div class="sec" id="s-feat"><h3>Features</h3><p>Sleep mode at 22 dB, auto mode that reacts to cooking smoke, and a filter alert in the app.</p><div class="bars"><i></i><i></i><i></i></div></div>
+    <div class="sec" id="s-spec"><h3>Specs</h3><p>40 m² coverage · 3.8 kg · 220 V · filter lasts 6–8 months.</p><div class="bars"><i></i><i></i><i></i></div></div>
+    <div class="sec" id="s-rev"><h3>Reviews</h3><p>4.8 out of 5 from 1,240 buyers. “The monsoon smell is gone from our bedroom.”</p><div class="bars"><i></i><i></i><i></i></div></div>
+    <div class="sec" id="s-faq"><h3>FAQ</h3><p>Filters cost ৳2,400 and arrive in two days. Warranty is two years.</p><div class="bars"><i></i><i></i><i></i></div></div>
+  </div>
+  <span class="hint">Scroll inside ↓</span>
+</section>
+<div style="height:80px"></div>
+
+<script>
+// 1 · language toggle
+document.querySelectorAll('.b1 .lang button').forEach(b => b.addEventListener('click', () => {
+  b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+
+// 2 · copy code + close / restore
+(() => {
+  const copy = document.getElementById('copy'), label = copy.querySelector('span');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(document.getElementById('code').textContent); } catch (e) {}
+    label.textContent = 'Copied'; setTimeout(() => label.textContent = 'Copy', 1600);
+  });
+  const promo = document.getElementById('promo'), restore = document.getElementById('restore');
+  document.getElementById('close').addEventListener('click', () => { promo.style.display = 'none'; restore.style.display = 'block'; });
+  restore.addEventListener('click', () => { promo.style.display = ''; restore.style.display = 'none'; });
+})();
+
+// 5 · section tabs follow the scroll
+(() => {
+  const box = document.getElementById('scroller'), links = [...box.querySelectorAll('.tabs nav a')];
+  const secs = links.map(a => box.querySelector(a.getAttribute('href')));
+  const bar = box.querySelector('.tabs');
+  const mark = id => links.forEach(a => a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  links.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const t = box.querySelector(a.getAttribute('href'));
+    box.scrollTo({ top: t.offsetTop - bar.offsetHeight + 1 });
+  }));
+  box.addEventListener('scroll', () => {
+    const y = box.scrollTop + bar.offsetHeight + 8;
+    let cur = secs[0];
+    secs.forEach(s => { if (s.offsetTop <= y) cur = s; });
+    if (box.scrollTop + box.clientHeight >= box.scrollHeight - 2) cur = secs[secs.length - 1];
+    mark(cur.id);
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>

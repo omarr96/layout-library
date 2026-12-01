@@ -5319,6 +5319,24 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "bars-studio",
+      "title": "Bars studio · 5 bars",
+      "desc": "Five thin bars shown in place: utility top bar (grocery, area picker, EN/বাংলা), promo banner with copy code (clothing), two-row marquee (sneakers), page title bar with breadcrumbs and sort (furniture) and a sticky section tabs bar that follows the scroll (product page).",
+      "tags": [
+        "Header",
+        "Bars",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 5 bars",
+          "href": "sections/bars-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
