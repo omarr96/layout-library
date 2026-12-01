@@ -5251,6 +5251,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "header-studio-set",
+      "title": "Header studio set · 16 headers",
+      "desc": "Sixteen headers on one page, each over a short page band: bold brand bars (gym, food truck), minimal (architects, SaaS), split (photographer, agency), search (furniture, property), stacked (hotel, florist), sidebar (artist), two-row (dental) and four top bars incl. a live countdown.",
+      "tags": [
+        "Header",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 16 headers",
+          "href": "sections/header-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
