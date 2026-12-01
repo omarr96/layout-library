@@ -5355,6 +5355,41 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "hero-studio",
+      "title": "Hero studio · 14 first screens",
+      "desc": "Fourteen hero sections with real photos and their own header bars: hotel and furniture sliders, SaaS and mobile app product heroes, dental and moving form cards, travel and bakery mosaics, fitness and venue video heroes, a single skincare product, car rental quick bar, property search and a tour search card.",
+      "tags": [
+        "Hero",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 14 heroes",
+          "href": "sections/hero-studio/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "services-pricing-studio",
+      "title": "Services pricing studio · 12 sections",
+      "desc": "Service cards (cleaning, spa), long lists (law firm, agency), numbered rows that open (architecture, physio), lists beside a photo (construction, salon prices), a highlighted wedding package, a print price table, SaaS plans with a monthly/yearly switch and a barber price list.",
+      "tags": [
+        "Services",
+        "Pricing",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 12 sections",
+          "href": "sections/services-pricing-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
