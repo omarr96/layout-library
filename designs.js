@@ -5527,6 +5527,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "hero-header-studio",
+      "title": "Hero header studio · 130 page headers",
+      "desc": "All 130 hero header wireframes with real photos: splits with photo or video, full-photo and dark backgrounds, centred headers with buttons, sign-up or search, inset cards, half-and-half layouts, moving photo walls, floating and overlapping collages, a photo slider, background-changing tabs, inline-photo headings and corner layouts. Forms, video window, slider and tabs all work.",
+      "tags": [
+        "Hero",
+        "Gallery"
+      ],
+      "date": "2026-12-02",
+      "pages": [
+        {
+          "label": "All 130 headers",
+          "href": "sections/hero-header-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
