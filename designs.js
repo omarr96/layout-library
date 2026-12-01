@@ -5302,6 +5302,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "faq-studio-2",
+      "title": "FAQ studio 2 · 4 FAQs",
+      "desc": "Four FAQs on one page: underlined category tabs (beauty salon), vertical topic menu (car repair garage), three-column open grid with thin dividers (wedding venue) and numbered answer cards (online school).",
+      "tags": [
+        "FAQ",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 4 FAQs",
+          "href": "sections/faq-studio-2/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",

@@ -1,0 +1,282 @@
+<!doctype html>
+<!-- Template hint: FAQs: four FAQ sections on one page: underlined category tabs over an accordion, a vertical topic menu beside an accordion, a three-column open grid with thin dividers, and numbered answer cards in two columns. Learn: tabs or a topic menu suit many questions across topics; an open grid suits a few short answers people should read at a glance. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="template-hint" content="FAQs: four FAQ sections on one page: underlined category tabs over an accordion, a vertical topic menu beside an accordion, a three-column open grid with thin dividers, and numbered answer cards in two columns. Learn: tabs or a topic menu suit many questions across topics; an open grid suits a few short answers people should read at a glance.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ Studio 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;700&family=Jost:wght@400;500&family=Karla:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F4F2;font:16px/1.6 Inter,system-ui,sans-serif;color:#222;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h2,h3,p{margin:0}
+button{font:inherit;cursor:pointer}
+.page-head{max-width:1440px;margin:0 auto;padding:72px 72px 0}
+.page-head h1{margin:0;font:700 30px/1.2 Inter;letter-spacing:-.02em;color:#18181B}
+.page-head p{margin:8px 0 0;color:#6B6B70}
+.label{max-width:1440px;margin:80px auto 14px;padding:0 72px;font:500 13px/1 Inter;color:#8A8A90}
+section{max-width:1440px;margin:0 auto}
+.in{padding:0 72px}
+:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:4px}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+
+/* 1 · Underlined tabs · beauty salon */
+.f1{background:#FBF3EE;color:#3E2A2A;font-family:Jost,sans-serif;padding:104px 0}
+.f1 .wrap{max-width:820px;margin:0 auto}
+.f1 .eb{text-align:center;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:#B0736A}
+.f1 h2{text-align:center;margin-top:10px;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:56px;line-height:1.02}
+.f1 h2 i{color:#B0736A}
+.f1 [role=tablist]{display:flex;justify-content:center;gap:40px;margin-top:40px;border-bottom:1px solid #EAD9D1}
+.f1 [role=tab]{border:0;background:none;padding:0 2px 16px;font-size:17px;color:#8C7470;position:relative;letter-spacing:.02em;transition:color .2s}
+.f1 [role=tab]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#B0736A;transform:scaleX(0);transition:transform .3s}
+.f1 [role=tab]:hover{color:#3E2A2A}
+.f1 [role=tab][aria-selected=true]{color:#3E2A2A;font-weight:500}
+.f1 [role=tab][aria-selected=true]::after{transform:scaleX(1)}
+.f1 [role=tabpanel]{margin-top:16px}
+.f1 details{border-bottom:1px solid #EAD9D1}
+.f1 summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font-family:"Cormorant Garamond",serif;font-size:25px;font-weight:500;line-height:1.2}
+.f1 summary:hover{color:#B0736A}
+.f1 summary span{flex:none;width:28px;height:28px;border:1px solid #D9BDB4;border-radius:50%;position:relative;transition:background .25s,border-color .25s}
+.f1 summary span::before,.f1 summary span::after{content:"";position:absolute;left:8px;right:8px;top:13px;height:1px;background:#B0736A;transition:transform .3s}
+.f1 summary span::after{transform:rotate(90deg)}
+.f1 details[open] summary span{background:#B0736A;border-color:#B0736A}
+.f1 details[open] summary span::before,.f1 details[open] summary span::after{background:#fff}
+.f1 details[open] summary span::after{transform:rotate(0)}
+.f1 .ans{padding:0 56px 26px 0;font-size:17px;color:#6E5652}
+
+/* 2 · Vertical topic menu · garage */
+.f2{background:#16181B;color:#ECEDEE;font-family:Barlow,sans-serif;padding:104px 0}
+.f2 .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px}
+.f2 h2{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:72px;line-height:.92;text-transform:uppercase;letter-spacing:.005em}
+.f2 h2 span{color:#F5C518}
+.f2 .head p{max-width:380px;color:#9EA3A9;font-size:17px}
+.f2 .grid{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
+.f2 .grid>*{min-width:0}
+.f2 [role=tablist]{display:flex;flex-direction:column;border:1px solid #2B2E33;border-radius:6px;overflow:hidden}
+.f2 [role=tab]{display:flex;align-items:center;gap:14px;text-align:left;border:0;border-bottom:1px solid #2B2E33;background:#1C1F23;color:#B5BAC0;padding:18px 20px;font-family:"Barlow Condensed";font-weight:700;font-size:21px;letter-spacing:.04em;text-transform:uppercase;transition:background .2s,color .2s}
+.f2 [role=tab]:last-child{border-bottom:0}
+.f2 [role=tab] svg{width:22px;height:22px;flex:none;color:#6E737A;transition:color .2s}
+.f2 [role=tab]:hover{background:#23272C;color:#fff}
+.f2 [role=tab][aria-selected=true]{background:#F5C518;color:#16181B}
+.f2 [role=tab][aria-selected=true] svg{color:#16181B}
+.f2 .call{margin-top:20px;padding:20px;border:1px dashed #3A3E44;border-radius:6px;font-size:16px;color:#9EA3A9}
+.f2 .call a{display:block;margin-top:4px;color:#F5C518;font-family:"Barlow Condensed";font-weight:700;font-size:26px;letter-spacing:.02em}
+.f2 [role=tabpanel] details{background:#1C1F23;border:1px solid #2B2E33;border-left:4px solid #2B2E33;border-radius:6px;margin-bottom:10px;transition:border-color .2s}
+.f2 [role=tabpanel] details[open]{border-left-color:#F5C518}
+.f2 summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 24px;font-size:19px;font-weight:600}
+.f2 summary:hover{color:#F5C518}
+.f2 summary svg{width:20px;height:20px;flex:none;color:#F5C518;transition:transform .3s}
+.f2 details[open] summary svg{transform:rotate(45deg)}
+.f2 .ans{padding:0 24px 22px;color:#B5BAC0;font-size:16.5px;max-width:720px}
+.f2 .ans b{color:#fff;font-weight:600}
+
+/* 3 · Open 3-col grid · wedding venue */
+.f3{background:#FBF8F2;color:#2F2A24;font-family:Karla,sans-serif;padding:128px 0 112px}
+.f3 .head{text-align:center;margin-bottom:72px}
+.f3 .orn{display:flex;align-items:center;justify-content:center;gap:14px;color:#A8925F}
+.f3 .orn i{width:48px;height:1px;background:#CDBB92}
+.f3 .orn svg{width:20px;height:20px}
+.f3 h2{margin-top:20px;font-family:"Playfair Display",serif;font-weight:400;font-size:58px;line-height:1.05;letter-spacing:-.01em}
+.f3 h2 i{color:#8A7444}
+.f3 .grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:72px}
+.f3 .qa{padding:36px 0;border-top:1px solid #E5DCC9}
+.f3 .qa:nth-last-child(-n+3){border-bottom:1px solid #E5DCC9}
+.f3 h3{font-family:"Playfair Display",serif;font-weight:500;font-size:22px;line-height:1.3}
+.f3 .qa p{margin-top:12px;color:#6A6157;font-size:16.5px;line-height:1.65}
+.f3 .unsure{margin-top:48px;text-align:center;font-size:17px;color:#6A6157}
+.f3 .unsure a{color:#2F2A24;font-weight:600;border-bottom:1px solid #A8925F;padding-bottom:2px}
+.f3 .unsure a:hover{color:#8A7444}
+
+/* 4 · Numbered cards · online school */
+.f4{background:#fff;color:#141A2E;font-family:"DM Sans",sans-serif;padding:112px 0}
+.f4 .head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:48px}
+.f4 .eb{display:inline-flex;align-items:center;gap:8px;font-family:"Space Grotesk";font-weight:600;font-size:15px;color:#2E5BFF}
+.f4 .eb i{width:8px;height:8px;background:#2E5BFF;border-radius:2px;transform:rotate(45deg)}
+.f4 h2{margin-top:12px;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:52px;line-height:1.02;letter-spacing:-.035em}
+.f4 .head p{color:#525B75;font-size:17px;max-width:440px;justify-self:end}
+.f4 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f4 .card{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:28px 32px 28px 24px;border-radius:20px;border:1px solid #E7EAF3;background:#fff;transition:transform .25s,box-shadow .25s}
+.f4 .card:nth-child(4n+2),.f4 .card:nth-child(4n+3){background:#F2F5FF;border-color:#E2E8FF}
+.f4 .card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(20,26,46,.35)}
+.f4 .n{font-family:"Space Grotesk";font-weight:700;font-size:28px;line-height:1;color:#2E5BFF;letter-spacing:-.02em}
+.f4 h3{font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.f4 .card p{margin-top:8px;color:#525B75;font-size:16px}
+.f4 .more{display:flex;justify-content:center;margin-top:40px}
+.f4 .btn{display:inline-flex;align-items:center;gap:10px;background:#141A2E;color:#fff;font-weight:600;font-size:16px;padding:15px 26px;border-radius:14px;transition:background .2s}
+.f4 .btn:hover{background:#2E5BFF}
+.f4 .btn svg{width:18px;height:18px}
+
+@media (max-width:1000px){
+  .in,.label,.page-head{padding-left:20px;padding-right:20px}
+  .f1,.f2,.f3,.f4{padding:72px 0}
+  .f2 .head,.f4 .head{display:block}.f2 .head p,.f4 .head p{margin-top:14px}
+  .f2 .grid{grid-template-columns:1fr;gap:28px}
+  .f2 [role=tablist]{flex-direction:row;overflow-x:auto}
+  .f2 [role=tab]{border-bottom:0;border-right:1px solid #2B2E33;white-space:nowrap;font-size:18px;padding:14px 16px}
+  .f2 .call{display:none}
+  .f3 .grid{grid-template-columns:1fr 1fr;column-gap:40px}
+  .f3 .qa:nth-last-child(-n+3){border-bottom:0}.f3 .qa:nth-last-child(-n+2){border-bottom:1px solid #E5DCC9}
+  .f1 h2,.f3 h2{font-size:42px}.f2 h2{font-size:54px}.f4 h2{font-size:40px}
+}
+@media (max-width:600px){
+  .f1 [role=tablist]{justify-content:flex-start;gap:22px;overflow-x:auto}
+  .f1 [role=tab]{white-space:nowrap;font-size:16px}
+  .f1 summary{font-size:22px}.f1 .ans{padding-right:0}
+  .f3 .grid,.f4 .grid{grid-template-columns:1fr}
+  .f3 .qa:nth-last-child(-n+2){border-bottom:0}.f3 .qa:last-child{border-bottom:1px solid #E5DCC9}
+  .f4 .card{grid-template-columns:48px 1fr;padding:22px 20px 22px 18px}.f4 .n{font-size:22px}
+  .f1 h2,.f3 h2{font-size:36px}.f2 h2{font-size:44px}.f4 h2{font-size:34px}
+}
+</style>
+</head>
+<body>
+
+<header class="page-head">
+  <h1>FAQ studio 2</h1>
+  <p>Four more ways to answer questions — two with topics to choose from, two with every answer open.</p>
+</header>
+
+<!-- 1 -->
+<div class="label">FAQ 1 — Category tabs — Beauty salon</div>
+<section class="f1" aria-labelledby="f1h">
+  <div class="in"><div class="wrap">
+    <p class="eb">Good to know</p>
+    <h2 id="f1h">Before you <i>book</i></h2>
+    <div role="tablist" aria-label="FAQ topics" data-tabs>
+      <button role="tab" id="a-t1" aria-controls="a-p1" aria-selected="true">Booking</button>
+      <button role="tab" id="a-t2" aria-controls="a-p2" aria-selected="false" tabindex="-1">Treatments</button>
+      <button role="tab" id="a-t3" aria-controls="a-p3" aria-selected="false" tabindex="-1">Prices</button>
+      <button role="tab" id="a-t4" aria-controls="a-p4" aria-selected="false" tabindex="-1">Aftercare</button>
+    </div>
+    <div role="tabpanel" id="a-p1" aria-labelledby="a-t1" data-single>
+      <details open><summary>How far ahead should I book?<span aria-hidden="true"></span></summary><div class="ans">A week ahead for weekends; weekday slots usually open up within two days.</div></details>
+      <details><summary>Can I change or cancel my booking?<span aria-hidden="true"></span></summary><div class="ans">Yes, free of charge up to 24 hours before — just reply to your confirmation message.</div></details>
+    </div>
+    <div role="tabpanel" id="a-p2" aria-labelledby="a-t2" data-single hidden>
+      <details open><summary>Which facial suits my skin?<span aria-hidden="true"></span></summary><div class="ans">Book a 15-minute skin consultation first — it's free and we'll suggest one treatment, not five.</div></details>
+      <details><summary>Do you do bridal make-up at home?<span aria-hidden="true"></span></summary><div class="ans">Yes, anywhere in Dhaka, with a trial session at the studio two weeks before the day.</div></details>
+    </div>
+    <div role="tabpanel" id="a-p3" aria-labelledby="a-t3" data-single hidden>
+      <details open><summary>Is the price on the menu the final price?<span aria-hidden="true"></span></summary><div class="ans">Yes. Prices include products and VAT, and we'll always ask before adding anything.</div></details>
+      <details><summary>Do you have packages?<span aria-hidden="true"></span></summary><div class="ans">Five facials for the price of four, and a monthly brow and lash plan for ৳2,200.</div></details>
+    </div>
+    <div role="tabpanel" id="a-p4" aria-labelledby="a-t4" data-single hidden>
+      <details open><summary>Can I wear make-up after a facial?<span aria-hidden="true"></span></summary><div class="ans">Wait until the next morning so your skin can settle and soak up the serum.</div></details>
+      <details><summary>How long do lash lifts last?<span aria-hidden="true"></span></summary><div class="ans">Six to eight weeks — keep them dry for the first 24 hours for the best curl.</div></details>
+    </div>
+  </div></div>
+</section>
+
+<!-- 2 -->
+<div class="label">FAQ 2 — Category tabs — Car repair garage</div>
+<section class="f2" aria-labelledby="f2h">
+  <div class="in">
+    <div class="head">
+      <h2 id="f2h">Straight<br><span>answers</span></h2>
+      <p>No jargon, no surprise bills. Pick a topic — and if your question isn't here, call the workshop.</p>
+    </div>
+    <div class="grid">
+      <div>
+        <div role="tablist" aria-label="FAQ topics" aria-orientation="vertical" data-tabs>
+          <button role="tab" id="g-t1" aria-controls="g-p1" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>Servicing</button>
+          <button role="tab" id="g-t2" aria-controls="g-p2" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>Repairs</button>
+          <button role="tab" id="g-t3" aria-controls="g-p3" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>Pricing</button>
+          <button role="tab" id="g-t4" aria-controls="g-p4" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V9l3-4h9l4 4h2v7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg>Pick-up &amp; drop</button>
+        </div>
+        <div class="call">Workshop line, Sat – Thu 8am – 7pm<a href="tel:01700000000">017 00000000</a></div>
+      </div>
+      <div>
+        <div role="tabpanel" id="g-p1" aria-labelledby="g-t1" data-single>
+          <details open><summary>How often should I service my car?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">Every <b>5,000 km or six months</b>, whichever comes first — sooner if you drive mostly in city traffic.</div></details>
+          <details><summary>How long does a full service take?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">About <b>3 hours</b>. Wait in our lounge with Wi-Fi and tea, or we'll message you when it's ready.</div></details>
+        </div>
+        <div role="tabpanel" id="g-p2" aria-labelledby="g-t2" data-single hidden>
+          <details open><summary>Do you fix all makes?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">Yes — Toyota, Honda, Nissan, Mitsubishi and most Korean and European cars, petrol, CNG or hybrid.</div></details>
+          <details><summary>Will you call before doing extra work?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">Always. We send a <b>photo of the fault and a price</b>, and do nothing until you say yes.</div></details>
+        </div>
+        <div role="tabpanel" id="g-p3" aria-labelledby="g-t3" data-single hidden>
+          <details open><summary>Is the diagnosis free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">A computer scan is ৳800, and it's <b>free if we do the repair</b>.</div></details>
+          <details><summary>Do you guarantee your work?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">Every repair has a <b>6-month or 10,000 km warranty</b> on parts and labour.</div></details>
+        </div>
+        <div role="tabpanel" id="g-p4" aria-labelledby="g-t4" data-single hidden>
+          <details open><summary>Can you collect my car?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">Yes, within 10 km for ৳500 return — a licensed driver picks it up and brings it back.</div></details>
+          <details><summary>Is my car insured while you drive it?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="ans">Yes, our trade insurance covers every car from collection until it's back at your door.</div></details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<div class="label">FAQ 3 — All-open answer grid — Wedding venue</div>
+<section class="f3" aria-labelledby="f3h">
+  <div class="in">
+    <div class="head">
+      <div class="orn" aria-hidden="true"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c2 3 2 6 0 9-2-3-2-6 0-9zM12 12c3-2 6-2 9 0-3 2-6 2-9 0zM12 12c-3-2-6-2-9 0 3 2 6 2 9 0zM12 12c2 3 2 6 0 9-2-3-2-6 0-9z"/></svg><i></i></div>
+      <h2 id="f3h">Planning your day<br>at <i>Bakul House</i></h2>
+    </div>
+    <div class="grid">
+      <div class="qa"><h3>How many guests can you seat?</h3><p>Up to 300 in the garden pavilion, or 120 in the lantern hall for a smaller dinner.</p></div>
+      <div class="qa"><h3>Can we bring our own caterer?</h3><p>Yes, from our list of six trusted kitchens — or choose our in-house menu.</p></div>
+      <div class="qa"><h3>Is there a back-up for rain?</h3><p>The pavilion has a fitted roof and side walls that close in fifteen minutes.</p></div>
+      <div class="qa"><h3>Do you allow late music?</h3><p>Live music and DJs until 11pm; after that, the garden goes quiet for our neighbours.</p></div>
+      <div class="qa"><h3>Can guests stay overnight?</h3><p>Eight garden rooms sleep up to 20, and the couple's suite is included with every wedding.</p></div>
+      <div class="qa"><h3>How do we hold a date?</h3><p>A 20% deposit secures it, and the rest is due one month before the day.</p></div>
+    </div>
+    <p class="unsure">Still unsure? <a href="tel:01700000000">Call us on 017 00000000</a> — or visit any Saturday, 11am to 4pm.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<div class="label">FAQ 4 — All-open answer grid — Online school</div>
+<section class="f4" aria-labelledby="f4h">
+  <div class="in">
+    <div class="head">
+      <div><span class="eb"><i></i>Questions from new students</span><h2 id="f4h">Learning with Brightpath, explained</h2></div>
+      <p>Everything about classes, certificates and fees — answered in a sentence or two.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><div><h3>Are classes live or recorded?</h3><p>Both: two live classes a week, and every one is recorded for you to watch later.</p></div></div>
+      <div class="card"><span class="n">02</span><div><h3>Do I need any experience?</h3><p>No. Every course starts from the basics and builds up week by week.</p></div></div>
+      <div class="card"><span class="n">03</span><div><h3>How many hours a week will it take?</h3><p>Around 6 to 8 hours, including classes, practice and one small project.</p></div></div>
+      <div class="card"><span class="n">04</span><div><h3>Will I get a certificate?</h3><p>Yes, a verified certificate once you finish the final project, with a link you can share.</p></div></div>
+      <div class="card"><span class="n">05</span><div><h3>Can I pay in instalments?</h3><p>Yes, in three monthly payments by bKash, Nagad or card, at no extra cost.</p></div></div>
+      <div class="card"><span class="n">06</span><div><h3>What if I fall behind?</h3><p>Move to the next batch once, free, and keep everything you've done so far.</p></div></div>
+      <div class="card"><span class="n">07</span><div><h3>Is there help outside class?</h3><p>Mentors answer questions in the student group every day, usually within a few hours.</p></div></div>
+      <div class="card"><span class="n">08</span><div><h3>Can I get a refund?</h3><p>Yes, a full refund if you leave within the first 7 days, no questions asked.</p></div></div>
+    </div>
+    <div class="more"><a class="btn" href="#">See all questions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+<div style="height:80px"></div>
+
+<script>
+// one open answer at a time
+document.querySelectorAll('[data-single]').forEach(list => {
+  list.addEventListener('toggle', e => {
+    if (e.target.open) list.querySelectorAll('details[open]').forEach(d => { if (d !== e.target) d.open = false; });
+  }, true);
+});
+// tabs, with arrow keys in either direction
+document.querySelectorAll('[data-tabs]').forEach(list => {
+  const tabs = [...list.querySelectorAll('[role=tab]')];
+  const pick = t => {
+    tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+    t.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const n = ['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : ['ArrowLeft', 'ArrowUp'].includes(e.key) ? -1 : 0;
+      if (n) { e.preventDefault(); pick(tabs[(i + n + tabs.length) % tabs.length]); }
+    });
+  });
+});
+</script>
+</body>
+</html>
