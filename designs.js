@@ -5476,6 +5476,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "comparison-studio",
+      "title": "Comparison studio · 15 comparisons",
+      "desc": "All 15 comparison wireframes: two- and three-column tables with icon, photo or logo headers, each in a ruled and an open style with a highlighted column, plus side-by-side plan cards with key numbers and tick lists.",
+      "tags": [
+        "Pricing",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 15 comparisons",
+          "href": "sections/comparison-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
