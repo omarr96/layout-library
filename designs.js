@@ -5578,6 +5578,24 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "blog-prefooter-studio",
+      "title": "Blog, prefooter & newsletter studio · 17 sections",
+      "desc": "Seventeen sections: three-post card rows, big post with a list, a Swiper post slider, one-line prefooters with a button, prefooter offers with a form, a prefooter over a photo, and newsletter sign-ups (centred, beside a picture, coloured band, free gift, in a card).",
+      "tags": [
+        "Blog",
+        "Newsletter",
+        "CTA"
+      ],
+      "date": "2026-12-02",
+      "pages": [
+        {
+          "label": "All 17 sections",
+          "href": "sections/blog-prefooter-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
