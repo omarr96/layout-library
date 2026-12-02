@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Gilded Hour · Cocktail Bar</title>
+<meta name="description" content="The Gilded Hour is a candlelit cocktail bar in Banani with classic and house cocktails, zero-proof drinks, live jazz and late-night bites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#0e0c0a;--panel:#17130f;--panel2:#1f1a14;--line:#3a2f22;
+ --brass:#c9a25a;--brass2:#e3c27f;--cream:#efe4cc;--muted:#b5a68a;--ox:#6b1f2a;
+ --disp:"Bodoni Moda",Georgia,serif;--sans:"Josefin Sans",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.ey{display:inline-flex;align-items:center;gap:14px;font-size:14px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
+.ey::before,.ey::after{content:"";width:28px;height:1px;background:var(--brass)}
+.ey.l::after{display:none}
+h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0;line-height:1.05}
+h2{font-size:58px;margin:18px 0 18px}
+h2 em,h1 em{color:var(--brass2)}
+.lead{font-size:18px;color:var(--muted);max-width:560px;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:16px 26px;border:1px solid var(--brass);color:var(--ink);background:var(--brass);cursor:pointer;transition:.25s}
+.btn:hover{background:var(--brass2);border-color:var(--brass2)}
+.btn.gh{background:transparent;color:var(--brass2)}
+.btn.gh:hover{background:var(--brass);color:var(--ink)}
+.deco{display:block;width:120px;height:18px;margin:0 auto;color:var(--brass)}
+section{position:relative}
+.sec{padding:120px 0}
+:focus-visible{outline:2px solid var(--brass2);outline-offset:3px}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(14,12,10,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:.3s}
+.hdr.sc{border-color:var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:38px;height:38px;color:var(--brass)}
+.logo b{font-family:var(--disp);font-weight:400;font-size:24px;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-size:14px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.nav{display:flex;gap:34px}
+.nav a{text-decoration:none;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);opacity:.85;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:0;height:1px;background:var(--brass);transition:.3s}
+.nav a:hover{opacity:1}.nav a:hover::after{left:0;right:0}
+.hdr .btn{padding:12px 20px;font-size:14px}
+.mtog{display:none;width:46px;height:46px;border:1px solid var(--line);background:none;color:var(--cream);cursor:pointer;align-items:center;justify-content:center}
+.mtog svg{width:22px;height:22px}
+.mnav{position:fixed;inset:78px 0 0;background:var(--ink);z-index:49;padding:30px 24px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line)}
+.mnav a{font-family:var(--disp);font-size:34px;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.mnav .btn{margin-top:24px;justify-content:center;font-family:var(--sans);font-size:15px}
+
+/* hero */
+.hero{min-height:clamp(640px,calc(100vh - 78px),940px);min-height:clamp(640px,calc(100svh - 78px),940px);display:flex;align-items:center;overflow:hidden;padding:80px 0}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:hz 16s ease-out both}
+@keyframes hz{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,12,10,.94) 0,rgba(14,12,10,.7) 45%,rgba(14,12,10,.25)),linear-gradient(0deg,var(--ink),transparent 30%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero .frame{max-width:740px;padding:46px 0}
+.hero h1{font-size:96px;line-height:.98;margin:22px 0 24px;letter-spacing:-.01em}
+.hero h1 em{display:block;font-style:italic}
+.hero p{font-size:19px;color:#d9ccb1;max-width:500px;margin:0 0 36px}
+.hero .bt{display:flex;gap:14px;flex-wrap:wrap}
+.hero .meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:54px;padding-top:26px;border-top:1px solid rgba(201,162,90,.35);max-width:560px}
+.hero .meta b{display:block;font-family:var(--disp);font-size:30px;font-weight:400;color:var(--brass2)}
+.hero .meta span{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.badge{position:absolute;right:32px;bottom:60px;z-index:1;width:170px;height:170px}
+.badge svg{width:100%;height:100%;animation:spin 30s linear infinite}
+.badge span{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--disp);font-style:italic;font-size:34px;color:var(--brass2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* story */
+.story .g{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story .ph{position:relative;height:620px}
+.story .ph img{position:absolute;object-fit:cover}
+.story .p1{left:0;top:0;width:72%;height:84%;border-radius:220px 220px 0 0}
+.story .p2{right:0;bottom:0;width:48%;height:52%;border:10px solid var(--ink)}
+.story .ph::before{content:"";position:absolute;left:-18px;top:-18px;width:72%;height:84%;border:1px solid var(--brass);border-radius:230px 230px 0 0;opacity:.6}
+.story p{color:var(--muted);margin:0 0 18px;font-size:17px}
+.story .sig{display:flex;align-items:center;gap:18px;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.story .sig i{font-family:var(--disp);font-size:30px;color:var(--brass2)}
+.story .sig span{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.pillars div{border:1px solid var(--line);padding:18px 16px;text-align:center}
+.pillars b{display:block;font-family:var(--disp);font-size:30px;font-weight:400;color:var(--brass2)}
+.pillars span{font-size:14px;color:var(--muted)}
+
+/* menu */
+.menu{background:var(--panel)}
+.menu .hd{text-align:center;max-width:680px;margin:0 auto 46px}
+.menu .lead{margin:0 auto}
+.tl{display:flex;justify-content:center;gap:0;margin:0 auto 56px;border:1px solid var(--line);width:max-content;max-width:100%}
+.tl [role=tab]{font:inherit;font-size:15px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:none;border:0;color:var(--muted);padding:16px 28px;cursor:pointer;transition:.25s}
+.tl [role=tab]+[role=tab]{border-left:1px solid var(--line)}
+.tl [role=tab]:hover{color:var(--cream)}
+.tl [role=tab][aria-selected=true]{background:var(--brass);color:var(--ink)}
+.mp{display:grid;grid-template-columns:400px 1fr;gap:70px;align-items:start}
+.mp:not([hidden]){animation:fi .5s ease both}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.mp .im{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:200px 200px 0 0}
+.mp .im img{width:100%;height:100%;object-fit:cover}
+.mp .im span{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:var(--brass2);font-family:var(--disp);font-style:italic;font-size:19px;padding:8px 20px;border:1px solid var(--brass)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:34px 50px}
+.it h3{font-size:26px;display:flex;align-items:baseline;gap:12px}
+.it h3::after{content:"";flex:1;border-bottom:1px dotted var(--brass);opacity:.6;min-width:18px;transform:translateY(-5px)}
+.it h3 b{order:2;font-family:var(--sans);font-weight:600;font-size:17px;color:var(--brass2);letter-spacing:.04em}
+.it p{margin:8px 0 0;font-size:15px;color:var(--muted)}
+.it .tg{display:inline-block;margin-top:10px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);border:1px solid var(--line);padding:3px 10px}
+.mnote{grid-column:1/-1;margin:6px 0 0;padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+
+/* events */
+.ev .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.evg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ec{position:relative;min-height:500px;overflow:hidden;display:flex;align-items:flex-end;border:1px solid var(--line)}
+.ec img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.ec:hover img{transform:scale(1.05)}
+.ec::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,12,10,.96) 15%,rgba(14,12,10,.15) 70%)}
+.ec .in{position:relative;z-index:1;padding:30px}
+.ec .day{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:var(--brass);padding:7px 14px}
+.ec h3{font-size:36px;margin:16px 0 10px}
+.ec p{margin:0 0 16px;color:#d4c7ad;font-size:16px}
+.ec .tm{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass2)}
+
+/* gallery */
+.gal{padding:0 0 120px}
+.gg{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:12px}
+.gg button{padding:0;border:0;background:#000;cursor:zoom-in;overflow:hidden;position:relative}
+.gg button img{width:100%;height:100%;object-fit:cover;transition:.6s;opacity:.92}
+.gg button:hover img{transform:scale(1.06);opacity:1}
+.gg{grid-template-areas:"a b b c" "a d e e" "f g e e"}
+.gg button:nth-child(1){grid-area:a}.gg button:nth-child(2){grid-area:b}.gg button:nth-child(3){grid-area:c}.gg button:nth-child(4){grid-area:d}.gg button:nth-child(5){grid-area:e}.gg button:nth-child(6){grid-area:f}.gg button:nth-child(7){grid-area:g}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,7,6,.95);display:flex;align-items:center;justify-content:center;padding:70px 80px}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border:1px solid var(--line)}
+.lb button{position:absolute;background:none;border:1px solid var(--line);color:var(--cream);width:52px;height:52px;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{border-color:var(--brass);color:var(--brass2)}
+.lb svg{width:22px;height:22px}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%;transform:translateY(-50%)}.lb .nx{right:18px;top:50%;transform:translateY(-50%)}
+.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;margin:0;font-size:15px;color:var(--muted)}
+
+/* hours */
+.hours{overflow:hidden}
+.hours>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.hours::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(14,12,10,.5),var(--ink) 75%)}
+.hours .wrap{position:relative;z-index:1}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch}
+.card{background:rgba(23,19,15,.9);border:1px solid var(--line);padding:46px;position:relative}
+.card::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,162,90,.25);pointer-events:none}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border:1px solid var(--line);margin-bottom:22px}
+.status i{width:10px;height:10px;border-radius:50%;background:#777}
+.status.on{color:#9fe0a8;border-color:#2f5a35}.status.on i{background:#5fd174;box-shadow:0 0 0 4px rgba(95,209,116,.2);animation:pulse 1.8s infinite}
+.status.off{color:#e3a3a3;border-color:#5a2f2f}.status.off i{background:#d16060}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(95,209,116,0)}}
+.card h3{font-size:38px;margin-bottom:20px}
+.hl{list-style:none;margin:0;padding:0}
+.hl li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hl li.today{color:var(--brass2)}
+.hl li.today span:first-child::after{content:" · today";font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.hh{display:flex;flex-direction:column;justify-content:center;text-align:center}
+.hh .big{font-family:var(--disp);font-size:110px;line-height:1;color:var(--brass2);margin:10px 0}
+.hh .big small{font-size:40px}
+.hh p{color:var(--muted);margin:0 auto 26px;max-width:380px}
+.hh .tms{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+.hh .tms span{border:1px solid var(--brass);padding:8px 16px;font-size:15px;letter-spacing:.1em}
+.hh .btn{align-self:center}
+
+/* reviews */
+.rv .hd{text-align:center;margin-bottom:56px}
+.press{display:flex;justify-content:center;align-items:center;gap:56px;flex-wrap:wrap;margin-bottom:70px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.press span{color:var(--muted);opacity:.85;font-size:20px;letter-spacing:.06em}
+.press .a{font-family:var(--disp);font-style:italic;font-size:26px}
+.press .b{font-weight:700;letter-spacing:.3em;font-size:17px}
+.press .c{font-family:var(--disp);font-weight:600;font-size:22px;letter-spacing:.14em}
+.press .d{font-weight:300;font-size:22px;letter-spacing:.02em}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rc{border:1px solid var(--line);padding:38px 34px;background:var(--panel)}
+.rc .st{color:var(--brass);letter-spacing:4px;font-size:16px}
+.rc blockquote{margin:18px 0 26px;font-family:var(--disp);font-style:italic;font-size:22px;line-height:1.45}
+.rc .who{display:flex;gap:14px;align-items:center}
+.rc .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--ink)}
+.rc .who b{display:block;font-weight:600;font-size:16px}
+.rc .who span{font-size:14px;color:var(--muted)}
+.rc.ft{background:var(--ox);border-color:var(--ox)}
+.rc.ft .st{color:var(--brass2)}
+.rc.ft .who span{color:#e0b9b9}
+
+/* reserve */
+.res{background:var(--panel)}
+.res .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.res .info{display:grid;gap:22px;margin-top:36px}
+.res .info div{display:flex;gap:16px;align-items:flex-start}
+.res .info svg{flex:none;width:22px;height:22px;color:var(--brass);margin-top:3px}
+.res .info b{display:block;font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.res .info a,.res .info p{font-size:17px;text-decoration:none;margin:0;color:var(--cream)}
+.res .info a:hover{color:var(--brass2)}
+form.rf{background:var(--ink);border:1px solid var(--line);padding:42px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;position:relative}
+form.rf h3{grid-column:1/-1;font-size:34px}
+form.rf .sub{grid-column:1/-1;margin:-8px 0 4px;color:var(--muted);font-size:15px}
+.f{display:grid;gap:8px;min-width:0}
+.f.h{grid-column:span 3}.f.m{grid-column:span 3}
+.f.half{grid-column:span 3}
+@supports (grid-template-columns:subgrid){}
+.f label{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.f input,.f select,.f textarea{font:inherit;font-size:16px;color:var(--cream);background:var(--panel2);border:1px solid var(--line);padding:14px;width:100%;min-width:0;border-radius:0;color-scheme:dark}
+.f textarea{resize:vertical;min-height:90px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--brass)}
+.r3{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.r2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f.full{grid-column:1/-1}
+form.rf .btn{grid-column:1/-1;justify-content:center;border:0}
+form.rf .fine{grid-column:1/-1;margin:0;font-size:14px;color:var(--muted);text-align:center}
+.ok{grid-column:1/-1;text-align:center;padding:30px 10px}
+.ok h3{font-size:34px;margin:14px 0 10px}
+.ok p{color:var(--muted);margin:0}
+.ok svg{width:54px;height:54px;color:var(--brass2);margin:0 auto}
+
+/* footer */
+.ftr{border-top:1px solid var(--line);padding:80px 0 34px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.ftr p{color:var(--muted);font-size:15px;margin:18px 0 0;max-width:320px}
+.ftr h4{font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);margin:6px 0 18px;font-weight:600}
+.ftr ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ftr ul a{text-decoration:none;color:var(--cream);opacity:.85;font-size:16px}
+.ftr ul a:hover{color:var(--brass2);opacity:1}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{width:42px;height:42px;border:1px solid var(--line);display:grid;place-items:center}
+.soc a:hover{border-color:var(--brass);color:var(--brass2)}
+.soc svg{width:18px;height:18px}
+.age{margin-top:56px;padding:18px 22px;border:1px solid var(--line);display:flex;gap:14px;align-items:center;font-size:15px;color:var(--muted)}
+.age b{flex:none;width:44px;height:44px;border:1px solid var(--brass);border-radius:50%;display:grid;place-items:center;color:var(--brass2);font-size:15px}
+.bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--muted)}
+.bot a{text-decoration:none}.bot a:hover{color:var(--brass2)}
+
+.rv-in{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv-in.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv-in{opacity:1;transform:none}}
+
+@media (max-width:1100px){
+ .nav{display:none}.hdr .btn.bk{display:none}.mtog{display:inline-flex}
+ h2{font-size:44px}.hero h1{font-size:70px}
+ .story .g,.res .g,.hg{grid-template-columns:1fr;gap:50px}
+ .mp{grid-template-columns:1fr;gap:40px}.mp .im{max-width:420px;width:100%;margin:0 auto;aspect-ratio:1}
+ .evg,.rg{grid-template-columns:1fr}.ec{min-height:400px}
+ .fg{grid-template-columns:1fr 1fr}.badge{display:none}
+}
+@media (max-width:640px){
+ body{font-size:16px}.wrap{padding:0 16px}.sec{padding:80px 0}
+ h2{font-size:36px}.hero{padding:40px 0}.hero h1{font-size:50px}.hero p{font-size:17px}
+ .hero .meta{gap:20px}.hero .meta b{font-size:24px}
+ .logo small{display:none}.logo b{font-size:21px}
+ .story .ph{height:420px}.pillars{grid-template-columns:1fr 1fr 1fr;gap:8px}.pillars div{padding:14px 6px}.pillars b{font-size:24px}
+ .tl{display:grid;grid-template-columns:1fr 1fr;width:100%}.tl [role=tab]{padding:14px 8px;font-size:14px;letter-spacing:.1em}.tl [role=tab]:nth-child(3){border-left:0}.tl [role=tab]:nth-child(n+3){border-top:1px solid var(--line)}
+ .items{grid-template-columns:1fr;gap:28px}.it h3{font-size:23px}
+ .gg{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:8px;grid-template-areas:"a b" "c d" "e e" "f g"}
+ .lb{padding:70px 12px}.lb .pv,.lb .nx{top:auto;bottom:10px;transform:none}.lb p{bottom:24px}
+ .card{padding:30px 22px}.card h3{font-size:30px}.hh .big{font-size:80px}
+ .press{gap:22px 34px}.rc{padding:28px 22px}.rc blockquote{font-size:20px}
+ form.rf{padding:26px 18px;grid-template-columns:1fr}.r3{grid-template-columns:1fr 1fr}.r3 .f:first-child{grid-column:1/-1}.r2{grid-template-columns:1fr}
+ .fg{grid-template-columns:1fr}
+ .hl li.today span:first-child::after{content:" \2022"}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="top">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="The Gilded Hour, home">
+   <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 3l17 17-17 17L3 20z"/><path d="M20 9l11 11-11 11L9 20z"/><path d="M14 17h12l-6 8z" fill="currentColor" stroke="none"/><path d="M20 25v5M17 30h6"/></svg>
+   <span><b>The Gilded Hour</b><small>Cocktail Bar · Banani</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+   <a href="#story">Story</a><a href="#menu">Menu</a><a href="#nights">Nights</a><a href="#hours">Hours</a><a href="#reserve">Visit</a>
+  </nav>
+  <a class="btn bk" href="#reserve">Book a table</a>
+  <button class="mtog" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+   <svg class="o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+   <svg class="c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" hidden><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+ </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Mobile" hidden>
+ <a href="#story">Story</a><a href="#menu">Menu</a><a href="#nights">Nights</a><a href="#hours">Hours</a><a href="#reserve">Visit</a>
+ <a class="btn" href="#reserve">Book a table</a>
+</nav>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+ <img src="https://images.unsplash.com/photo-1597075687490-8f673c6c17f6?w=2000&q=80&auto=format&fit=crop" style="object-position:50% 45%" alt="A single martini on a marble bar in low amber light" fetchpriority="high">
+ <div class="wrap">
+  <div class="frame">
+   <span class="ey">Est. 2019 · Road 11, Banani</span>
+   <h1>Slow drinks for <em>late hours.</em></h1>
+   <p>A candlelit room behind an unmarked brass door. Classic cocktails made properly, house creations built on local fruit and spice, and live jazz four nights a week.</p>
+   <div class="bt"><a class="btn" href="#reserve">Book a table</a><a class="btn gh" href="#menu">See the menu</a></div>
+   <div class="meta"><div><b>40+</b><span>Cocktails</span></div><div><b>4</b><span>Jazz nights</span></div><div><b>5 pm</b><span>Doors open</span></div></div>
+  </div>
+ </div>
+ <div class="badge" aria-hidden="true">
+  <svg viewBox="0 0 200 200"><defs><path id="cp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="#c9a25a" stroke-width="1"/><circle cx="100" cy="100" r="58" fill="none" stroke="#c9a25a" stroke-width="1" stroke-dasharray="2 5"/><text fill="#e3c27f" font-family="Josefin Sans" font-size="15" letter-spacing="6"><textPath href="#cp">SHAKEN · STIRRED · SINCE 2019 · </textPath></text></svg>
+  <span>GH</span>
+ </div>
+</section>
+
+<!-- STORY -->
+<section class="sec story" id="story">
+ <div class="wrap g">
+  <div class="ph rv-in">
+   <img class="p1" src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=900&q=80&auto=format&fit=crop" alt="Bartender straining a drink over a large ice cube">
+   <img class="p2" src="https://images.unsplash.com/photo-1497644083578-611b798c60f3?w=700&q=80&auto=format&fit=crop" alt="Row of bar stools in a dim room">
+  </div>
+  <div class="rv-in">
+   <span class="ey l">Our story</span>
+   <h2>A room built for <em>the second drink</em></h2>
+   <p>We opened The Gilded Hour in a 1960s print shop with one idea: a bar where nobody rushes you. Low lamps, deep leather booths, a record on when the band isn't playing.</p>
+   <p>Our bartenders press juice twice a night, cut ice by hand and age our own bitters with cardamom, kaffir lime and smoked tea. Tell them what you like and they'll take it from there.</p>
+   <div class="pillars"><div><b>2×</b><span>Fresh juice nightly</span></div><div><b>12</b><span>House syrups</span></div><div><b>64</b><span>Seats, never more</span></div></div>
+   <div class="sig"><i>Ishaan &amp; Leena</i><span>Founders and<br>head bartenders</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- MENU -->
+<section class="sec menu" id="menu">
+ <div class="wrap">
+  <div class="hd rv-in">
+   <svg class="deco" viewBox="0 0 120 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 9h44M76 9h44"/><path d="M60 1l8 8-8 8-8-8z"/><circle cx="60" cy="9" r="2" fill="currentColor"/></svg>
+   <h2>The <em>menu</em></h2>
+   <p class="lead">Changes with the seasons. Every cocktail can be made without alcohol; just ask.</p>
+  </div>
+  <div data-tabs>
+   <div class="tl" role="tablist" aria-label="Menu categories">
+    <button role="tab" id="mt1" aria-controls="mp1" aria-selected="true">Classics</button>
+    <button role="tab" id="mt2" aria-controls="mp2">Signatures</button>
+    <button role="tab" id="mt3" aria-controls="mp3">Zero-proof</button>
+    <button role="tab" id="mt4" aria-controls="mp4">Bites</button>
+   </div>
+   <div class="mp" role="tabpanel" id="mp1" aria-labelledby="mt1">
+    <div class="im"><img src="https://images.unsplash.com/photo-1587223962930-cb7f31384c19?w=800&q=80&auto=format&fit=crop" alt="Golden cocktail in a coupe with a mint garnish" loading="lazy"><span>Done the old way</span></div>
+    <div class="items">
+     <div class="it"><h3>Old Fashioned <b>৳1,100</b></h3><p>Bourbon, demerara, two bitters, orange oils, one big rock.</p></div>
+     <div class="it"><h3>Negroni <b>৳1,050</b></h3><p>Gin, bitter aperitivo, sweet vermouth, stirred long and cold.</p></div>
+     <div class="it"><h3>Dry Martini <b>৳1,150</b></h3><p>Gin or vodka, chilled vermouth, olive or a lemon twist.</p></div>
+     <div class="it"><h3>Whiskey Sour <b>৳1,000</b></h3><p>Rye, lemon, sugar, egg white foam, a dash of aromatic bitters.</p></div>
+     <div class="it"><h3>Daiquiri <b>৳950</b></h3><p>White rum, fresh lime and cane sugar. Shaken hard, served up.</p></div>
+     <div class="it"><h3>Manhattan <b>৳1,150</b></h3><p>Rye whiskey, sweet vermouth, bitters and a brandied cherry.</p></div>
+     <p class="mnote">All spirits poured at 50 ml. Prices include VAT and service.</p>
+    </div>
+   </div>
+   <div class="mp" role="tabpanel" id="mp2" aria-labelledby="mt2" hidden>
+    <div class="im"><img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=800&q=80&auto=format&fit=crop" alt="Dark berry cocktail with dried citrus on a board" loading="lazy"><span>Only at the Hour</span></div>
+    <div class="items">
+     <div class="it"><h3>Gilded Hour <b>৳1,250</b></h3><p>Aged rum, saffron honey, lemon, a whisper of rosewater, gold dust.</p><span class="tg">House favourite</span></div>
+     <div class="it"><h3>Monsoon Smoke <b>৳1,200</b></h3><p>Mezcal, tamarind, smoked salt, green chilli, lime.</p></div>
+     <div class="it"><h3>Black Plum Sour <b>৳1,150</b></h3><p>Gin, black plum shrub, blackberry, egg white, dried orange.</p></div>
+     <div class="it"><h3>Kaffir Collins <b>৳1,050</b></h3><p>Vodka, kaffir lime leaf cordial, ginger, soda, tall and bright.</p></div>
+     <div class="it"><h3>Chai Fashioned <b>৳1,200</b></h3><p>Bourbon infused with masala chai, jaggery, cardamom bitters.</p><span class="tg">Stirred</span></div>
+     <div class="it"><h3>Night Market <b>৳1,150</b></h3><p>Rum, pineapple, green mango, coconut water, toasted cumin.</p></div>
+     <p class="mnote">New signature every month, created by a different member of the team.</p>
+    </div>
+   </div>
+   <div class="mp" role="tabpanel" id="mp3" aria-labelledby="mt3" hidden>
+    <div class="im"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&q=80&auto=format&fit=crop" alt="Tall glass with lime, mint and ice" loading="lazy"><span>All flavour, no proof</span></div>
+    <div class="items">
+     <div class="it"><h3>Garden Spritz <b>৳650</b></h3><p>Cucumber, elderflower, verjus, soda, a sprig of dill.</p></div>
+     <div class="it"><h3>Tamarind Fizz <b>৳600</b></h3><p>Tamarind, smoked salt, ginger beer, lime wheel.</p></div>
+     <div class="it"><h3>Faux Negroni <b>৳700</b></h3><p>Bitter orange, hibiscus, grape and gentian, stirred over ice.</p></div>
+     <div class="it"><h3>Cold Brew Tonic <b>৳550</b></h3><p>Single-origin cold brew, tonic, grapefruit peel.</p></div>
+     <div class="it"><h3>Rose Lassi Sour <b>৳600</b></h3><p>Yoghurt whey, rose, cardamom, lemon, silky foam.</p></div>
+     <div class="it"><h3>House Sodas <b>৳400</b></h3><p>Ginger, lemongrass or green mango, made every afternoon.</p></div>
+     <p class="mnote">Made with the same care, ice and glassware as everything else on the list.</p>
+    </div>
+   </div>
+   <div class="mp" role="tabpanel" id="mp4" aria-labelledby="mt4" hidden>
+    <div class="im"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80&auto=format&fit=crop" alt="Sliced steak with fries and herbs" loading="lazy"><span>Kitchen till midnight</span></div>
+    <div class="items">
+     <div class="it"><h3>Truffle Fries <b>৳550</b></h3><p>Hand-cut, parmesan, truffle salt, garlic aioli.</p></div>
+     <div class="it"><h3>Steak Frites <b>৳1,650</b></h3><p>Grilled striploin, peppercorn butter, crisp fries.</p></div>
+     <div class="it"><h3>Prawn Rolls <b>৳780</b></h3><p>Rice paper, herbs, pickled carrot, peanut dip.</p></div>
+     <div class="it"><h3>Spiced Cashews <b>৳350</b></h3><p>Chilli, curry leaf and sea salt, warm from the pan.</p></div>
+     <div class="it"><h3>Beef Sliders <b>৳890</b></h3><p>Three brioche buns, aged cheddar, burnt onion jam.</p></div>
+     <div class="it"><h3>Burnt Basque Cheesecake <b>৳520</b></h3><p>Caramelised top, salted honey, served with espresso.</p></div>
+     <p class="mnote">Tell your server about any allergies before ordering.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- EVENTS -->
+<section class="sec ev" id="nights">
+ <div class="wrap">
+  <div class="top rv-in"><div><span class="ey l">Every week</span><h2>Our <em>nights</em></h2></div><p class="lead">No cover charge. Tables are held for 15 minutes, so come a little early when the band plays.</p></div>
+  <div class="evg">
+   <article class="ec rv-in"><img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=900&q=80&auto=format&fit=crop" alt="Trumpet player under stage lights" loading="lazy"><div class="in"><span class="day">Wed – Sat</span><h3>Live Jazz</h3><p>The house trio plays standards and bossa nova in two sets. Guest vocalists on Saturdays.</p><span class="tm">9:00 pm – 12:00 am</span></div></article>
+   <article class="ec rv-in"><img src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?w=900&q=80&auto=format&fit=crop" alt="Bartender pouring a cocktail at a lit bar" loading="lazy"><div class="in"><span class="day">Tuesdays</span><h3>Shaker Class</h3><p>Learn three classics with our head bartender. Includes all drinks and a recipe card to take home.</p><span class="tm">7:00 pm · ৳3,500 per person</span></div></article>
+   <article class="ec rv-in"><img src="https://images.unsplash.com/photo-1415886541506-6efc5e4b1786?w=900&q=80&auto=format&fit=crop" alt="Singer on a dark stage" loading="lazy"><div class="in"><span class="day">Sundays</span><h3>Vinyl &amp; Velvet</h3><p>Soul and Motown records spun from our own crates, with half-price classics until 9 pm.</p><span class="tm">6:00 pm – late</span></div></article>
+  </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gal" aria-label="Gallery">
+ <div class="wrap">
+  <div class="gg" id="gg">
+   <button type="button"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&q=80&auto=format&fit=crop" alt="Amber cocktail with a rosemary sprig" loading="lazy"></button>
+   <button type="button"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1000&q=80&auto=format&fit=crop" alt="Three colourful cocktails lined up on the bar" loading="lazy"></button>
+   <button type="button"><img src="https://images.unsplash.com/photo-1560512823-829485b8bf24?w=600&q=80&auto=format&fit=crop" alt="Orange spritz being poured" loading="lazy"></button>
+   <button type="button"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80&auto=format&fit=crop" alt="Iced drink with lime on a wooden board" loading="lazy"></button>
+   <button type="button"><img src="https://images.unsplash.com/photo-1621275471769-e6aa344546d5?w=1000&q=80&auto=format&fit=crop" alt="Rooftop terrace with lanterns at night" loading="lazy"></button>
+   <button type="button"><img src="https://images.unsplash.com/photo-1574096079513-d8259312b785?w=800&q=80&auto=format&fit=crop" alt="Ornate wooden back bar with stained glass" loading="lazy"></button>
+   <button type="button"><img src="https://images.unsplash.com/photo-1609951651556-5334e2706168?w=600&q=80&auto=format&fit=crop" alt="Pink cocktail with rosemary and grapefruit" loading="lazy"></button>
+  </div>
+ </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+ <img id="lbi" src="data:," alt="">
+ <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+ <button class="pv" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <button class="nx" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+ <p id="lbc"></p>
+</div>
+
+<!-- HOURS -->
+<section class="sec hours" id="hours">
+ <img src="https://images.unsplash.com/photo-1574096079513-d8259312b785?w=1800&q=60&auto=format&fit=crop" alt="" loading="lazy">
+ <div class="wrap hg">
+  <div class="card rv-in">
+   <span class="status" id="status"><i></i><span>Checking hours…</span></span>
+   <h3>Opening hours</h3>
+   <ul class="hl" id="hl">
+    <li data-d="1"><span>Monday</span><span>5:00 pm – 1:00 am</span></li>
+    <li data-d="2"><span>Tuesday</span><span>5:00 pm – 1:00 am</span></li>
+    <li data-d="3"><span>Wednesday</span><span>5:00 pm – 1:00 am</span></li>
+    <li data-d="4"><span>Thursday</span><span>5:00 pm – 1:00 am</span></li>
+    <li data-d="5"><span>Friday</span><span>5:00 pm – 2:00 am</span></li>
+    <li data-d="6"><span>Saturday</span><span>5:00 pm – 2:00 am</span></li>
+    <li data-d="0"><span>Sunday</span><span>4:00 pm – 12:00 am</span></li>
+   </ul>
+  </div>
+  <div class="card hh rv-in">
+   <span class="ey">The golden hour</span>
+   <div class="big">50<small>%</small></div><span class="ey" style="margin-bottom:14px">off every classic</span>
+   <p>Every classic cocktail at half price, every day from doors until 7 pm. Snacks on the house at the bar counter.</p>
+   <div class="tms"><span>Daily</span><span>5 – 7 pm</span><span>Sun 4 – 7 pm</span></div>
+   <a class="btn" href="#reserve">Save me a seat</a>
+  </div>
+ </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec rv">
+ <div class="wrap">
+  <div class="hd rv-in"><span class="ey">Kind words</span><h2>What our <em>guests</em> say</h2></div>
+  <div class="press rv-in" aria-label="As featured in">
+   <span class="a">The Evening Ledger</span><span class="b">NIGHTOWL</span><span class="c">CITY&amp;SIP</span><span class="d">dhaka/weekly</span><span class="a">Bar Notes</span>
+  </div>
+  <div class="rg">
+   <figure class="rc rv-in" style="margin:0"><div class="st" aria-label="5 out of 5">★★★★★</div><blockquote>The Chai Fashioned is the best drink I've had in this city. The bartender remembered my order on my second visit.</blockquote><figcaption class="who"><span class="av" style="background:#c9a25a">TS</span><div><b>Tahmid S.</b><span>Regular since 2021</span></div></figcaption></figure>
+   <figure class="rc ft rv-in" style="margin:0"><div class="st" aria-label="5 out of 5">★★★★★</div><blockquote>"A grown-up room with serious drinks and no attitude. Go on a jazz night and stay for the second set."</blockquote><figcaption class="who"><span class="av" style="background:#efe4cc">EL</span><div><b>The Evening Ledger</b><span>Best New Bar, 2024</span></div></figcaption></figure>
+   <figure class="rc rv-in" style="margin:0"><div class="st" aria-label="5 out of 5">★★★★★</div><blockquote>I don't drink, and for once I had more choice than the people I was with. The Faux Negroni is wonderful.</blockquote><figcaption class="who"><span class="av" style="background:#b98a8a">NR</span><div><b>Nadia R.</b><span>Birthday booking</span></div></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- RESERVE -->
+<section class="sec res" id="reserve">
+ <div class="wrap g">
+  <div class="rv-in">
+   <span class="ey l">Visit us</span>
+   <h2>Book a <em>table</em></h2>
+   <p class="lead">We keep a third of the room for walk-ins. For groups of seven or more, call us and we'll set up a booth.</p>
+   <div class="info">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Find us</b><p>House 24, Road 11, Banani, Dhaka 1213<br>Unmarked brass door, first floor</p></div></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><div><b>Call</b><a href="tel:+8801700000000">017 00000000</a></div></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><div><b>Email</b><a href="mailto:hello@example.com">hello@example.com</a></div></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 21V9l6-5 6 5v12"/><path d="M10 21v-6h4v6"/></svg><div><b>Dress code</b><p>Smart casual. No sportswear after 9 pm.</p></div></div>
+   </div>
+  </div>
+  <form class="rf rv-in" id="rf" action="/_forms/contact" method="post">
+   <h3>Reserve</h3>
+   <p class="sub">We'll text you within the hour to confirm.</p>
+   <div class="r3">
+    <div class="f"><label for="rd">Date</label><input id="rd" name="date" type="date" required></div>
+    <div class="f"><label for="rt">Time</label><select id="rt" name="time" required></select></div>
+    <div class="f"><label for="rg">Guests</label><select id="rg" name="guests" required><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+   </div>
+   <div class="r2">
+    <div class="f"><label for="rn">Name</label><input id="rn" name="name" autocomplete="name" required></div>
+    <div class="f"><label for="rp">Phone</label><input id="rp" name="phone" type="tel" autocomplete="tel" placeholder="017 00000000" required></div>
+   </div>
+   <div class="f full"><label for="ro">Occasion or note (optional)</label><textarea id="ro" name="message" placeholder="Birthday, anniversary, seat near the band…"></textarea></div>
+   <input type="hidden" name="form" value="table-booking">
+   <button class="btn" type="submit">Request my table</button>
+   <p class="fine">You must be 21 or older to book. We hold tables for 15 minutes.</p>
+   <div class="ok" id="ok" hidden><svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="27" cy="27" r="25"/><path d="M16 28l7 7 15-16"/></svg><h3>See you soon</h3><p id="okm">Your request is in. We'll text you shortly to confirm.</p></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="ftr">
+ <div class="wrap">
+  <div class="fg">
+   <div>
+    <a class="logo" href="#top"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 3l17 17-17 17L3 20z"/><path d="M20 9l11 11-11 11L9 20z"/><path d="M14 17h12l-6 8z" fill="currentColor" stroke="none"/><path d="M20 25v5M17 30h6"/></svg><span><b>The Gilded Hour</b></span></a>
+    <p>A cocktail bar for slow evenings, good music and the drink you didn't know you wanted.</p>
+    <div class="soc">
+     <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+     <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+     <a href="#" aria-label="Spotify playlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M7.5 10c3-1 6.5-.7 9 .8M8 13c2.5-.7 5-.5 7 .7M8.7 15.8c1.8-.4 3.6-.3 5 .5"/></svg></a>
+    </div>
+   </div>
+   <div><h4>Visit</h4><ul><li><a href="#reserve">Book a table</a></li><li><a href="#hours">Opening hours</a></li><li><a href="#nights">Weekly nights</a></li><li><a href="#reserve">Private hire</a></li></ul></div>
+   <div><h4>Drink</h4><ul><li><a href="#menu">Classics</a></li><li><a href="#menu">Signatures</a></li><li><a href="#menu">Zero-proof</a></li><li><a href="#menu">Bites</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="tel:+8801700000000">017 00000000</a></li><li><a href="mailto:hello@example.com">hello@example.com</a></li><li><a href="#reserve">Road 11, Banani</a></li></ul></div>
+  </div>
+  <div class="age"><b>21+</b><span>We serve alcohol only to guests aged 21 and over. Please drink responsibly and never drink and drive.</span></div>
+  <div class="bot"><span>© 2026 The Gilded Hour. All rights reserved.</span><span><a href="#">Privacy</a> · <a href="#">House rules</a></span></div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ /* header + mobile menu */
+ var hdr=document.querySelector('.hdr'),tog=document.querySelector('.mtog'),mn=document.getElementById('mnav');
+ addEventListener('scroll',function(){hdr.classList.toggle('sc',scrollY>10)},{passive:true});
+ function setMenu(open){mn.hidden=!open;tog.setAttribute('aria-expanded',open);tog.setAttribute('aria-label',open?'Close menu':'Open menu');tog.querySelector('.o').hidden=open;tog.querySelector('.c').hidden=!open;document.body.style.overflow=open?'hidden':''}
+ tog.addEventListener('click',function(){setMenu(mn.hidden)});
+ mn.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+ addEventListener('keydown',function(e){if(e.key==='Escape'&&!mn.hidden){setMenu(false);tog.focus()}});
+ addEventListener('resize',function(){if(innerWidth>1100&&!mn.hidden)setMenu(false)});
+
+ /* tabs */
+ document.querySelectorAll('[data-tabs]').forEach(function(root){
+  var tabs=[].slice.call(root.querySelectorAll('[role=tab]'));
+  function sel(i,f){tabs.forEach(function(t,j){var on=i===j;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on});if(f)tabs[i].focus()}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(i)});t.addEventListener('keydown',function(e){var n=null,L=tabs.length;if(e.key==='ArrowRight')n=(i+1)%L;else if(e.key==='ArrowLeft')n=(i-1+L)%L;else if(e.key==='Home')n=0;else if(e.key==='End')n=L-1;if(n!==null){e.preventDefault();sel(n,true)}})});
+  sel(0);
+ });
+
+ /* lightbox */
+ var btns=[].slice.call(document.querySelectorAll('#gg button')),lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc'),cur=0,last=null;
+ function show(i){cur=(i+btns.length)%btns.length;var im=btns[cur].querySelector('img');lbi.src=im.src.replace(/w=\d+/,'w=1800');lbi.alt=im.alt;lbc.textContent=im.alt+'  ·  '+(cur+1)+' / '+btns.length}
+ function open(i){last=document.activeElement;show(i);lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+ function close(){lb.hidden=true;document.body.style.overflow='';if(last)last.focus()}
+ btns.forEach(function(b,i){b.setAttribute('aria-label','Open photo: '+b.querySelector('img').alt);b.addEventListener('click',function(){open(i)})});
+ lb.querySelector('.x').addEventListener('click',close);
+ lb.querySelector('.pv').addEventListener('click',function(){show(cur-1)});
+ lb.querySelector('.nx').addEventListener('click',function(){show(cur+1)});
+ lb.addEventListener('click',function(e){if(e.target===lb)close()});
+ addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')show(cur+1);else if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='Tab'){var f=[].slice.call(lb.querySelectorAll('button')),a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+
+ /* open now (bar time = Asia/Dhaka) */
+ var H={0:[16,24],1:[17,25],2:[17,25],3:[17,25],4:[17,25],5:[17,26],6:[17,26]};
+ function dhakaNow(){try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dhaka',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),h:+o.hour+(+o.minute)/60}}catch(e){var n=new Date();return{d:n.getDay(),h:n.getHours()+n.getMinutes()/60}}}
+ function fmt(h){h=h%24;var hh=Math.floor(h),ap=hh>=12?'pm':'am',x=hh%12||12;return x+(h%1?':'+String(Math.round(h%1*60)).padStart(2,'0'):'')+' '+ap}
+ function status(){
+  var n=dhakaNow(),st=document.getElementById('status'),lbl=st.querySelector('span'),open=false,msg;
+  var y=(n.d+6)%7,today=H[n.d],yd=H[y];
+  if(yd[1]>24&&n.h<yd[1]-24){open=true;msg='Open now · until '+fmt(yd[1])}
+  else if(n.h>=today[0]&&n.h<today[1]){open=true;msg=(n.h<19&&n.h>=today[0]?'Open now · happy hour till 7 pm':'Open now · until '+fmt(today[1]))}
+  else if(n.h<today[0]){msg='Closed · opens today at '+fmt(today[0])}
+  else{msg='Closed · opens tomorrow at '+fmt(H[(n.d+1)%7][0])}
+  st.className='status '+(open?'on':'off');lbl.textContent=msg;
+  document.querySelectorAll('#hl li').forEach(function(li){li.classList.toggle('today',+li.dataset.d===(open&&n.h<6?y:n.d))});
+ }
+ status();setInterval(status,60000);
+
+ /* booking form */
+ var rd=document.getElementById('rd'),rt=document.getElementById('rt');
+ var t=new Date(),iso=new Date(t.getTime()-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);rd.min=iso;rd.value=iso;
+ function slots(){var d=new Date(rd.value+'T12:00').getDay(),h=H[isNaN(d)?1:d],o='';for(var x=h[0];x<=h[1]-1.5;x+=.5){o+='<option value="'+fmt(x)+'"'+(x===20?' selected':'')+'>'+fmt(x)+'</option>'}rt.innerHTML=o}
+ rd.addEventListener('change',slots);slots();
+ var rf=document.getElementById('rf');
+ rf.addEventListener('submit',function(e){
+  if(location.protocol==='file:'||!rf.checkValidity())return;
+  e.preventDefault();var fd=new FormData(rf);
+  fetch(rf.action,{method:'POST',body:fd}).catch(function(){}).then(function(){
+   [].forEach.call(rf.children,function(c){if(c.id!=='ok')c.hidden=true});
+   document.getElementById('okm').textContent='Table for '+fd.get('guests')+' on '+new Date(fd.get('date')+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+' at '+fd.get('time')+'. We’ll text '+fd.get('phone')+' to confirm.';
+   document.getElementById('ok').hidden=false;
+  });
+ });
+
+ /* reveal */
+ var els=document.querySelectorAll('.rv-in');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vis');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){io.observe(el)})}else els.forEach(function(el){el.classList.add('vis')});
+})();
+</script>
+</body>
+</html>

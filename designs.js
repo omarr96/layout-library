@@ -7476,6 +7476,91 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "landing-pages",
+      "slug": "linden-yoga",
+      "title": "Linden Yoga House · Yoga class",
+      "desc": "Oat, sage and clay yoga studio page: class tabs, a live weekly schedule, teachers, monthly/yearly pricing, reviews slider, FAQ and a free-first-class form.",
+      "tags": [
+        "Yoga",
+        "Fitness"
+      ],
+      "date": "2026-12-03",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/linden-yoga/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "gilded-hour-bar",
+      "title": "The Gilded Hour · Cocktail bar",
+      "desc": "Dark art-deco speakeasy page: drinks menu tabs, weekly nights, gallery lightbox, live open-now hours and a table booking form.",
+      "tags": [
+        "Bar",
+        "Restaurant"
+      ],
+      "date": "2026-12-03",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/gilded-hour-bar/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "arden-vale-law",
+      "title": "Arden & Vale · Law firm",
+      "desc": "Deep green and cream law firm page: practice areas, numbered approach, case results, team, testimonials, fees, FAQ and a consultation form.",
+      "tags": [
+        "Law",
+        "Services"
+      ],
+      "date": "2026-12-03",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/arden-vale-law/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "merewell-skin",
+      "title": "Merewell Skin Lab · Skin care",
+      "desc": "Clinical-luxe skin care page: bestsellers with a working bag count, ingredients, a 3-question skin quiz, results, reviews slider and a discount sign-up.",
+      "tags": [
+        "Beauty",
+        "Shop"
+      ],
+      "date": "2026-12-03",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/merewell-skin/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "iron-ash-tattoo",
+      "title": "Iron & Ash · Tattoo studio",
+      "desc": "Black, bone and red tattoo studio page: style marquee, artists, filterable portfolio with lightbox, process, pricing, aftercare and an 18+ booking form.",
+      "tags": [
+        "Tattoo",
+        "Creative"
+      ],
+      "date": "2026-12-03",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/iron-ash-tattoo/index.html"
+        }
+      ]
+    },
+    {
       "cat": "mobile",
       "slug": "void-theme",
       "title": "Void Theme",
