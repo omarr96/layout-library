@@ -5561,6 +5561,23 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "section-layouts",
+      "slug": "features-studio",
+      "title": "Features studio · 10 feature sections",
+      "desc": "Ten feature sections for real businesses: icon cards with live mini UI, cards over a clinic photo, a dark SaaS bento, a hotel photo bento, numbered lists around a smart bottle and an e-bike, vertical and pill feature tabs with pictures, a coworking icon grid of six, and a skincare big-plus-two layout.",
+      "tags": [
+        "Features",
+        "Bento"
+      ],
+      "date": "2026-12-02",
+      "pages": [
+        {
+          "label": "All 10 features",
+          "href": "sections/features-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "industry-landing",
       "slug": "il-10-waste-collection",
       "title": "Kerbwise",
