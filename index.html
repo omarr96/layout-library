@@ -89,6 +89,15 @@ section { margin-top: 44px; }
 .pages a { flex: none; white-space: nowrap; font-size: 12px; padding: 3px 9px; border: 1px solid var(--line2); border-radius: 99px; color: var(--ink); }
 .pages a:hover { background: var(--soft); }
 .empty { padding: 60px 20px; text-align: center; color: var(--mut); }
+.types { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; position: sticky; top: 0; z-index: 5; background: var(--bg, #fff); padding: 12px 0; border-bottom: 1px solid var(--line); }
+.types a { font-size: 13px; padding: 5px 12px; border-radius: 99px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; background: #fff; white-space: nowrap; }
+.types a:hover { border-color: var(--ink); }
+.types a span { color: var(--faint); margin-left: 4px; }
+.sub { margin: 0 0 36px; scroll-margin-top: 70px; }
+.sub .sh h2 { font-size: 16px; }
+.kind { margin: 4px 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); }
+.kind + .grid { margin-bottom: 18px; }
+@media (max-width: 860px) { .types a, .kind { font-size: 14px; } .types { flex-wrap: nowrap; overflow-x: auto; margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px; } }
 
 .menu-btn { display: none; }
 
@@ -127,7 +136,7 @@ section { margin-top: 44px; }
 
 <script src="designs.js"></script>
 <script>
-const { cats: CATS, items: ITEMS } = window.DESIGNS;
+const { cats: CATS, items: ITEMS, groups: GROUPS = {} } = window.DESIGNS;
 const COLORS = { 'site-builder': '#6d5dfc', 'site-dashboard': '#111113', 'woocommerce': '#4f5a3a', 'checkout-account': '#0e7490', 'admin-support': '#b45309', 'landing-pages': '#be185d', 'mobile': '#475569', 'docs': '#0f766e', 'local-business': '#c2410c', 'personal-creative': '#7c3aed', 'community': '#0369a1', 'small-shops': '#be123c' };
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -166,6 +175,14 @@ function render() {
   $('#sub').textContent = c ? c.desc : `${list.length} HTML mockups for the site builder, DiviMerc and other projects.`;
   let html;
   if (!list.length) html = `<div class="empty">No designs match “${esc(state.q)}”.</div>`;
+  else if (state.sort === 'cat' && c && GROUPS[c.id] && !q) {
+    const gs = GROUPS[c.id].map(g => ({ ...g, l: list.filter(i => i.group === g.id) })).filter(g => g.l.length);
+    const part = (l, label) => l.length ? `<div class="kind">${label}</div><div class="grid">${l.map(card).join('')}</div>` : '';
+    html = `<nav class="types" aria-label="Section types">${gs.map(g => `<a href="#t-${g.id}">${esc(g.name)}<span>${g.l.length}</span></a>`).join('')}</nav>`
+      + gs.map(g => `<section class="sub" id="t-${g.id}"><div class="sh"><h2>${esc(g.name)}</h2><span class="n">${g.l.length}</span></div>`
+        + (g.id === 'index' ? `<div class="grid">${g.l.map(card).join('')}</div>` : part(g.l.filter(i => i.kind === 'set'), 'Studios & overviews (many sections on one page)') + part(g.l.filter(i => i.kind !== 'set'), 'Single sections'))
+        + `</section>`).join('');
+  }
   else if (state.sort === 'cat') {
     html = CATS.filter(c => list.some(i => i.cat === c.id)).map(c => { const l = list.filter(i => i.cat === c.id);
       return `<section id="${c.id}"><div class="sh"><h2><i style="background:${COLORS[c.id]}"></i>${c.name}</h2><span class="n">${l.length}</span><p>${c.desc}</p></div><div class="grid">${l.map(card).join('')}</div></section>`; }).join('');
@@ -200,6 +217,10 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 }), { rootMargin: '300px' });
 function previews() { document.querySelectorAll('.shot').forEach(s => { ro.observe(s); io.observe(s); }); }
 
+$('#out').addEventListener('click', e => {
+  const a = e.target.closest('.types a'); if (!a) return;
+  e.preventDefault(); document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+});
 $('#menu').addEventListener('click', e => {
   const a = e.target.closest('[data-cat]'); if (!a) return;
   e.preventDefault(); state.cat = a.dataset.cat; render(); scrollTo({ top: 0 });
@@ -210,6 +231,7 @@ document.querySelector('.sort').addEventListener('click', e => {
 });
 $('#q').addEventListener('input', e => { state.q = e.target.value.trim(); if (state.q) state.cat = 'all'; render(); });
 addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); } });
+if (CATS.some(c => '#' + c.id === location.hash)) state.cat = location.hash.slice(1);
 render();
 </script>
 </body>

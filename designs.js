@@ -1274,3979 +1274,19 @@ window.DESIGNS = {
     },
     {
       "cat": "section-layouts",
-      "slug": "rk-gallery",
-      "title": "Restaurant kit · all sections",
-      "desc": "Gallery of every restaurant section: headers, heroes, signature dishes, menus, story, booking and footers.",
+      "slug": "sections-by-type",
+      "title": "All sections · sorted by type",
+      "desc": "One page listing every section layout and studio, grouped by type: headers, heroes, features, pricing, footers and more.",
       "tags": [
-        "Gallery"
+        "Index"
       ],
-      "date": "2026-11-28",
+      "date": "2026-12-03",
+      "group": "index",
+      "kind": "set",
       "pages": [
         {
-          "label": "Gallery",
-          "href": "sections/restaurant-kit/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-01-classic-bistro",
-      "title": "Header 01 · Classic · Copper Pot Bistro",
-      "desc": "Header: logo left, pill links centred, phone and a Book a table button right; sticky with a shadow on scroll; dropdown menu on phones. Learn: the classic restaurant bar, one clear booking action.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-01-classic-bistro.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-02-centred-trattoria",
-      "title": "Header 02 · Centred logo · Trattoria Nonna Lucia",
-      "desc": "Header: crest logo centred between two groups of small-caps links, double rule underneath; round burger and reserve icon on phones. Learn: symmetry for an elegant, traditional feel.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-02-centred-trattoria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-03-transparent-steakhouse",
-      "title": "Header 03 · Transparent → solid · Ember & Oak",
-      "desc": "Header: transparent over a full-screen photo, turns solid with a brass line and shrinks after scrolling; side drawer on phones. Learn: let the hero photo breathe, keep the nav readable on scroll.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-03-transparent-steakhouse.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-04-pill-seafood",
-      "title": "Header 04 · Floating pill · Saltwater Shack",
-      "desc": "Header: floating frosted pill bar that hides on scroll down and returns on scroll up; call icon and Order button. Learn: a light, modern bar that stays out of the way.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-04-pill-seafood.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-05-tworow-indian",
-      "title": "Header 05 · Two rows · Masala Lane",
-      "desc": "Header: top bar with live open/closed, phone, map and delivery partners, then the main nav bar that stays sticky. Learn: put practical info (hours, phone, delivery) above the nav.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-05-tworow-indian.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-06-minimal-sushi",
-      "title": "Header 06 · Minimal + full-screen menu · Kaze Omakase",
-      "desc": "Header: only a logo and a Menu button; full-screen overlay menu with numbered links, seatings and contact. Learn: minimal chrome for a calm, premium brand.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-06-minimal-sushi.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-07-bold-burger",
-      "title": "Header 07 · Bold · Big Flip Burgers",
-      "desc": "Header: huge two-line logo, chunky hard-shadow buttons, a looping specials ticker. Learn: loud, playful type for street food and burgers.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-07-bold-burger.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-08-order-book-taqueria",
-      "title": "Header 08 · Order + Book · La Calaca Taqueria",
-      "desc": "Header: Order online and Book joined as one split control, each opening a small popover (pickup/delivery choice, mini booking form); docks to the bottom on phones. Learn: two key actions side by side, no page change needed.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-08-order-book-taqueria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-09-vertical-finedining",
-      "title": "Header 09 · Vertical side header · Maison Céleste",
-      "desc": "Header: fixed vertical sidebar with wordmark, serif nav, award line, hours, address and Reserve; scroll-spy; left drawer on phones. Learn: an editorial, magazine-like layout for fine dining.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-09-vertical-finedining.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-header-10-bilingual-kacchi",
-      "title": "Header 10 · EN / বাংলা + Open now · Puran Dhaka Kacchi Ghar",
-      "desc": "Header: EN / বাংলা switch that changes the nav and page language, plus a live Open now badge from the visitor's clock. Learn: bilingual sites for local customers, honest opening status.",
-      "tags": [
-        "Restaurant",
-        "Header"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Header",
-          "href": "sections/restaurant-kit/headers/header-10-bilingual-kacchi.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-01-fullbleed-mezze",
-      "title": "Hero 01 · Full-bleed food photo · Olive & Ember",
-      "desc": "Hero: edge-to-edge overhead food photo with a slow zoom, headline bottom-left, facts and open-now status bottom-right. Learn: let one great food photo sell the place.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-01-fullbleed-mezze.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-02-split-vegan",
-      "title": "Hero 02 · Split photo + text · Greenhouse Kitchen",
-      "desc": "Hero: text beside an arch-framed photo with a floating Bowl of the week card and a stamp; photo on top on phones. Learn: balanced split layout with one featured dish.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-02-split-vegan.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-03-video-wok",
-      "title": "Hero 03 · Video background · Wok & Flame",
-      "desc": "Hero: full-screen looping cooking video under huge condensed type, with a pause button and poster image fallback. Learn: motion and fire to show energy; always give a pause control.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-03-video-wok.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-04-bigtype-taqueria",
-      "title": "Hero 04 · Big type only · La Lumbre",
-      "desc": "Hero: no photo, giant type where the filling word cycles, plus a specials ticker. Learn: personality through typography alone.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-04-bigtype-taqueria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-05-collage-bakery",
-      "title": "Hero 05 · Photo collage · Crumb & Kettle",
-      "desc": "Hero: five-photo collage with a Fresh at 6 am badge and today's hours. Learn: many small moments (bread, coffee, room) tell a fuller story.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-05-collage-bakery.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-06-slider-trattoria",
-      "title": "Hero 06 · Slider · Nonna Rosa",
-      "desc": "Hero: four-slide crossfade slider, each slide its own story, with progress dots, arrows, keys and pause. Learn: several messages in one spot without clutter.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-06-slider-trattoria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-07-centred-rawbar",
-      "title": "Hero 07 · Centred dish · Tide & Salt",
-      "desc": "Hero: one dish centred on a plain cream ground with labelled leader lines to its parts and the name split around it. Learn: product-style focus on a single plate.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-07-centred-rawbar.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-08-dark-tasting",
-      "title": "Hero 08 · Dark moody · Maison Obscura",
-      "desc": "Hero: near-black and gold fine dining with a candle-like spotlight following the cursor over a dim dining photo. Learn: mood and restraint for a tasting menu.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-08-dark-tasting.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-09-illustrated-brunch",
-      "title": "Hero 09 · Illustrated & playful · Sunny Side",
-      "desc": "Hero: hand-drawn SVG brunch scene with a poke-the-egg easter egg and chunky buttons. Learn: illustration and play for a friendly, casual brand.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-09-illustrated-brunch.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-hero-10-booking-indian",
-      "title": "Hero 10 · Booking bar in hero · Lantern House",
-      "desc": "Hero: photo hero with a booking bar (date, time, guests) that finds the nearest free tables. Learn: start the booking right where people land.",
-      "tags": [
-        "Restaurant",
-        "Hero"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/restaurant-kit/heroes/hero-10-booking-indian.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-signature-01-big-cards",
-      "title": "Signature 01 · Big photo cards · Smokestack & Pine",
-      "desc": "Signature dishes: dark poster grid of big photo cards, one double-height, name, price and tags over the photo; description slides in on hover. Learn: let the best dishes be the biggest thing.",
-      "tags": [
-        "Restaurant",
-        "Signature"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Signature",
-          "href": "sections/restaurant-kit/signature/signature-01-big-cards.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-signature-02-slider",
-      "title": "Signature 02 · Slider · Kohaku Izakaya",
-      "desc": "Signature dishes: split slider of six plates with the native dish name, description, drink pairing, allergy note and price; swipe, keys, autoplay with pause. Learn: one dish at a time, with full detail.",
-      "tags": [
-        "Restaurant",
-        "Signature"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Signature",
-          "href": "sections/restaurant-kit/signature/signature-02-slider.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-signature-03-alternating",
-      "title": "Signature 03 · Alternating rows · Thalassa Taverna",
-      "desc": "Signature dishes: four numbered rows alternating photo and text, with native names and a serves / allergens / price line. Learn: a calm reading rhythm for storytelling.",
-      "tags": [
-        "Restaurant",
-        "Signature"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Signature",
-          "href": "sections/restaurant-kit/signature/signature-03-alternating.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-signature-04-hero-plus-small",
-      "title": "Signature 04 · Hero dish + small ones · Bếp Mây",
-      "desc": "Signature dishes: one big featured dish card with a handwritten sticker beside four small dish cards with heat meters. Learn: clear hierarchy, one star plus supporting dishes.",
-      "tags": [
-        "Restaurant",
-        "Signature"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Signature",
-          "href": "sections/restaurant-kit/signature/signature-04-hero-plus-small.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-signature-05-ingredients-story",
-      "title": "Signature 05 · Ingredients & story · Limón Cevichería",
-      "desc": "Signature dishes: one dish photo with numbered ingredient hotspots, the founder's story and a prep timeline. Learn: explain why a dish is special, ingredient by ingredient.",
-      "tags": [
-        "Restaurant",
-        "Signature"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Signature",
-          "href": "sections/restaurant-kit/signature/signature-05-ingredients-story.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-01-tabs-mezze",
-      "title": "Menu 01 · Tabs by category · Cedar & Sumac",
-      "desc": "Menu: tabs by category (with native names) over a two-column grid of dishes. Learn: split a long menu so people find their section fast.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-01-tabs-mezze.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-02-dotted-bistro",
-      "title": "Menu 02 · Dotted line to price · Maison Lulu",
-      "desc": "Menu: two columns with a dotted line from each dish to its price, house classics starred, a boxed set menu. Learn: price clarity, the dotted leader.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-02-dotted-bistro.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-03-photo-cards-brunch",
-      "title": "Menu 03 · Photo cards · Sunday Yolk",
-      "desc": "Menu: photo cards with a price tab on each photo, Best seller / New badges and a save-a-dish heart. Learn: photos sell casual food; badges guide choice.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-03-photo-cards-brunch.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-04-thumbs-ramen",
-      "title": "Menu 04 · List with thumbnails · Kumo Ramen Bar",
-      "desc": "Menu: dark list with small round dish thumbnails, native names, allergen chips and spice dots; tap a thumbnail for a larger photo. Learn: a scannable list with just enough visual cue.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-04-thumbs-ramen.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-05-printed-trattoria",
-      "title": "Menu 05 · Printed-menu look · Trattoria Nonna Pia",
-      "desc": "Menu: a one-page paper menu on a wood background with a double border and a Print button. Learn: the printed-menu look builds charm and trust.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-05-printed-trattoria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-06-accordion-bangla",
-      "title": "Menu 06 · Accordion · Shorshe Ghor",
-      "desc": "Menu: accordion of menu sections with Bangla dish names and ৳ prices, Expand all / Collapse all. Learn: long menus stay short on phones.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-06-accordion-bangla.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-07-chalkboard-seafood",
-      "title": "Menu 07 · Chalkboard · The Salty Gull",
-      "desc": "Menu: chalkboard in a wooden frame with today's catch, a crossed-out sold-out dish and an easy-read text switch. Learn: daily-changing menus feel fresh; keep readability.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-07-chalkboard-seafood.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-08-tasting-finedining",
-      "title": "Menu 08 · Tasting menu · Halcyon",
-      "desc": "Menu: tasting menu of eight numbered courses on a timeline, tasting/garden switch and wine pairing that updates the price. Learn: present courses as a journey with a clear total.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-08-tasting-finedining.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-09-filters-thai",
-      "title": "Menu 09 · Filters · Baan Phrik",
-      "desc": "Menu: filter buttons (vegetarian, vegan, spicy, gluten-free, nut-free) over dish cards, live count and empty state. Learn: help people with diets find what they can eat.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-09-filters-thai.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-menu-10-featured-taqueria",
-      "title": "Menu 10 · Featured dish + list · Casa Maíz",
-      "desc": "Menu: a big Dish of the week card next to a list of tacos, small plates and drinks; combo option changes the price. Learn: feature one dish, keep the rest simple.",
-      "tags": [
-        "Restaurant",
-        "Menu"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Menu",
-          "href": "sections/restaurant-kit/menus/menu-10-featured-taqueria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-deal-01-package-cards",
-      "title": "Deal 01 · Package cards · Sofra Meyhane",
-      "desc": "Set menus & deals: three package cards side by side, the middle one highlighted as most booked, weekday/weekend price switch. Learn: compare packages at a glance, steer to the best one.",
-      "tags": [
-        "Restaurant",
-        "Deal"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Deal",
-          "href": "sections/restaurant-kit/deals/deal-01-package-cards.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-deal-02-todays-special",
-      "title": "Deal 02 · Today's special · Saigon Mint Kitchen",
-      "desc": "Set menus & deals: today's special strip chosen by weekday, a day picker and a serving-now / sold-out status. Learn: a reason to come today.",
-      "tags": [
-        "Restaurant",
-        "Deal"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Deal",
-          "href": "sections/restaurant-kit/deals/deal-02-todays-special.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-deal-03-family-packs",
-      "title": "Deal 03 · Combo / family packs · Crispy Hen Co.",
-      "desc": "Set menus & deals: combo / family pack cards with a people control that updates pieces, total, per-person price and savings. Learn: show the value of ordering for a group.",
-      "tags": [
-        "Restaurant",
-        "Deal"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Deal",
-          "href": "sections/restaurant-kit/deals/deal-03-family-packs.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-deal-04-happy-hour",
-      "title": "Deal 04 · Happy-hour banner · Azotea 31",
-      "desc": "Set menus & deals: happy-hour banner with a live on-now / starts-in countdown and the weekly happy-hour times. Learn: urgency from real times.",
-      "tags": [
-        "Restaurant",
-        "Deal"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Deal",
-          "href": "sections/restaurant-kit/deals/deal-04-happy-hour.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-story-01-chef-portrait-quote",
-      "title": "Story 01 · Chef portrait + quote · Kappo Tsukiyo",
-      "desc": "Our story: chef portrait with a big quote, stats and a Read his story expander. Learn: a face and a voice make the place personal.",
-      "tags": [
-        "Restaurant",
-        "Story"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Story",
-          "href": "sections/restaurant-kit/story/story-01-chef-portrait-quote.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-story-02-family-timeline",
-      "title": "Story 02 · Family timeline · Trattoria Ferrante",
-      "desc": "Our story: family history timeline of four generations as year tabs with photo panels. Learn: heritage builds trust.",
-      "tags": [
-        "Restaurant",
-        "Story"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Story",
-          "href": "sections/restaurant-kit/story/story-02-family-timeline.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-story-03-photo-collage",
-      "title": "Story 03 · Photo collage + text · Taberna Lumbre",
-      "desc": "Our story: tilted photo-print collage with a founding-year stamp beside the story; photos open in a viewer. Learn: casual, warm storytelling.",
-      "tags": [
-        "Restaurant",
-        "Story"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Story",
-          "href": "sections/restaurant-kit/story/story-03-photo-collage.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-story-04-since-1985",
-      "title": "Story 04 · Since 1985 big number · Lou's Lunch Counter",
-      "desc": "Our story: a giant photo-filled founding year with counting stats and an old-vs-today price card. Learn: one big number says how long you've been trusted.",
-      "tags": [
-        "Restaurant",
-        "Story"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Story",
-          "href": "sections/restaurant-kit/story/story-04-since-1985.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-story-05-kitchen-process",
-      "title": "Story 05 · Kitchen process · Fieldstone",
-      "desc": "Our story: kitchen process in five steps (source, prep, fire, plate, pass) as a sideways photo strip. Learn: show the work behind the food.",
-      "tags": [
-        "Restaurant",
-        "Story"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Story",
-          "href": "sections/restaurant-kit/story/story-05-kitchen-process.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-gallery-01-masonry-lightbox",
-      "title": "Gallery 01 · Masonry grid · Osteria Fumo",
-      "desc": "Inside the restaurant: masonry photo grid with category filters and a full lightbox (keys, swipe). Learn: let people browse the room, food and terrace.",
-      "tags": [
-        "Restaurant",
-        "Gallery"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/restaurant-kit/gallery/gallery-01-masonry-lightbox.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-gallery-02-slider",
-      "title": "Gallery 02 · Slider · The Velvet Ledger",
-      "desc": "Inside the restaurant: dark split slider with room names, a peeking next photo and a thumbnail strip. Learn: tour the spaces one by one.",
-      "tags": [
-        "Restaurant",
-        "Gallery"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/restaurant-kit/gallery/gallery-02-slider.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-gallery-03-big-small-mosaic",
-      "title": "Gallery 03 · Big + small mosaic · Saltbush Café",
-      "desc": "Inside the restaurant: big feature photo with small tiles; tap a tile to swap it into the big spot. Learn: one hero image with variety around it.",
-      "tags": [
-        "Restaurant",
-        "Gallery"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/restaurant-kit/gallery/gallery-03-big-small-mosaic.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-gallery-04-social-feed",
-      "title": "Gallery 04 · Instagram feed look · Tacos El Columpio",
-      "desc": "Inside the restaurant: Instagram-style profile with story highlights, a 3-column photo grid and a post popup. Learn: social proof and a lively, current feel.",
-      "tags": [
-        "Restaurant",
-        "Gallery"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/restaurant-kit/gallery/gallery-04-social-feed.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-review-01-quote-cards-paprika-lane",
-      "title": "Review 01 · Quote cards · Paprika Lane",
-      "desc": "Guest reviews: masonry quote cards with the dish ordered, filter chips, read more and a Google rating card. Learn: real, specific reviews persuade.",
-      "tags": [
-        "Restaurant",
-        "Review"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Review",
-          "href": "sections/restaurant-kit/reviews/review-01-quote-cards-paprika-lane.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-review-02-big-quote-marea-alta",
-      "title": "Review 02 · Big single quote · Marea Alta",
-      "desc": "Guest reviews: one huge quote beside a photo with highlighted phrases. Learn: a single strong review can carry the section.",
-      "tags": [
-        "Restaurant",
-        "Review"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Review",
-          "href": "sections/restaurant-kit/reviews/review-02-big-quote-marea-alta.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-review-03-slider-dumpling-theory",
-      "title": "Review 03 · Slider · Dumpling Theory",
-      "desc": "Guest reviews: reviews styled as order tickets in a slider with autoplay and pause. Learn: many voices without a long page.",
-      "tags": [
-        "Restaurant",
-        "Review"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Review",
-          "href": "sections/restaurant-kit/reviews/review-03-slider-dumpling-theory.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-review-04-rating-summary-nasi-kopi",
-      "title": "Review 04 · Rating summary + quotes · Nasi & Kopi",
-      "desc": "Guest reviews: Google rating summary with star bars that filter the reviews, sort, sub-scores and owner replies. Learn: an honest overall score plus the detail behind it.",
-      "tags": [
-        "Restaurant",
-        "Review"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Review",
-          "href": "sections/restaurant-kit/reviews/review-04-rating-summary-nasi-kopi.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-event-01-spaces",
-      "title": "Event 01 · Spaces as photo cards · The Linden Room",
-      "desc": "Private dining & events: rooms as photo cards with seated/standing capacity and minimum spend; a guest slider shows which rooms fit. Learn: help groups pick the right space.",
-      "tags": [
-        "Restaurant",
-        "Event"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Event",
-          "href": "sections/restaurant-kit/events/event-01-spaces.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-event-02-catering-steps",
-      "title": "Event 02 · Catering steps · Masala Mehfil",
-      "desc": "Private dining & events: catering in four clear steps with a progress line and photo. Learn: make a big event feel simple.",
-      "tags": [
-        "Restaurant",
-        "Event"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Event",
-          "href": "sections/restaurant-kit/events/event-02-catering-steps.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-event-03-enquiry-banner",
-      "title": "Event 03 · Enquiry banner · Kumo Izakaya",
-      "desc": "Private dining & events: dark banner with perks and a short enquiry form. Learn: a low-effort first step for event bookings.",
-      "tags": [
-        "Restaurant",
-        "Event"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Event",
-          "href": "sections/restaurant-kit/events/event-03-enquiry-banner.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-award-01-press-logo-strip",
-      "title": "Award 01 · Press logo strip · Atelier Nord",
-      "desc": "Awards & press: a strip of publication names as text logos, each opening its pull quote. Learn: borrowed credibility at a glance.",
-      "tags": [
-        "Restaurant",
-        "Award"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Award",
-          "href": "sections/restaurant-kit/awards/award-01-press-logo-strip.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-award-02-press-quote-cards",
-      "title": "Award 02 · Press quote cards · Jade Steamer",
-      "desc": "Awards & press: newspaper-clipping cards with masthead, headline, stars and filters. Learn: press quotes feel real when shown as clippings.",
-      "tags": [
-        "Restaurant",
-        "Award"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Award",
-          "href": "sections/restaurant-kit/awards/award-02-press-quote-cards.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-award-03-award-badges",
-      "title": "Award 03 · Award badges · Pike & Pit Smokehouse",
-      "desc": "Awards & press: drawn award seals that flip to show the judges' citation, with counting stats. Learn: badges signal quality fast.",
-      "tags": [
-        "Restaurant",
-        "Award"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Award",
-          "href": "sections/restaurant-kit/awards/award-03-award-badges.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-offer-01-discount-banner-pizzeria-volta",
-      "title": "Offer 01 · Discount banner · Pizzeria Volta",
-      "desc": "Offer strip: loud discount banner with a copy-code button and an expiry countdown. Learn: one clear deal with a deadline.",
-      "tags": [
-        "Restaurant",
-        "Offer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Offer",
-          "href": "sections/restaurant-kit/offers/offer-01-discount-banner-pizzeria-volta.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-offer-02-newsletter-hedgerow-kitchen",
-      "title": "Offer 02 · Newsletter sign-up · Hedgerow Kitchen",
-      "desc": "Offer strip: newsletter sign-up card with topic chips, consent and a sign-up reward. Learn: give a reason to join.",
-      "tags": [
-        "Restaurant",
-        "Offer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Offer",
-          "href": "sections/restaurant-kit/offers/offer-02-newsletter-hedgerow-kitchen.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-offer-03-app-strip-bowl-theory",
-      "title": "Offer 03 · App / order online strip · Bowl Theory",
-      "desc": "Offer strip: app download / order online strip with a phone mock-up, store buttons and text-me-the-link. Learn: move regulars to ordering direct.",
-      "tags": [
-        "Restaurant",
-        "Offer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Offer",
-          "href": "sections/restaurant-kit/offers/offer-03-app-strip-bowl-theory.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-booking-01-form-hours-kalamata",
-      "title": "Booking 01 · Booking form + hours · Little Kalamata House",
-      "desc": "Book a table: booking form beside the opening hours; times follow that day's hours; summary ticket on success. Learn: booking and hours together avoid wrong requests.",
-      "tags": [
-        "Restaurant",
-        "Booking"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Booking",
-          "href": "sections/restaurant-kit/booking/booking-01-form-hours-kalamata.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-booking-02-night-map-hanok-ember",
-      "title": "Booking 02 · Map + address + hours · Hanok Ember",
-      "desc": "Find us: drawn map with metro, car and bus routes, address card with copy and directions, and 7-day hours. Learn: make getting there easy.",
-      "tags": [
-        "Restaurant",
-        "Booking"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Booking",
-          "href": "sections/restaurant-kit/booking/booking-02-night-map-hanok-ember.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-booking-03-slot-picker-casa-tilde",
-      "title": "Booking 03 · Reservation picker · Casa Tilde",
-      "desc": "Book a table: step-by-step reservation picker (guests, date, time, details) with live slot availability. Learn: show what's free before asking for details.",
-      "tags": [
-        "Restaurant",
-        "Booking"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Booking",
-          "href": "sections/restaurant-kit/booking/booking-03-slot-picker-casa-tilde.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-booking-04-one-tap-island-pot",
-      "title": "Booking 04 · WhatsApp & call · Island Pot",
-      "desc": "Contact: big WhatsApp and Call tiles plus a WhatsApp message builder with a live chat preview. Learn: one-tap contact is how most people book locally.",
-      "tags": [
-        "Restaurant",
-        "Booking"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Booking",
-          "href": "sections/restaurant-kit/booking/booking-04-one-tap-island-pot.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-booking-05-branches-crust-cinder",
-      "title": "Booking 05 · Multiple branches · Crust & Cinder",
-      "desc": "Find us: branch cards linked to map pins, each with its own hours and open-now status, plus filters. Learn: help people pick the nearest open branch.",
-      "tags": [
-        "Restaurant",
-        "Booking"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Booking",
-          "href": "sections/restaurant-kit/booking/booking-05-branches-crust-cinder.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-booking-06-delivery-zones-golden-fold",
-      "title": "Booking 06 · Delivery zones · Golden Fold",
-      "desc": "Delivery: zone checker by area or postcode with fee, time, minimum order and a free-delivery progress bar. Learn: answer \"do you deliver to me?\" instantly.",
-      "tags": [
-        "Restaurant",
-        "Booking"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Booking",
-          "href": "sections/restaurant-kit/booking/booking-06-delivery-zones-golden-fold.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-01-columns-trattoria",
-      "title": "Footer 01 · Columns · Trattoria Nonna Lisa",
-      "desc": "Footer: columns for about, hours (today highlighted), contact and links. Learn: the classic footer, everything findable.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-01-columns-trattoria.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-02-big-wordmark-brasa",
-      "title": "Footer 02 · Big brand-name · Brasa",
-      "desc": "Footer: giant brand name across the full width with an open-late sticker. Learn: end on a memorable brand statement.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-02-big-wordmark-brasa.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-03-map-hours-saffron",
-      "title": "Footer 03 · Map + hours · Saffron Lane",
-      "desc": "Footer: drawn map card with a walking route and a weekly hours timeline with a live now marker. Learn: location and hours are what visitors look for last.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-03-map-hours-saffron.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-04-newsletter-leaf-ladle",
-      "title": "Footer 04 · Newsletter · Leaf & Ladle",
-      "desc": "Footer: newsletter sign-up as the main block with interest chips. Learn: turn the page end into a sign-up moment.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-04-newsletter-leaf-ladle.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-05-photo-strip-kai-sushi",
-      "title": "Footer 05 · Photo strip · Kai",
-      "desc": "Footer: Instagram-style photo strip with a lightbox above the footer links. Learn: one last visual nudge before people leave.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-05-photo-strip-kai-sushi.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-06-minimal-line-patty-club",
-      "title": "Footer 06 · Minimal one-line · Patty Club",
-      "desc": "Footer: one line with logo, status, links, phone, social and back to top. Learn: minimal when the page above says it all.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-06-minimal-line-patty-club.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-07-dark-book-ember-oak",
-      "title": "Footer 07 · Dark + Book a table · Ember & Oak",
-      "desc": "Footer: dark footer with a last Book a table bar (guests, date, time) above the columns. Learn: one final chance to convert.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-07-dark-book-ember-oak.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-08-delivery-kacchi-ghor",
-      "title": "Footer 08 · Delivery badges · Kacchi Ghor",
-      "desc": "Footer: delivery buttons (Foodpanda, Pathao Food as plain text) and Call to order, with an EN / বাংলা switch. Learn: show every way to order.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-08-delivery-kacchi-ghor.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-09-branches-noodle-lab",
-      "title": "Footer 09 · Multiple branches · Noodle Lab",
-      "desc": "Footer: multiple branch cards with their own hours and an open-now filter. Learn: chains need per-branch info.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-09-branches-noodle-lab.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "rk-footer-10-elegant-centred-maison-celeste",
-      "title": "Footer 10 · Elegant centred · Maison Céleste",
-      "desc": "Footer: elegant centred footer with monogram, award line and gold-ruled columns, EN / FR switch. Learn: quiet luxury for fine dining.",
-      "tags": [
-        "Restaurant",
-        "Footer"
-      ],
-      "date": "2026-11-28",
-      "pages": [
-        {
-          "label": "Footer",
-          "href": "sections/restaurant-kit/footers/footer-10-elegant-centred-maison-celeste.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-gallery",
-      "title": "Stats layouts · all 10",
-      "desc": "Gallery of 10 stats sections, each a different layout.",
-      "tags": [
-        "Stats",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/stats-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-01-simple-row",
-      "title": "Stats 01 · Ledgerline",
-      "desc": "Simple number row · finance SaaS · count up on view.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/01-simple-row/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-02-counters-cards",
-      "title": "Stats 02 · Halyard Freight",
-      "desc": "Counting cards with trends · logistics.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/02-counters-cards/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-03-split-text-stats",
-      "title": "Stats 03 · Marlowe & Pike",
-      "desc": "Text + 2×2 stats · consulting firm · audited seal.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/03-split-text-stats/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-04-dark-big-numbers",
-      "title": "Stats 04 · Bastion Nine",
-      "desc": "Dark oversized numbers · cybersecurity.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/04-dark-big-numbers/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-05-progress-rings",
-      "title": "Stats 05 · Willowbrook Family Clinic",
-      "desc": "Progress rings · healthcare clinic · switch practice.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/05-progress-rings/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-06-bar-chart",
-      "title": "Stats 06 · Northvale Capital",
-      "desc": "Bar chart · investment fund · yearly / quarterly.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/06-bar-chart/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-07-photo-overlay",
-      "title": "Stats 07 · Ironbridge Construction",
-      "desc": "Stats over a photo · construction.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/07-photo-overlay/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-08-impact-icons",
-      "title": "Stats 08 · Common Table Trust",
-      "desc": "Impact icons + total · non-profit.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/08-impact-icons/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-09-timeline-numbers",
-      "title": "Stats 09 · Fernlo",
-      "desc": "Growth timeline by year · e-commerce startup.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/09-timeline-numbers/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "stats-10-comparison-before-after",
-      "title": "Stats 10 · Hotpath",
-      "desc": "Before vs after metrics · web performance agency.",
-      "tags": [
-        "Stats"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/stats-layouts/10-comparison-before-after/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-gallery",
-      "title": "Call to action layouts · all 10",
-      "desc": "Gallery of 10 call to action sections, each a different layout.",
-      "tags": [
-        "Call to action",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/cta-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-01-centered-band",
-      "title": "Call to action 01 · Shiftly",
-      "desc": "Centered colour band · staff-rota app · two buttons.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/01-centered-band/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-02-split-image",
-      "title": "Call to action 02 · Harbour & Finch",
-      "desc": "Text + photo card · estate agent · free valuation.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/02-split-image/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-03-email-capture",
-      "title": "Call to action 03 · The Commons Dispatch",
-      "desc": "Email signup · newsletter · validation + success.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/03-email-capture/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-04-gradient-glow",
-      "title": "Call to action 04 · Patchwise",
-      "desc": "Dark gradient glow · AI code review · copy install command.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/04-gradient-glow/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-05-phone-callback",
-      "title": "Call to action 05 · Brightwater Plumbing",
-      "desc": "Request a callback + 24/7 number · plumber.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/05-phone-callback/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-06-app-download",
-      "title": "Call to action 06 · Fernway",
-      "desc": "App download · mobile banking · QR code, text me a link.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/06-app-download/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-07-countdown-offer",
-      "title": "Call to action 07 · Halden & Co",
-      "desc": "Countdown offer · home goods sale · copy promo code.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/07-countdown-offer/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-08-booking-cta",
-      "title": "Call to action 08 · Brightwell Dental",
-      "desc": "Book a visit · dental clinic · day and time picks.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/08-booking-cta/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-09-donate-cta",
-      "title": "Call to action 09 · Wellspring Water Trust",
-      "desc": "Donate · water charity · amounts, monthly, Gift Aid.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/09-donate-cta/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-10-minimal-type",
-      "title": "Call to action 10 · Østberg Field",
-      "desc": "Minimal big type · architecture studio · start a project.",
-      "tags": [
-        "Call to action"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/cta-layouts/10-minimal-type/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-gallery",
-      "title": "Partner logo layouts · all 10",
-      "desc": "Gallery of 10 partner logo sections, each a different layout.",
-      "tags": [
-        "Partner logos",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/partner-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-01-integrations-grid",
-      "title": "Partner logo 01 · Plotline",
-      "desc": "Integrations grid · productivity app · filter chips + search.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/01-integrations-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-02-sponsors-tiers",
-      "title": "Partner logo 02 · Edgecase Summit",
-      "desc": "Sponsors by tier · tech conference · Platinum, Gold, Silver.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/02-sponsors-tiers/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-03-orbit",
-      "title": "Partner logo 03 · Quarry",
-      "desc": "Logos in orbit · data platform · slow turn, pause button.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/03-orbit/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-04-partner-cards",
-      "title": "Partner logo 04 · Fernway Partner Network",
-      "desc": "Partner cards with level badges · agency network.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/04-partner-cards/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-05-certified-badges",
-      "title": "Partner logo 05 · Harlow & Pike",
-      "desc": "Certification seals · accounting firm.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/05-certified-badges/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-06-logo-wall-dark",
-      "title": "Partner logo 06 · Ledgerline",
-      "desc": "Dark logo wall with glow · fintech infrastructure.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/06-logo-wall-dark/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-07-split-with-cta",
-      "title": "Partner logo 07 · Tidewell",
-      "desc": "Become a partner + logo grid · SaaS partner programme.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/07-split-with-cta/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-08-marquee-vertical",
-      "title": "Partner logo 08 · Northbound Freight",
-      "desc": "Vertical scrolling logo columns · logistics.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/08-marquee-vertical/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-09-map-partners",
-      "title": "Partner logo 09 · Wayfarer Collective",
-      "desc": "Dot map + region tabs · tour operator network.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/09-map-partners/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "partner-10-supplier-story",
-      "title": "Partner logo 10 · Hearth & Furrow",
-      "desc": "Supplier cards with photos · farm-to-table restaurant.",
-      "tags": [
-        "Partner logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/partner-layouts/10-supplier-story/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "pricing-gallery",
-      "title": "Pricing layouts · all 5",
-      "desc": "Gallery of 5 pricing sections, each a different layout.",
-      "tags": [
-        "Pricing",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/pricing-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "pricing-01-three-tier-toggle",
-      "title": "Pricing 01 · Trellis",
-      "desc": "3 plans with monthly/yearly switch · project-management app.",
-      "tags": [
-        "Pricing"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/pricing-layouts/01-three-tier-toggle/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "pricing-02-comparison-table",
-      "title": "Pricing 02 · Pagecraft",
-      "desc": "Full comparison table · website builder · plan picker on phone.",
-      "tags": [
-        "Pricing"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/pricing-layouts/02-comparison-table/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "pricing-03-usage-slider",
-      "title": "Pricing 03 · Relaypost",
-      "desc": "Usage slider, live price · email/SMS API · talk to sales.",
-      "tags": [
-        "Pricing"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/pricing-layouts/03-usage-slider/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "pricing-04-service-packages",
-      "title": "Pricing 04 · Gleam & Co.",
-      "desc": "Service packages + add-ons total · car detailing · book.",
-      "tags": [
-        "Pricing"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/pricing-layouts/04-service-packages/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "pricing-05-membership-cards",
-      "title": "Pricing 05 · Kiln",
-      "desc": "Membership cards with £/€/$ switch · yoga & strength studio.",
-      "tags": [
-        "Pricing"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/pricing-layouts/05-membership-cards/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-gallery",
-      "title": "About layouts · all 10",
-      "desc": "Gallery of 10 about sections, each a different layout.",
-      "tags": [
-        "About",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/about-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-01-story-stats",
-      "title": "About 01 · Marlowe & Daughters",
-      "desc": "Story + counters · family bakery · since 1987.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/01-story-stats/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-02-timeline",
-      "title": "About 02 · Holt & Ash Joinery",
-      "desc": "History timeline · furniture maker · 1979 to today.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/02-timeline/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-03-team-grid",
-      "title": "About 03 · Studio Parallel",
-      "desc": "Team grid · design studio · bios on hover or tap.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/03-team-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-04-mission-values",
-      "title": "About 04 · Common Table",
-      "desc": "Mission + values · food-rescue charity.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/04-mission-values/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-05-founder-letter",
-      "title": "About 05 · Maren Botanics",
-      "desc": "Founder letter · skincare brand · signature reveal.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/05-founder-letter/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-06-image-collage",
-      "title": "About 06 · Casa Albarrán",
-      "desc": "Photo collage · boutique hotel · rotating since-1998 badge.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/06-image-collage/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-07-tabs",
-      "title": "About 07 · Meridian Hale",
-      "desc": "Story / Mission / Approach tabs · consulting firm.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/07-tabs/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-08-big-type-minimal",
-      "title": "About 08 · Oskar Lindqvist Arkitekter",
-      "desc": "Big statement type · architecture studio · highlights sweep in.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/08-big-type-minimal/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-09-video-about",
-      "title": "About 09 · Ironbridge Civil",
-      "desc": "Wide video still + facts · civil engineering · mock player.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/09-video-about/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "about-10-numbers-dark",
-      "title": "About 10 · Northvale Facility Services",
-      "desc": "Dark stats + certifications · cleaning & security.",
-      "tags": [
-        "About"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/about-layouts/10-numbers-dark/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-gallery",
-      "title": "Client logo layouts · all 10",
-      "desc": "Gallery of 10 client logo sections, each a different layout.",
-      "tags": [
-        "Client logos",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/logo-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-01-simple-row",
-      "title": "Client logo 01 · Tasklane",
-      "desc": "Simple row · SaaS · “Trusted by 2,000+ teams”.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/01-simple-row/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-02-marquee",
-      "title": "Client logo 02 · Hollow & Hart",
-      "desc": "Logo marquee · agency · pause button, fade edges.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/02-marquee/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-03-grid-borders",
-      "title": "Client logo 03 · Aldermoor Partners",
-      "desc": "Bordered grid · consulting · hover reveals colour.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/03-grid-borders/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-04-dark-band",
-      "title": "Client logo 04 · Ninebit Labs",
-      "desc": "Dark band + rating · software house · counters.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/04-dark-band/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-05-split-heading",
-      "title": "Client logo 05 · Loudhouse",
-      "desc": "Heading left, 3×3 logos right · marketing agency.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/05-split-heading/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-06-logo-cards",
-      "title": "Client logo 06 · Cartwell Studio",
-      "desc": "Flip cards with results · e-commerce agency.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/06-logo-cards/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-07-two-rows-opposite",
-      "title": "Client logo 07 · Houselight Productions",
-      "desc": "Two rows, opposite directions · event production.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/07-two-rows-opposite/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-08-logos-with-quote",
-      "title": "Client logo 08 · Hireloom",
-      "desc": "Logo tabs with client quote · recruitment agency.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/08-logos-with-quote/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-09-industry-filter",
-      "title": "Client logo 09 · Northgrid Systems",
-      "desc": "Industry filter chips · IT services · live count.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/09-industry-filter/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "logo-10-badges-awards",
-      "title": "Client logo 10 · Aldermoor Architects",
-      "desc": "Logos + awards + ratings · architecture firm.",
-      "tags": [
-        "Client logos"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/logo-layouts/10-badges-awards/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-gallery",
-      "title": "Image + text layouts · all 10",
-      "desc": "Gallery of 10 image + text sections, each a different layout.",
-      "tags": [
-        "Image + text",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/split-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-01-classic-left",
-      "title": "Image + text 01 · Brightwell Dental Studio",
-      "desc": "Image left, text right · dental clinic · floating review card.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/01-classic-left/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-02-classic-right",
-      "title": "Image + text 02 · Ledgerline Bookkeeping",
-      "desc": "Text left with checklist, image right · bookkeeping · progress card.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/02-classic-right/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-03-overlap-card",
-      "title": "Image + text 03 · Atelier Maren Interiors",
-      "desc": "Card overlapping the image · interior design · material swatches.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/03-overlap-card/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-04-image-stack",
-      "title": "Image + text 04 · Ironridge Builders",
-      "desc": "Two stacked images + 15 years badge · construction.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/04-image-stack/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-05-full-bleed-half",
-      "title": "Image + text 05 · Osteria Lume",
-      "desc": "Edge-to-edge half image · restaurant · open-now pill.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/05-full-bleed-half/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-06-video-thumb",
-      "title": "Image + text 06 · Full Plate Network",
-      "desc": "Image with play button · charity · mock video player.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/06-video-thumb/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-07-arch-image",
-      "title": "Image + text 07 · Fern & Fable Florals",
-      "desc": "Arch-shaped image · wedding florist · signature.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/07-arch-image/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-08-stats-row",
-      "title": "Image + text 08 · Northline Freight",
-      "desc": "Image + counters · logistics · count up on scroll.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/08-stats-row/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-09-tilted-frame",
-      "title": "Image + text 09 · Pixel Pals Code School",
-      "desc": "Tilted polaroid frame · kids' coding school · playful shapes.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/09-tilted-frame/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "split-10-quote-split",
-      "title": "Image + text 10 · Ashcombe Hale LLP",
-      "desc": "Portrait + founder quote · law firm · minimal.",
-      "tags": [
-        "Image + text"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/split-layouts/10-quote-split/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-gallery",
-      "title": "Features layouts · all 10",
-      "desc": "Gallery of 10 features sections, each a different layout.",
-      "tags": [
-        "Features",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/features-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-01-icon-grid",
-      "title": "Features 01 · Tallyboard",
-      "desc": "Icon grid · project-management app · hover accent.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/01-icon-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-02-big-number-list",
-      "title": "Features 02 · Hartwell & Cole",
-      "desc": "Big numbered list · accounting firm · outline numerals.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/02-big-number-list/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-03-tabs-preview",
-      "title": "Features 03 · Postbloom",
-      "desc": "Tabs + app preview · email marketing · 4 live mockups.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/03-tabs-preview/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-04-bento",
-      "title": "Features 04 · Kestrel Card",
-      "desc": "Bento grid · fintech card · freeze toggle, map, chart.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/04-bento/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-05-alternating-rows",
-      "title": "Features 05 · Hearthly",
-      "desc": "Alternating rows · smart home · floating UI cards.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/05-alternating-rows/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-06-centre-product",
-      "title": "Features 06 · Kinetra Loop 2",
-      "desc": "Product in the centre · fitness tracker · connector lines.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/06-centre-product/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-07-comparison",
-      "title": "Features 07 · Clausewell",
-      "desc": "Comparison table · online legal docs · us vs the old way.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/07-comparison/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-08-hover-cards",
-      "title": "Features 08 · Bastion Nine",
-      "desc": "Hover cards · cybersecurity · dark, glow follows cursor.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/08-hover-cards/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-09-sticky-scroll",
-      "title": "Features 09 · Slowpour Club",
-      "desc": "Sticky scroll · coffee subscription · steps highlight.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/09-sticky-scroll/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "features-10-accordion-image",
-      "title": "Features 10 · Voltra Cycles",
-      "desc": "Accordion + image · e-bike · photo follows open item.",
-      "tags": [
-        "Features"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/features-layouts/10-accordion-image/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testimonial-gallery",
-      "title": "Testimonial layouts · all 20",
-      "desc": "Gallery of 20 testimonial sections, several with sliders.",
-      "tags": [
-        "Testimonials",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/testimonial-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-01-big-quote",
-      "title": "Testimonials 01 · Lumetric",
-      "desc": "One big quote · SaaS analytics · result stats.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/01-big-quote/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-02-quote-slider",
-      "title": "Testimonials 02 · Halloran & Vey",
-      "desc": "Quote slider · law firm · fade, dots, progress, pause.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/02-quote-slider/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-03-card-grid",
-      "title": "Testimonials 03 · Osteria Lume",
-      "desc": "Card grid · restaurant · verified diner reviews.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/03-card-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-04-social-wall",
-      "title": "Testimonials 04 · Pocketly",
-      "desc": "Social-post wall · budgeting app · working like buttons.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/04-social-wall/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-05-marquee-rows",
-      "title": "Testimonials 05 · Fieldwork Studio",
-      "desc": "Two scrolling rows · creative agency · opposite directions.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/05-marquee-rows/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-06-split-photo-slider",
-      "title": "Testimonials 06 · Ironline Coaching",
-      "desc": "Photo + quote slider · personal trainer · result per client.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/06-split-photo-slider/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-07-video-grid",
-      "title": "Testimonials 07 · Northbound Coaching",
-      "desc": "Video grid · business coaching · mock player with captions.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/07-video-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-08-card-carousel",
-      "title": "Testimonials 08 · Dana Whitlock Homes",
-      "desc": "3-card carousel · real estate agent · drag and swipe.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/08-card-carousel/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-09-rating-summary",
-      "title": "Testimonials 09 · Stride Lab",
-      "desc": "Rating summary · running shoes · star filters and sort.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/09-rating-summary/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-10-case-study-tabs",
-      "title": "Testimonials 10 · Signalwise",
-      "desc": "Case-study tabs · B2B marketing · results that count up.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/10-case-study-tabs/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-11-avatar-picker",
-      "title": "Testimonials 11 · Brightwell Dental",
-      "desc": "Pick a face · dental clinic · quote swaps in.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/11-avatar-picker/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-12-card-stack",
-      "title": "Testimonials 12 · Farther & Co.",
-      "desc": "Swipeable card stack · travel agency · throw the top card.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/12-card-stack/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-13-before-after-quote",
-      "title": "Testimonials 13 · Oakline Renovations",
-      "desc": "Before/after + quote · home renovation · 3 projects.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/13-before-after-quote/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-14-journey-timeline",
-      "title": "Testimonials 14 · Maison Lune Weddings",
-      "desc": "Journey timeline · wedding planner · fills as you scroll.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/14-journey-timeline/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-15-review-widget",
-      "title": "Testimonials 15 · Northgate Plumbing",
-      "desc": "Review widget · plumber · source filters, read more.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/15-review-widget/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-16-dark-type-slider",
-      "title": "Testimonials 16 · Halden & Voss",
-      "desc": "Dark big-type slider · architecture · segmented progress.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/16-dark-type-slider/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-17-bento",
-      "title": "Testimonials 17 · Brightpath Academy",
-      "desc": "Bento grid · online courses · stat, rating, photo tiles.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/17-bento/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-18-vertical-columns",
-      "title": "Testimonials 18 · Casa Albarella",
-      "desc": "Three scrolling columns · boutique hotel · pause motion.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/18-vertical-columns/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-19-sticky-notes",
-      "title": "Testimonials 19 · Crumb & Sprinkle",
-      "desc": "Sticky notes & polaroids · kids’ bakery · hover straightens.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/19-sticky-notes/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testi-20-audio-quotes",
-      "title": "Testimonials 20 · Stillwater Counselling",
-      "desc": "Audio quotes · therapy clinic · waveform player, transcript.",
-      "tags": [
-        "Testimonials"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/testimonial-layouts/20-audio-quotes/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-gallery",
-      "title": "FAQ layouts · all 10",
-      "desc": "Gallery of 10 FAQ sections, each a different layout for a different business.",
-      "tags": [
-        "FAQ",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/faq-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-01-classic-accordion",
-      "title": "FAQ 01 · Taskloom",
-      "desc": "Classic accordion · project-management app · one open at a time.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/01-classic-accordion/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-02-two-col-intro",
-      "title": "FAQ 02 · Northpaw Studio",
-      "desc": "Two columns · design agency · sticky intro with \"Book a call\" card.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/02-two-col-intro/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-03-category-tabs",
-      "title": "FAQ 03 · Maison Verre",
-      "desc": "Category tabs · fashion store · Orders, Shipping, Returns, Payment.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/03-category-tabs/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-04-search-filter",
-      "title": "FAQ 04 · Pennant",
-      "desc": "Live search · bank help centre · highlights matches, topic chips.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/04-search-filter/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-05-card-grid",
-      "title": "FAQ 05 · Hotel Olivar",
-      "desc": "Card grid · boutique hotel · every answer visible.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/05-card-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-06-sidebar-nav",
-      "title": "FAQ 06 · Harbourline Insurance",
-      "desc": "Sticky side menu · insurance · highlights the group you are reading.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/06-sidebar-nav/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-07-chat-style",
-      "title": "FAQ 07 · Nimbo Mobile",
-      "desc": "Chat style · phone network · answers arrive as chat replies.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/07-chat-style/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-08-image-swap",
-      "title": "FAQ 08 · Wrenfield Barn & Gardens",
-      "desc": "Image that changes · wedding venue · photo follows the open question.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/08-image-swap/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-09-numbered-editorial",
-      "title": "FAQ 09 · Atelier Halden",
-      "desc": "Big numbered list · architecture studio · key facts beside answers.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/09-numbered-editorial/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-10-dark-feedback",
-      "title": "FAQ 10 · Parcelwire",
-      "desc": "Dark · developer API · \"Was this helpful?\", code with copy, help form.",
-      "tags": [
-        "FAQ"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "FAQ",
-          "href": "sections/faq-layouts/10-dark-feedback/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-gallery",
-      "title": "Hero layouts · all 30",
-      "desc": "Gallery of 30 hero sections, each a different layout for a different business.",
-      "tags": [
-        "Hero",
-        "Gallery"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/hero-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-01-minimal-centered",
-      "title": "Hero 01 · Ledgerly",
-      "desc": "Minimal centered · invoicing SaaS · rotating word, logo strip.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/01-minimal-centered/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-02-bg-slider",
-      "title": "Hero 02 · Casa Corallo",
-      "desc": "Background image slider · boutique resort · 4 slides, progress dots.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/02-bg-slider/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-03-form-right",
-      "title": "Hero 03 · Hartwell & Rowe",
-      "desc": "Form on the right · injury law firm · free case review form.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/03-form-right/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-04-image-right-stats",
-      "title": "Hero 04 · Brightwell Dental",
-      "desc": "Image right + floating stat cards · dental clinic · pick a time.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/04-image-right-stats/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-05-full-bleed-centered",
-      "title": "Hero 05 · Farwander",
-      "desc": "Full-bleed photo, centered · travel tours · \"Where to?\" search.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/05-full-bleed-centered/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-06-split-screen",
-      "title": "Hero 06 · Maison Olea",
-      "desc": "50/50 split screen · fashion boutique · lookbook slider.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/06-split-screen/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-07-search-tabs",
-      "title": "Hero 07 · Keystone & Vale",
-      "desc": "Search with tabs · real estate · Buy / Rent / Sell.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/07-search-tabs/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-08-bento-grid",
-      "title": "Hero 08 · Fable & Fold",
-      "desc": "Bento grid · branding agency · stats, testimonial, image tiles.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/08-bento-grid/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-09-app-mockup",
-      "title": "Hero 09 · Pennywell",
-      "desc": "App mockup · finance app · live phone UI, text-me-the-app.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/09-app-mockup/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-10-editorial-type",
-      "title": "Hero 10 · Halde Arkitekter",
-      "desc": "Editorial typography · architecture studio · marquee strip.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/10-editorial-type/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-11-booking-widget",
-      "title": "Hero 11 · Ember & Vine",
-      "desc": "Booking widget over photo · restaurant · open time slots.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/11-booking-widget/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-12-content-carousel",
-      "title": "Hero 12 · Holm & Hearth",
-      "desc": "Content carousel, alternating split · furniture sale · thumbnails.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/12-content-carousel/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-13-diagonal-split",
-      "title": "Hero 13 · Redline Boxing Club",
-      "desc": "Diagonal split · boxing gym · outlined type, class tabs.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/13-diagonal-split/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-14-video-course",
-      "title": "Hero 14 · Fieldwise",
-      "desc": "Signup + video thumbnail · online course · player modal.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/14-video-course/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-15-product-spotlight",
-      "title": "Hero 15 · Aurel One",
-      "desc": "Product spotlight · headphones · colour swatches, spec callouts.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/15-product-spotlight/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-16-event-countdown",
-      "title": "Hero 16 · Saltwave Festival",
-      "desc": "Event countdown · music festival · ticket tiers.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/16-event-countdown/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-17-collage",
-      "title": "Hero 17 · Willow & Wren",
-      "desc": "Photo collage · wedding photographer · date checker.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/17-collage/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-18-calculator-right",
-      "title": "Hero 18 · Harbourline Mortgages",
-      "desc": "Calculator on the right · mortgage broker · live payment.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/18-calculator-right/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-19-tracking-input",
-      "title": "Hero 19 · Hopline Courier",
-      "desc": "Single big input · courier tracking · result timeline.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/19-tracking-input/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-20-accordion-panels",
-      "title": "Hero 20 · Stillwater House",
-      "desc": "Expanding image panels · spa & wellness · hover to open.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-20",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/20-accordion-panels/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-21-full-width-panorama",
-      "title": "Hero 21 · Cairnway Treks",
-      "desc": "Full-width panorama · guided treks · next-departure card, info bar.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/21-full-width-panorama/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-22-content-only",
-      "title": "Hero 22 · Hartwell & Rowe",
-      "desc": "Content only, no photos · accounting & tax · rotating word, deadline countdown.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/22-content-only/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-23-rtl-arabic",
-      "title": "Hero 23 · ABAQ · عَبَق",
-      "desc": "RTL Arabic · oud & perfume house · product slider, add to bag.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/23-rtl-arabic/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-24-bg-slider-vertical",
-      "title": "Hero 24 · Azurine",
-      "desc": "Vertical background slider · yacht charter · numbered side nav, line reveal.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/24-bg-slider-vertical/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-25-half-image-half-content",
-      "title": "Hero 25 · Ember & Rye",
-      "desc": "Half full-screen image, half content · bakery & roastery · menu tabs, open now.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/25-half-image-half-content/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-26-scrolling-columns",
-      "title": "Hero 26 · Forkcast",
-      "desc": "Scrolling photo columns · meal-planning app · pause, grocery list.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/26-scrolling-columns/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-27-before-after",
-      "title": "Hero 27 · Kestrel & Oak Kitchens",
-      "desc": "Before/after slider · kitchen remodelling · drag or keyboard.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/27-before-after/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-28-map-service-area",
-      "title": "Hero 28 · Fernly",
-      "desc": "Map + postcode check · home cleaning · covered or waitlist result.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/28-map-service-area/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-29-audience-tabs",
-      "title": "Hero 29 · Learnloft",
-      "desc": "Audience tabs · edtech · students, teachers, schools.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/29-audience-tabs/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "hero-30-card-stack",
-      "title": "Hero 30 · Wagtail & Whiskers",
-      "desc": "Swipeable card stack · pet adoption · swipe to save or skip.",
-      "tags": [
-        "Hero"
-      ],
-      "date": "2026-11-22",
-      "pages": [
-        {
-          "label": "Hero",
-          "href": "sections/hero-layouts/30-card-stack/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-gallery",
-      "title": "Footer layouts · all 17",
-      "desc": "Gallery of 17 footers, each a finished design from a wireframe.",
-      "tags": [
-        "Footer",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Gallery",
-          "href": "sections/footer-layouts/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-01-newsletter-giant-name",
-      "title": "Footer 01 · Fieldnote",
-      "desc": "Newsletter + columns + follow list · giant brand name · notes app.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/01-newsletter-giant-name/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-02-contact-giant-name",
-      "title": "Footer 02 · Larkspur Studio",
-      "desc": "Address & contact + two columns · giant name · architects.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/02-contact-giant-name/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-03-contact-giant-name-dark",
-      "title": "Footer 03 · Ostra",
-      "desc": "Dark · contact + columns · outlined giant name · seafood restaurant.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/03-contact-giant-name-dark/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-04-cta-six-columns",
-      "title": "Footer 04 · Kindred Health",
-      "desc": "Closing call to action · six columns · patient avatar stack.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/04-cta-six-columns/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-05-boxed-cta",
-      "title": "Footer 05 · Paperplane",
-      "desc": "Boxed call to action + two columns · travel agency.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/05-boxed-cta/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-06-cta-avatar-stack",
-      "title": "Footer 06 · Brightside Solar",
-      "desc": "Call to action + columns · rating with avatar stack · solar installer.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/06-cta-avatar-stack/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-07-boxed-contact",
-      "title": "Footer 07 · Willow & Pine",
-      "desc": "Boxed contact details + two columns · interior design.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/07-boxed-contact/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-08-boxed-columns-subscribe",
-      "title": "Footer 08 · Copperline",
-      "desc": "Boxed three columns + subscribe · coffee roaster.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/08-boxed-columns-subscribe/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-09-boxed-newsletter-follow",
-      "title": "Footer 09 · The Long Run",
-      "desc": "Boxed newsletter + columns + follow list · running club.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/09-boxed-newsletter-follow/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-10-compact-subscribe",
-      "title": "Footer 10 · Moss",
-      "desc": "Compact links row + subscribe · yoga studio.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/10-compact-subscribe/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-11-centered-minimal",
-      "title": "Footer 11 · Atelier Rue",
-      "desc": "Centred minimal logo + links · wedding photographer.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/11-centered-minimal/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-12-newsletter-six-columns",
-      "title": "Footer 12 · Stackwise",
-      "desc": "Dark · newsletter row + six columns · developer platform.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/12-newsletter-six-columns/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-13-newsletter-logo-five-columns",
-      "title": "Footer 13 · Greenhouse",
-      "desc": "Newsletter row + logo with five columns · plant shop.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/13-newsletter-logo-five-columns/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-14-one-row",
-      "title": "Footer 14 · Pebble",
-      "desc": "One row: logo, links, socials · podcast.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/14-one-row/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-15-contact-two-columns",
-      "title": "Footer 15 · Oakmere School",
-      "desc": "Address & contact + two columns · primary school.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/15-contact-two-columns/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-16-columns-subscribe",
-      "title": "Footer 16 · Lumen Books",
-      "desc": "Three columns + subscribe · bookshop.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/16-columns-subscribe/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-17-newsletter-follow-us",
-      "title": "Footer 17 · Tidewater",
-      "desc": "Newsletter + columns + follow list · surf school.",
-      "tags": [
-        "Footer"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "Section",
-          "href": "sections/footer-layouts/17-newsletter-follow-us/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "footer-studio-set",
-      "title": "Footer studio set · 10 footers",
-      "desc": "Ten footers on one page: map panels (dental, café, two-branch salon), contact-first (agency, photographer), shop (leather bags, plants), SaaS, dark quote band (construction) and a minimal portfolio row.",
-      "tags": [
-        "Footer",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 10 footers",
-          "href": "sections/footer-studio/index.html"
+          "label": "Index",
+          "href": "sections/index.html"
         }
       ]
     },
@@ -5265,24 +1305,9 @@ window.DESIGNS = {
           "label": "All 16 headers",
           "href": "sections/header-studio/index.html"
         }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-studio-set",
-      "title": "FAQ studio set · 5 types",
-      "desc": "Five FAQ types on one page: classic accordion (dental), split with sticky contact card (SaaS), category tabs (leather shop), live search with highlights (travel) and an all-open answer grid (gym).",
-      "tags": [
-        "FAQ",
-        "Gallery"
       ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 5 FAQs",
-          "href": "sections/faq-studio/index.html"
-        }
-      ]
+      "group": "headers",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5299,24 +1324,9 @@ window.DESIGNS = {
           "label": "All 6 headers",
           "href": "sections/header-studio-2/index.html"
         }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "faq-studio-2",
-      "title": "FAQ studio 2 · 4 FAQs",
-      "desc": "Four FAQs on one page: underlined category tabs (beauty salon), vertical topic menu (car repair garage), three-column open grid with thin dividers (wedding venue) and numbered answer cards (online school).",
-      "tags": [
-        "FAQ",
-        "Gallery"
       ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 4 FAQs",
-          "href": "sections/faq-studio-2/index.html"
-        }
-      ]
+      "group": "headers",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5334,7 +1344,9 @@ window.DESIGNS = {
           "label": "All 5 bars",
           "href": "sections/bars-studio/index.html"
         }
-      ]
+      ],
+      "group": "headers",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5352,7 +1364,218 @@ window.DESIGNS = {
           "label": "All 8 bars",
           "href": "sections/bars-studio-2/index.html"
         }
-      ]
+      ],
+      "group": "headers",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-01-classic-bistro",
+      "title": "Header 01 · Classic · Copper Pot Bistro",
+      "desc": "Header: logo left, pill links centred, phone and a Book a table button right; sticky with a shadow on scroll; dropdown menu on phones. Learn: the classic restaurant bar, one clear booking action.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-01-classic-bistro.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-02-centred-trattoria",
+      "title": "Header 02 · Centred logo · Trattoria Nonna Lucia",
+      "desc": "Header: crest logo centred between two groups of small-caps links, double rule underneath; round burger and reserve icon on phones. Learn: symmetry for an elegant, traditional feel.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-02-centred-trattoria.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-03-transparent-steakhouse",
+      "title": "Header 03 · Transparent → solid · Ember & Oak",
+      "desc": "Header: transparent over a full-screen photo, turns solid with a brass line and shrinks after scrolling; side drawer on phones. Learn: let the hero photo breathe, keep the nav readable on scroll.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-03-transparent-steakhouse.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-04-pill-seafood",
+      "title": "Header 04 · Floating pill · Saltwater Shack",
+      "desc": "Header: floating frosted pill bar that hides on scroll down and returns on scroll up; call icon and Order button. Learn: a light, modern bar that stays out of the way.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-04-pill-seafood.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-05-tworow-indian",
+      "title": "Header 05 · Two rows · Masala Lane",
+      "desc": "Header: top bar with live open/closed, phone, map and delivery partners, then the main nav bar that stays sticky. Learn: put practical info (hours, phone, delivery) above the nav.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-05-tworow-indian.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-06-minimal-sushi",
+      "title": "Header 06 · Minimal + full-screen menu · Kaze Omakase",
+      "desc": "Header: only a logo and a Menu button; full-screen overlay menu with numbered links, seatings and contact. Learn: minimal chrome for a calm, premium brand.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-06-minimal-sushi.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-07-bold-burger",
+      "title": "Header 07 · Bold · Big Flip Burgers",
+      "desc": "Header: huge two-line logo, chunky hard-shadow buttons, a looping specials ticker. Learn: loud, playful type for street food and burgers.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-07-bold-burger.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-08-order-book-taqueria",
+      "title": "Header 08 · Order + Book · La Calaca Taqueria",
+      "desc": "Header: Order online and Book joined as one split control, each opening a small popover (pickup/delivery choice, mini booking form); docks to the bottom on phones. Learn: two key actions side by side, no page change needed.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-08-order-book-taqueria.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-09-vertical-finedining",
+      "title": "Header 09 · Vertical side header · Maison Céleste",
+      "desc": "Header: fixed vertical sidebar with wordmark, serif nav, award line, hours, address and Reserve; scroll-spy; left drawer on phones. Learn: an editorial, magazine-like layout for fine dining.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-09-vertical-finedining.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-header-10-bilingual-kacchi",
+      "title": "Header 10 · EN / বাংলা + Open now · Puran Dhaka Kacchi Ghar",
+      "desc": "Header: EN / বাংলা switch that changes the nav and page language, plus a live Open now badge from the visitor's clock. Learn: bilingual sites for local customers, honest opening status.",
+      "tags": [
+        "Restaurant",
+        "Header"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Header",
+          "href": "sections/restaurant-kit/headers/header-10-bilingual-kacchi.html"
+        }
+      ],
+      "group": "headers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-gallery",
+      "title": "Hero layouts · all 30",
+      "desc": "Gallery of 30 hero sections, each a different layout for a different business.",
+      "tags": [
+        "Hero",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/hero-layouts/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5369,93 +1592,9 @@ window.DESIGNS = {
           "label": "All 14 heroes",
           "href": "sections/hero-studio/index.html"
         }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "services-pricing-studio",
-      "title": "Services pricing studio · 12 sections",
-      "desc": "Service cards (cleaning, spa), long lists (law firm, agency), numbered rows that open (architecture, physio), lists beside a photo (construction, salon prices), a highlighted wedding package, a print price table, SaaS plans with a monthly/yearly switch and a barber price list.",
-      "tags": [
-        "Services",
-        "Pricing",
-        "Gallery"
       ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 12 sections",
-          "href": "sections/services-pricing-studio/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "bento-studio",
-      "title": "Bento studio · 10 bento styles",
-      "desc": "Ten bento grids with real photos: classic SaaS feature grid, photo-led hotel, magazine restaurant, dark neon fintech, pastel bakery, black-and-white agency stats, furniture product shop, photographer profile, Bali trip itinerary and a property listing.",
-      "tags": [
-        "Bento",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 10 bentos",
-          "href": "sections/bento-studio/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "team-studio",
-      "title": "Team studio · 20 team sections",
-      "desc": "Twenty team sections with real portraits, one per wireframe: zigzag, 4- and 3-column grids with round or square photos, two carousels, two-column round, landscape and side-by-side cards, and three split layouts — for a school, law firm, agency, startup, clinic, restaurant and more.",
-      "tags": [
-        "Team",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 20 team sections",
-          "href": "sections/team-studio/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "testimonial-studio",
-      "title": "Testimonial studio · 20 sections",
-      "desc": "Twenty testimonial sections with real portraits and made-up client logos, one per wireframe: cards, single big quotes, 2- and 3-column quotes, person-and-logo rows, nine sliders, photo, video and photo-slider splits and a masonry wall.",
-      "tags": [
-        "Testimonials",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 20 testimonials",
-          "href": "sections/testimonial-studio/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "event-studio",
-      "title": "Event studio · 37 event sections",
-      "desc": "All 37 event wireframes with real photos: event lists with date blocks and working category tabs, webinar lists, event cards with a date badge or date-and-place icons (grids and sliders), webinar cards with speakers, and seven schedule layouts with day tabs.",
-      "tags": [
-        "Events",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 37 event sections",
-          "href": "sections/event-studio/index.html"
-        }
-      ]
+      "group": "heroes",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5473,58 +1612,9 @@ window.DESIGNS = {
           "label": "All 11 headers",
           "href": "sections/event-header-studio/index.html"
         }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "comparison-studio",
-      "title": "Comparison studio · 15 comparisons",
-      "desc": "All 15 comparison wireframes: two- and three-column tables with icon, photo or logo headers, each in a ruled and an open style with a highlighted column, plus side-by-side plan cards with key numbers and tick lists.",
-      "tags": [
-        "Pricing",
-        "Gallery"
       ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 15 comparisons",
-          "href": "sections/comparison-studio/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "cta-studio",
-      "title": "CTA studio · 67 calls to action",
-      "desc": "All 67 call-to-action wireframes with real photos: split, left-aligned, one-line rows, heading-left two-column, centred, inset cards, full-width photos, a logo strip, two CTAs side by side, hover link lists and a moving photo wall — each with a buttons version and a working email sign-up version on light, dark and photo backgrounds.",
-      "tags": [
-        "CTA",
-        "Gallery"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 67 CTAs",
-          "href": "sections/cta-studio/index.html"
-        }
-      ]
-    },
-    {
-      "cat": "section-layouts",
-      "slug": "gallery-studio",
-      "title": "Gallery studio · 27 image galleries",
-      "desc": "All 27 gallery wireframes with real photos: single, 2-, 3- and 4-column grids, big-plus-small layouts, masonry, edge-to-edge tiles and sliders showing one to four photos with arrows, dots, peeking slides and drag-to-scroll. Every photo opens in a full-screen viewer with keyboard and swipe.",
-      "tags": [
-        "Gallery",
-        "Slider"
-      ],
-      "date": "2026-12-01",
-      "pages": [
-        {
-          "label": "All 27 galleries",
-          "href": "sections/gallery-studio/index.html"
-        }
-      ]
+      "group": "heroes",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5541,24 +1631,777 @@ window.DESIGNS = {
           "label": "All 130 headers",
           "href": "sections/hero-header-studio/index.html"
         }
-      ]
+      ],
+      "group": "heroes",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
-      "slug": "countdown-studio",
-      "title": "Countdown studio · 10 live countdowns",
-      "desc": "Ten live countdown sections: flip-digit app launch with notify form, conference split, flash-sale bar with copyable code, festival over a photo, progress rings, wedding, restaurant opening with menu photos, webinar with add-to-calendar, workshop with seats left and a giant single-number drop.",
+      "slug": "rk-hero-01-fullbleed-mezze",
+      "title": "Hero 01 · Full-bleed food photo · Olive & Ember",
+      "desc": "Hero: edge-to-edge overhead food photo with a slow zoom, headline bottom-left, facts and open-now status bottom-right. Learn: let one great food photo sell the place.",
       "tags": [
-        "Countdown",
-        "Events"
+        "Restaurant",
+        "Hero"
       ],
-      "date": "2026-12-02",
+      "date": "2026-11-28",
       "pages": [
         {
-          "label": "All 10 countdowns",
-          "href": "sections/countdown-studio/index.html"
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-01-fullbleed-mezze.html"
         }
-      ]
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-02-split-vegan",
+      "title": "Hero 02 · Split photo + text · Greenhouse Kitchen",
+      "desc": "Hero: text beside an arch-framed photo with a floating Bowl of the week card and a stamp; photo on top on phones. Learn: balanced split layout with one featured dish.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-02-split-vegan.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-03-video-wok",
+      "title": "Hero 03 · Video background · Wok & Flame",
+      "desc": "Hero: full-screen looping cooking video under huge condensed type, with a pause button and poster image fallback. Learn: motion and fire to show energy; always give a pause control.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-03-video-wok.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-04-bigtype-taqueria",
+      "title": "Hero 04 · Big type only · La Lumbre",
+      "desc": "Hero: no photo, giant type where the filling word cycles, plus a specials ticker. Learn: personality through typography alone.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-04-bigtype-taqueria.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-05-collage-bakery",
+      "title": "Hero 05 · Photo collage · Crumb & Kettle",
+      "desc": "Hero: five-photo collage with a Fresh at 6 am badge and today's hours. Learn: many small moments (bread, coffee, room) tell a fuller story.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-05-collage-bakery.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-06-slider-trattoria",
+      "title": "Hero 06 · Slider · Nonna Rosa",
+      "desc": "Hero: four-slide crossfade slider, each slide its own story, with progress dots, arrows, keys and pause. Learn: several messages in one spot without clutter.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-06-slider-trattoria.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-07-centred-rawbar",
+      "title": "Hero 07 · Centred dish · Tide & Salt",
+      "desc": "Hero: one dish centred on a plain cream ground with labelled leader lines to its parts and the name split around it. Learn: product-style focus on a single plate.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-07-centred-rawbar.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-08-dark-tasting",
+      "title": "Hero 08 · Dark moody · Maison Obscura",
+      "desc": "Hero: near-black and gold fine dining with a candle-like spotlight following the cursor over a dim dining photo. Learn: mood and restraint for a tasting menu.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-08-dark-tasting.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-09-illustrated-brunch",
+      "title": "Hero 09 · Illustrated & playful · Sunny Side",
+      "desc": "Hero: hand-drawn SVG brunch scene with a poke-the-egg easter egg and chunky buttons. Learn: illustration and play for a friendly, casual brand.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-09-illustrated-brunch.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-hero-10-booking-indian",
+      "title": "Hero 10 · Booking bar in hero · Lantern House",
+      "desc": "Hero: photo hero with a booking bar (date, time, guests) that finds the nearest free tables. Learn: start the booking right where people land.",
+      "tags": [
+        "Restaurant",
+        "Hero"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/restaurant-kit/heroes/hero-10-booking-indian.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-01-minimal-centered",
+      "title": "Hero 01 · Ledgerly",
+      "desc": "Minimal centered · invoicing SaaS · rotating word, logo strip.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/01-minimal-centered/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-02-bg-slider",
+      "title": "Hero 02 · Casa Corallo",
+      "desc": "Background image slider · boutique resort · 4 slides, progress dots.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/02-bg-slider/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-03-form-right",
+      "title": "Hero 03 · Hartwell & Rowe",
+      "desc": "Form on the right · injury law firm · free case review form.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/03-form-right/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-04-image-right-stats",
+      "title": "Hero 04 · Brightwell Dental",
+      "desc": "Image right + floating stat cards · dental clinic · pick a time.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/04-image-right-stats/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-05-full-bleed-centered",
+      "title": "Hero 05 · Farwander",
+      "desc": "Full-bleed photo, centered · travel tours · \"Where to?\" search.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/05-full-bleed-centered/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-06-split-screen",
+      "title": "Hero 06 · Maison Olea",
+      "desc": "50/50 split screen · fashion boutique · lookbook slider.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/06-split-screen/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-07-search-tabs",
+      "title": "Hero 07 · Keystone & Vale",
+      "desc": "Search with tabs · real estate · Buy / Rent / Sell.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/07-search-tabs/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-08-bento-grid",
+      "title": "Hero 08 · Fable & Fold",
+      "desc": "Bento grid · branding agency · stats, testimonial, image tiles.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/08-bento-grid/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-09-app-mockup",
+      "title": "Hero 09 · Pennywell",
+      "desc": "App mockup · finance app · live phone UI, text-me-the-app.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/09-app-mockup/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-10-editorial-type",
+      "title": "Hero 10 · Halde Arkitekter",
+      "desc": "Editorial typography · architecture studio · marquee strip.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/10-editorial-type/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-11-booking-widget",
+      "title": "Hero 11 · Ember & Vine",
+      "desc": "Booking widget over photo · restaurant · open time slots.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/11-booking-widget/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-12-content-carousel",
+      "title": "Hero 12 · Holm & Hearth",
+      "desc": "Content carousel, alternating split · furniture sale · thumbnails.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/12-content-carousel/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-13-diagonal-split",
+      "title": "Hero 13 · Redline Boxing Club",
+      "desc": "Diagonal split · boxing gym · outlined type, class tabs.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/13-diagonal-split/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-14-video-course",
+      "title": "Hero 14 · Fieldwise",
+      "desc": "Signup + video thumbnail · online course · player modal.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/14-video-course/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-15-product-spotlight",
+      "title": "Hero 15 · Aurel One",
+      "desc": "Product spotlight · headphones · colour swatches, spec callouts.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/15-product-spotlight/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-16-event-countdown",
+      "title": "Hero 16 · Saltwave Festival",
+      "desc": "Event countdown · music festival · ticket tiers.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/16-event-countdown/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-17-collage",
+      "title": "Hero 17 · Willow & Wren",
+      "desc": "Photo collage · wedding photographer · date checker.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/17-collage/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-18-calculator-right",
+      "title": "Hero 18 · Harbourline Mortgages",
+      "desc": "Calculator on the right · mortgage broker · live payment.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/18-calculator-right/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-19-tracking-input",
+      "title": "Hero 19 · Hopline Courier",
+      "desc": "Single big input · courier tracking · result timeline.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/19-tracking-input/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-20-accordion-panels",
+      "title": "Hero 20 · Stillwater House",
+      "desc": "Expanding image panels · spa & wellness · hover to open.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/20-accordion-panels/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-21-full-width-panorama",
+      "title": "Hero 21 · Cairnway Treks",
+      "desc": "Full-width panorama · guided treks · next-departure card, info bar.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/21-full-width-panorama/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-22-content-only",
+      "title": "Hero 22 · Hartwell & Rowe",
+      "desc": "Content only, no photos · accounting & tax · rotating word, deadline countdown.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/22-content-only/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-23-rtl-arabic",
+      "title": "Hero 23 · ABAQ · عَبَق",
+      "desc": "RTL Arabic · oud & perfume house · product slider, add to bag.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/23-rtl-arabic/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-24-bg-slider-vertical",
+      "title": "Hero 24 · Azurine",
+      "desc": "Vertical background slider · yacht charter · numbered side nav, line reveal.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/24-bg-slider-vertical/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-25-half-image-half-content",
+      "title": "Hero 25 · Ember & Rye",
+      "desc": "Half full-screen image, half content · bakery & roastery · menu tabs, open now.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/25-half-image-half-content/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-26-scrolling-columns",
+      "title": "Hero 26 · Forkcast",
+      "desc": "Scrolling photo columns · meal-planning app · pause, grocery list.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/26-scrolling-columns/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-27-before-after",
+      "title": "Hero 27 · Kestrel & Oak Kitchens",
+      "desc": "Before/after slider · kitchen remodelling · drag or keyboard.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/27-before-after/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-28-map-service-area",
+      "title": "Hero 28 · Fernly",
+      "desc": "Map + postcode check · home cleaning · covered or waitlist result.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/28-map-service-area/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-29-audience-tabs",
+      "title": "Hero 29 · Learnloft",
+      "desc": "Audience tabs · edtech · students, teachers, schools.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/29-audience-tabs/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "hero-30-card-stack",
+      "title": "Hero 30 · Wagtail & Whiskers",
+      "desc": "Swipeable card stack · pet adoption · swipe to save or skip.",
+      "tags": [
+        "Hero"
+      ],
+      "date": "2026-11-22",
+      "pages": [
+        {
+          "label": "Hero",
+          "href": "sections/hero-layouts/30-card-stack/index.html"
+        }
+      ],
+      "group": "heroes",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-gallery",
+      "title": "Features layouts · all 10",
+      "desc": "Gallery of 10 features sections, each a different layout.",
+      "tags": [
+        "Features",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/features-layouts/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "bento-studio",
+      "title": "Bento studio · 10 bento styles",
+      "desc": "Ten bento grids with real photos: classic SaaS feature grid, photo-led hotel, magazine restaurant, dark neon fintech, pastel bakery, black-and-white agency stats, furniture product shop, photographer profile, Bali trip itinerary and a property listing.",
+      "tags": [
+        "Bento",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 10 bentos",
+          "href": "sections/bento-studio/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5575,7 +2418,2328 @@ window.DESIGNS = {
           "label": "All 10 features",
           "href": "sections/features-studio/index.html"
         }
-      ]
+      ],
+      "group": "features",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-01-icon-grid",
+      "title": "Features 01 · Tallyboard",
+      "desc": "Icon grid · project-management app · hover accent.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/01-icon-grid/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-02-big-number-list",
+      "title": "Features 02 · Hartwell & Cole",
+      "desc": "Big numbered list · accounting firm · outline numerals.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/02-big-number-list/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-03-tabs-preview",
+      "title": "Features 03 · Postbloom",
+      "desc": "Tabs + app preview · email marketing · 4 live mockups.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/03-tabs-preview/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-04-bento",
+      "title": "Features 04 · Kestrel Card",
+      "desc": "Bento grid · fintech card · freeze toggle, map, chart.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/04-bento/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-05-alternating-rows",
+      "title": "Features 05 · Hearthly",
+      "desc": "Alternating rows · smart home · floating UI cards.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/05-alternating-rows/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-06-centre-product",
+      "title": "Features 06 · Kinetra Loop 2",
+      "desc": "Product in the centre · fitness tracker · connector lines.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/06-centre-product/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-07-comparison",
+      "title": "Features 07 · Clausewell",
+      "desc": "Comparison table · online legal docs · us vs the old way.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/07-comparison/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-08-hover-cards",
+      "title": "Features 08 · Bastion Nine",
+      "desc": "Hover cards · cybersecurity · dark, glow follows cursor.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/08-hover-cards/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-09-sticky-scroll",
+      "title": "Features 09 · Slowpour Club",
+      "desc": "Sticky scroll · coffee subscription · steps highlight.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/09-sticky-scroll/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "features-10-accordion-image",
+      "title": "Features 10 · Voltra Cycles",
+      "desc": "Accordion + image · e-bike · photo follows open item.",
+      "tags": [
+        "Features"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/features-layouts/10-accordion-image/index.html"
+        }
+      ],
+      "group": "features",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-gallery",
+      "title": "About layouts · all 10",
+      "desc": "Gallery of 10 about sections, each a different layout.",
+      "tags": [
+        "About",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/about-layouts/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-story-01-chef-portrait-quote",
+      "title": "Story 01 · Chef portrait + quote · Kappo Tsukiyo",
+      "desc": "Our story: chef portrait with a big quote, stats and a Read his story expander. Learn: a face and a voice make the place personal.",
+      "tags": [
+        "Restaurant",
+        "Story"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Story",
+          "href": "sections/restaurant-kit/story/story-01-chef-portrait-quote.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-story-02-family-timeline",
+      "title": "Story 02 · Family timeline · Trattoria Ferrante",
+      "desc": "Our story: family history timeline of four generations as year tabs with photo panels. Learn: heritage builds trust.",
+      "tags": [
+        "Restaurant",
+        "Story"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Story",
+          "href": "sections/restaurant-kit/story/story-02-family-timeline.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-story-03-photo-collage",
+      "title": "Story 03 · Photo collage + text · Taberna Lumbre",
+      "desc": "Our story: tilted photo-print collage with a founding-year stamp beside the story; photos open in a viewer. Learn: casual, warm storytelling.",
+      "tags": [
+        "Restaurant",
+        "Story"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Story",
+          "href": "sections/restaurant-kit/story/story-03-photo-collage.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-story-04-since-1985",
+      "title": "Story 04 · Since 1985 big number · Lou's Lunch Counter",
+      "desc": "Our story: a giant photo-filled founding year with counting stats and an old-vs-today price card. Learn: one big number says how long you've been trusted.",
+      "tags": [
+        "Restaurant",
+        "Story"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Story",
+          "href": "sections/restaurant-kit/story/story-04-since-1985.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-story-05-kitchen-process",
+      "title": "Story 05 · Kitchen process · Fieldstone",
+      "desc": "Our story: kitchen process in five steps (source, prep, fire, plate, pass) as a sideways photo strip. Learn: show the work behind the food.",
+      "tags": [
+        "Restaurant",
+        "Story"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Story",
+          "href": "sections/restaurant-kit/story/story-05-kitchen-process.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-01-story-stats",
+      "title": "About 01 · Marlowe & Daughters",
+      "desc": "Story + counters · family bakery · since 1987.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/01-story-stats/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-02-timeline",
+      "title": "About 02 · Holt & Ash Joinery",
+      "desc": "History timeline · furniture maker · 1979 to today.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/02-timeline/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-03-team-grid",
+      "title": "About 03 · Studio Parallel",
+      "desc": "Team grid · design studio · bios on hover or tap.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/03-team-grid/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-04-mission-values",
+      "title": "About 04 · Common Table",
+      "desc": "Mission + values · food-rescue charity.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/04-mission-values/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-05-founder-letter",
+      "title": "About 05 · Maren Botanics",
+      "desc": "Founder letter · skincare brand · signature reveal.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/05-founder-letter/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-06-image-collage",
+      "title": "About 06 · Casa Albarrán",
+      "desc": "Photo collage · boutique hotel · rotating since-1998 badge.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/06-image-collage/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-07-tabs",
+      "title": "About 07 · Meridian Hale",
+      "desc": "Story / Mission / Approach tabs · consulting firm.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/07-tabs/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-08-big-type-minimal",
+      "title": "About 08 · Oskar Lindqvist Arkitekter",
+      "desc": "Big statement type · architecture studio · highlights sweep in.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/08-big-type-minimal/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-09-video-about",
+      "title": "About 09 · Ironbridge Civil",
+      "desc": "Wide video still + facts · civil engineering · mock player.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/09-video-about/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "about-10-numbers-dark",
+      "title": "About 10 · Northvale Facility Services",
+      "desc": "Dark stats + certifications · cleaning & security.",
+      "tags": [
+        "About"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/about-layouts/10-numbers-dark/index.html"
+        }
+      ],
+      "group": "about",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-gallery",
+      "title": "Image + text layouts · all 10",
+      "desc": "Gallery of 10 image + text sections, each a different layout.",
+      "tags": [
+        "Image + text",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/split-layouts/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-01-classic-left",
+      "title": "Image + text 01 · Brightwell Dental Studio",
+      "desc": "Image left, text right · dental clinic · floating review card.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/01-classic-left/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-02-classic-right",
+      "title": "Image + text 02 · Ledgerline Bookkeeping",
+      "desc": "Text left with checklist, image right · bookkeeping · progress card.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/02-classic-right/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-03-overlap-card",
+      "title": "Image + text 03 · Atelier Maren Interiors",
+      "desc": "Card overlapping the image · interior design · material swatches.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/03-overlap-card/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-04-image-stack",
+      "title": "Image + text 04 · Ironridge Builders",
+      "desc": "Two stacked images + 15 years badge · construction.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/04-image-stack/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-05-full-bleed-half",
+      "title": "Image + text 05 · Osteria Lume",
+      "desc": "Edge-to-edge half image · restaurant · open-now pill.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/05-full-bleed-half/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-06-video-thumb",
+      "title": "Image + text 06 · Full Plate Network",
+      "desc": "Image with play button · charity · mock video player.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/06-video-thumb/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-07-arch-image",
+      "title": "Image + text 07 · Fern & Fable Florals",
+      "desc": "Arch-shaped image · wedding florist · signature.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/07-arch-image/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-08-stats-row",
+      "title": "Image + text 08 · Northline Freight",
+      "desc": "Image + counters · logistics · count up on scroll.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/08-stats-row/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-09-tilted-frame",
+      "title": "Image + text 09 · Pixel Pals Code School",
+      "desc": "Tilted polaroid frame · kids' coding school · playful shapes.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/09-tilted-frame/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "split-10-quote-split",
+      "title": "Image + text 10 · Ashcombe Hale LLP",
+      "desc": "Portrait + founder quote · law firm · minimal.",
+      "tags": [
+        "Image + text"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/split-layouts/10-quote-split/index.html"
+        }
+      ],
+      "group": "split",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-gallery",
+      "title": "Stats layouts · all 10",
+      "desc": "Gallery of 10 stats sections, each a different layout.",
+      "tags": [
+        "Stats",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/stats-layouts/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-01-simple-row",
+      "title": "Stats 01 · Ledgerline",
+      "desc": "Simple number row · finance SaaS · count up on view.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/01-simple-row/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-02-counters-cards",
+      "title": "Stats 02 · Halyard Freight",
+      "desc": "Counting cards with trends · logistics.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/02-counters-cards/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-03-split-text-stats",
+      "title": "Stats 03 · Marlowe & Pike",
+      "desc": "Text + 2×2 stats · consulting firm · audited seal.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/03-split-text-stats/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-04-dark-big-numbers",
+      "title": "Stats 04 · Bastion Nine",
+      "desc": "Dark oversized numbers · cybersecurity.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/04-dark-big-numbers/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-05-progress-rings",
+      "title": "Stats 05 · Willowbrook Family Clinic",
+      "desc": "Progress rings · healthcare clinic · switch practice.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/05-progress-rings/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-06-bar-chart",
+      "title": "Stats 06 · Northvale Capital",
+      "desc": "Bar chart · investment fund · yearly / quarterly.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/06-bar-chart/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-07-photo-overlay",
+      "title": "Stats 07 · Ironbridge Construction",
+      "desc": "Stats over a photo · construction.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/07-photo-overlay/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-08-impact-icons",
+      "title": "Stats 08 · Common Table Trust",
+      "desc": "Impact icons + total · non-profit.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/08-impact-icons/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-09-timeline-numbers",
+      "title": "Stats 09 · Fernlo",
+      "desc": "Growth timeline by year · e-commerce startup.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/09-timeline-numbers/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "stats-10-comparison-before-after",
+      "title": "Stats 10 · Hotpath",
+      "desc": "Before vs after metrics · web performance agency.",
+      "tags": [
+        "Stats"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/stats-layouts/10-comparison-before-after/index.html"
+        }
+      ],
+      "group": "stats",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "team-studio",
+      "title": "Team studio · 20 team sections",
+      "desc": "Twenty team sections with real portraits, one per wireframe: zigzag, 4- and 3-column grids with round or square photos, two carousels, two-column round, landscape and side-by-side cards, and three split layouts — for a school, law firm, agency, startup, clinic, restaurant and more.",
+      "tags": [
+        "Team",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 20 team sections",
+          "href": "sections/team-studio/index.html"
+        }
+      ],
+      "group": "team",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testimonial-gallery",
+      "title": "Testimonial layouts · all 20",
+      "desc": "Gallery of 20 testimonial sections, several with sliders.",
+      "tags": [
+        "Testimonials",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/testimonial-layouts/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testimonial-studio",
+      "title": "Testimonial studio · 20 sections",
+      "desc": "Twenty testimonial sections with real portraits and made-up client logos, one per wireframe: cards, single big quotes, 2- and 3-column quotes, person-and-logo rows, nine sliders, photo, video and photo-slider splits and a masonry wall.",
+      "tags": [
+        "Testimonials",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 20 testimonials",
+          "href": "sections/testimonial-studio/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-review-01-quote-cards-paprika-lane",
+      "title": "Review 01 · Quote cards · Paprika Lane",
+      "desc": "Guest reviews: masonry quote cards with the dish ordered, filter chips, read more and a Google rating card. Learn: real, specific reviews persuade.",
+      "tags": [
+        "Restaurant",
+        "Review"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Review",
+          "href": "sections/restaurant-kit/reviews/review-01-quote-cards-paprika-lane.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-review-02-big-quote-marea-alta",
+      "title": "Review 02 · Big single quote · Marea Alta",
+      "desc": "Guest reviews: one huge quote beside a photo with highlighted phrases. Learn: a single strong review can carry the section.",
+      "tags": [
+        "Restaurant",
+        "Review"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Review",
+          "href": "sections/restaurant-kit/reviews/review-02-big-quote-marea-alta.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-review-03-slider-dumpling-theory",
+      "title": "Review 03 · Slider · Dumpling Theory",
+      "desc": "Guest reviews: reviews styled as order tickets in a slider with autoplay and pause. Learn: many voices without a long page.",
+      "tags": [
+        "Restaurant",
+        "Review"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Review",
+          "href": "sections/restaurant-kit/reviews/review-03-slider-dumpling-theory.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-review-04-rating-summary-nasi-kopi",
+      "title": "Review 04 · Rating summary + quotes · Nasi & Kopi",
+      "desc": "Guest reviews: Google rating summary with star bars that filter the reviews, sort, sub-scores and owner replies. Learn: an honest overall score plus the detail behind it.",
+      "tags": [
+        "Restaurant",
+        "Review"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Review",
+          "href": "sections/restaurant-kit/reviews/review-04-rating-summary-nasi-kopi.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-01-big-quote",
+      "title": "Testimonials 01 · Lumetric",
+      "desc": "One big quote · SaaS analytics · result stats.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/01-big-quote/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-02-quote-slider",
+      "title": "Testimonials 02 · Halloran & Vey",
+      "desc": "Quote slider · law firm · fade, dots, progress, pause.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/02-quote-slider/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-03-card-grid",
+      "title": "Testimonials 03 · Osteria Lume",
+      "desc": "Card grid · restaurant · verified diner reviews.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/03-card-grid/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-04-social-wall",
+      "title": "Testimonials 04 · Pocketly",
+      "desc": "Social-post wall · budgeting app · working like buttons.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/04-social-wall/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-05-marquee-rows",
+      "title": "Testimonials 05 · Fieldwork Studio",
+      "desc": "Two scrolling rows · creative agency · opposite directions.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/05-marquee-rows/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-06-split-photo-slider",
+      "title": "Testimonials 06 · Ironline Coaching",
+      "desc": "Photo + quote slider · personal trainer · result per client.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/06-split-photo-slider/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-07-video-grid",
+      "title": "Testimonials 07 · Northbound Coaching",
+      "desc": "Video grid · business coaching · mock player with captions.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/07-video-grid/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-08-card-carousel",
+      "title": "Testimonials 08 · Dana Whitlock Homes",
+      "desc": "3-card carousel · real estate agent · drag and swipe.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/08-card-carousel/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-09-rating-summary",
+      "title": "Testimonials 09 · Stride Lab",
+      "desc": "Rating summary · running shoes · star filters and sort.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/09-rating-summary/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-10-case-study-tabs",
+      "title": "Testimonials 10 · Signalwise",
+      "desc": "Case-study tabs · B2B marketing · results that count up.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/10-case-study-tabs/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-11-avatar-picker",
+      "title": "Testimonials 11 · Brightwell Dental",
+      "desc": "Pick a face · dental clinic · quote swaps in.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/11-avatar-picker/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-12-card-stack",
+      "title": "Testimonials 12 · Farther & Co.",
+      "desc": "Swipeable card stack · travel agency · throw the top card.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/12-card-stack/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-13-before-after-quote",
+      "title": "Testimonials 13 · Oakline Renovations",
+      "desc": "Before/after + quote · home renovation · 3 projects.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/13-before-after-quote/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-14-journey-timeline",
+      "title": "Testimonials 14 · Maison Lune Weddings",
+      "desc": "Journey timeline · wedding planner · fills as you scroll.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/14-journey-timeline/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-15-review-widget",
+      "title": "Testimonials 15 · Northgate Plumbing",
+      "desc": "Review widget · plumber · source filters, read more.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/15-review-widget/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-16-dark-type-slider",
+      "title": "Testimonials 16 · Halden & Voss",
+      "desc": "Dark big-type slider · architecture · segmented progress.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/16-dark-type-slider/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-17-bento",
+      "title": "Testimonials 17 · Brightpath Academy",
+      "desc": "Bento grid · online courses · stat, rating, photo tiles.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/17-bento/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-18-vertical-columns",
+      "title": "Testimonials 18 · Casa Albarella",
+      "desc": "Three scrolling columns · boutique hotel · pause motion.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/18-vertical-columns/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-19-sticky-notes",
+      "title": "Testimonials 19 · Crumb & Sprinkle",
+      "desc": "Sticky notes & polaroids · kids’ bakery · hover straightens.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/19-sticky-notes/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "testi-20-audio-quotes",
+      "title": "Testimonials 20 · Stillwater Counselling",
+      "desc": "Audio quotes · therapy clinic · waveform player, transcript.",
+      "tags": [
+        "Testimonials"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/testimonial-layouts/20-audio-quotes/index.html"
+        }
+      ],
+      "group": "testimonials",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-gallery",
+      "title": "Partner logo layouts · all 10",
+      "desc": "Gallery of 10 partner logo sections, each a different layout.",
+      "tags": [
+        "Partner logos",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/partner-layouts/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-gallery",
+      "title": "Client logo layouts · all 10",
+      "desc": "Gallery of 10 client logo sections, each a different layout.",
+      "tags": [
+        "Client logos",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/logo-layouts/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-award-01-press-logo-strip",
+      "title": "Award 01 · Press logo strip · Atelier Nord",
+      "desc": "Awards & press: a strip of publication names as text logos, each opening its pull quote. Learn: borrowed credibility at a glance.",
+      "tags": [
+        "Restaurant",
+        "Award"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Award",
+          "href": "sections/restaurant-kit/awards/award-01-press-logo-strip.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-award-02-press-quote-cards",
+      "title": "Award 02 · Press quote cards · Jade Steamer",
+      "desc": "Awards & press: newspaper-clipping cards with masthead, headline, stars and filters. Learn: press quotes feel real when shown as clippings.",
+      "tags": [
+        "Restaurant",
+        "Award"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Award",
+          "href": "sections/restaurant-kit/awards/award-02-press-quote-cards.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-award-03-award-badges",
+      "title": "Award 03 · Award badges · Pike & Pit Smokehouse",
+      "desc": "Awards & press: drawn award seals that flip to show the judges' citation, with counting stats. Learn: badges signal quality fast.",
+      "tags": [
+        "Restaurant",
+        "Award"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Award",
+          "href": "sections/restaurant-kit/awards/award-03-award-badges.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-01-integrations-grid",
+      "title": "Partner logo 01 · Plotline",
+      "desc": "Integrations grid · productivity app · filter chips + search.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/01-integrations-grid/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-02-sponsors-tiers",
+      "title": "Partner logo 02 · Edgecase Summit",
+      "desc": "Sponsors by tier · tech conference · Platinum, Gold, Silver.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/02-sponsors-tiers/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-03-orbit",
+      "title": "Partner logo 03 · Quarry",
+      "desc": "Logos in orbit · data platform · slow turn, pause button.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/03-orbit/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-04-partner-cards",
+      "title": "Partner logo 04 · Fernway Partner Network",
+      "desc": "Partner cards with level badges · agency network.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/04-partner-cards/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-05-certified-badges",
+      "title": "Partner logo 05 · Harlow & Pike",
+      "desc": "Certification seals · accounting firm.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/05-certified-badges/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-06-logo-wall-dark",
+      "title": "Partner logo 06 · Ledgerline",
+      "desc": "Dark logo wall with glow · fintech infrastructure.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/06-logo-wall-dark/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-07-split-with-cta",
+      "title": "Partner logo 07 · Tidewell",
+      "desc": "Become a partner + logo grid · SaaS partner programme.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/07-split-with-cta/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-08-marquee-vertical",
+      "title": "Partner logo 08 · Northbound Freight",
+      "desc": "Vertical scrolling logo columns · logistics.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/08-marquee-vertical/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-09-map-partners",
+      "title": "Partner logo 09 · Wayfarer Collective",
+      "desc": "Dot map + region tabs · tour operator network.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/09-map-partners/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "partner-10-supplier-story",
+      "title": "Partner logo 10 · Hearth & Furrow",
+      "desc": "Supplier cards with photos · farm-to-table restaurant.",
+      "tags": [
+        "Partner logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/partner-layouts/10-supplier-story/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-01-simple-row",
+      "title": "Client logo 01 · Tasklane",
+      "desc": "Simple row · SaaS · “Trusted by 2,000+ teams”.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/01-simple-row/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-02-marquee",
+      "title": "Client logo 02 · Hollow & Hart",
+      "desc": "Logo marquee · agency · pause button, fade edges.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/02-marquee/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-03-grid-borders",
+      "title": "Client logo 03 · Aldermoor Partners",
+      "desc": "Bordered grid · consulting · hover reveals colour.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/03-grid-borders/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-04-dark-band",
+      "title": "Client logo 04 · Ninebit Labs",
+      "desc": "Dark band + rating · software house · counters.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/04-dark-band/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-05-split-heading",
+      "title": "Client logo 05 · Loudhouse",
+      "desc": "Heading left, 3×3 logos right · marketing agency.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/05-split-heading/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-06-logo-cards",
+      "title": "Client logo 06 · Cartwell Studio",
+      "desc": "Flip cards with results · e-commerce agency.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/06-logo-cards/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-07-two-rows-opposite",
+      "title": "Client logo 07 · Houselight Productions",
+      "desc": "Two rows, opposite directions · event production.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/07-two-rows-opposite/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-08-logos-with-quote",
+      "title": "Client logo 08 · Hireloom",
+      "desc": "Logo tabs with client quote · recruitment agency.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/08-logos-with-quote/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-09-industry-filter",
+      "title": "Client logo 09 · Northgrid Systems",
+      "desc": "Industry filter chips · IT services · live count.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/09-industry-filter/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "logo-10-badges-awards",
+      "title": "Client logo 10 · Aldermoor Architects",
+      "desc": "Logos + awards + ratings · architecture firm.",
+      "tags": [
+        "Client logos"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/logo-layouts/10-badges-awards/index.html"
+        }
+      ],
+      "group": "logos",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "pricing-gallery",
+      "title": "Pricing layouts · all 5",
+      "desc": "Gallery of 5 pricing sections, each a different layout.",
+      "tags": [
+        "Pricing",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/pricing-layouts/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "services-pricing-studio",
+      "title": "Services pricing studio · 12 sections",
+      "desc": "Service cards (cleaning, spa), long lists (law firm, agency), numbered rows that open (architecture, physio), lists beside a photo (construction, salon prices), a highlighted wedding package, a print price table, SaaS plans with a monthly/yearly switch and a barber price list.",
+      "tags": [
+        "Services",
+        "Pricing",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 12 sections",
+          "href": "sections/services-pricing-studio/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "comparison-studio",
+      "title": "Comparison studio · 15 comparisons",
+      "desc": "All 15 comparison wireframes: two- and three-column tables with icon, photo or logo headers, each in a ruled and an open style with a highlighted column, plus side-by-side plan cards with key numbers and tick lists.",
+      "tags": [
+        "Pricing",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 15 comparisons",
+          "href": "sections/comparison-studio/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-deal-01-package-cards",
+      "title": "Deal 01 · Package cards · Sofra Meyhane",
+      "desc": "Set menus & deals: three package cards side by side, the middle one highlighted as most booked, weekday/weekend price switch. Learn: compare packages at a glance, steer to the best one.",
+      "tags": [
+        "Restaurant",
+        "Deal"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Deal",
+          "href": "sections/restaurant-kit/deals/deal-01-package-cards.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-deal-02-todays-special",
+      "title": "Deal 02 · Today's special · Saigon Mint Kitchen",
+      "desc": "Set menus & deals: today's special strip chosen by weekday, a day picker and a serving-now / sold-out status. Learn: a reason to come today.",
+      "tags": [
+        "Restaurant",
+        "Deal"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Deal",
+          "href": "sections/restaurant-kit/deals/deal-02-todays-special.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-deal-03-family-packs",
+      "title": "Deal 03 · Combo / family packs · Crispy Hen Co.",
+      "desc": "Set menus & deals: combo / family pack cards with a people control that updates pieces, total, per-person price and savings. Learn: show the value of ordering for a group.",
+      "tags": [
+        "Restaurant",
+        "Deal"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Deal",
+          "href": "sections/restaurant-kit/deals/deal-03-family-packs.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-deal-04-happy-hour",
+      "title": "Deal 04 · Happy-hour banner · Azotea 31",
+      "desc": "Set menus & deals: happy-hour banner with a live on-now / starts-in countdown and the weekly happy-hour times. Learn: urgency from real times.",
+      "tags": [
+        "Restaurant",
+        "Deal"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Deal",
+          "href": "sections/restaurant-kit/deals/deal-04-happy-hour.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "pricing-01-three-tier-toggle",
+      "title": "Pricing 01 · Trellis",
+      "desc": "3 plans with monthly/yearly switch · project-management app.",
+      "tags": [
+        "Pricing"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/pricing-layouts/01-three-tier-toggle/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "pricing-02-comparison-table",
+      "title": "Pricing 02 · Pagecraft",
+      "desc": "Full comparison table · website builder · plan picker on phone.",
+      "tags": [
+        "Pricing"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/pricing-layouts/02-comparison-table/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "pricing-03-usage-slider",
+      "title": "Pricing 03 · Relaypost",
+      "desc": "Usage slider, live price · email/SMS API · talk to sales.",
+      "tags": [
+        "Pricing"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/pricing-layouts/03-usage-slider/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "pricing-04-service-packages",
+      "title": "Pricing 04 · Gleam & Co.",
+      "desc": "Service packages + add-ons total · car detailing · book.",
+      "tags": [
+        "Pricing"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/pricing-layouts/04-service-packages/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "pricing-05-membership-cards",
+      "title": "Pricing 05 · Kiln",
+      "desc": "Membership cards with £/€/$ switch · yoga & strength studio.",
+      "tags": [
+        "Pricing"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/pricing-layouts/05-membership-cards/index.html"
+        }
+      ],
+      "group": "pricing",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-gallery",
+      "title": "FAQ layouts · all 10",
+      "desc": "Gallery of 10 FAQ sections, each a different layout for a different business.",
+      "tags": [
+        "FAQ",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/faq-layouts/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-studio-set",
+      "title": "FAQ studio set · 5 types",
+      "desc": "Five FAQ types on one page: classic accordion (dental), split with sticky contact card (SaaS), category tabs (leather shop), live search with highlights (travel) and an all-open answer grid (gym).",
+      "tags": [
+        "FAQ",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 5 FAQs",
+          "href": "sections/faq-studio/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-studio-2",
+      "title": "FAQ studio 2 · 4 FAQs",
+      "desc": "Four FAQs on one page: underlined category tabs (beauty salon), vertical topic menu (car repair garage), three-column open grid with thin dividers (wedding venue) and numbered answer cards (online school).",
+      "tags": [
+        "FAQ",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 4 FAQs",
+          "href": "sections/faq-studio-2/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-01-classic-accordion",
+      "title": "FAQ 01 · Taskloom",
+      "desc": "Classic accordion · project-management app · one open at a time.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/01-classic-accordion/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-02-two-col-intro",
+      "title": "FAQ 02 · Northpaw Studio",
+      "desc": "Two columns · design agency · sticky intro with \"Book a call\" card.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/02-two-col-intro/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-03-category-tabs",
+      "title": "FAQ 03 · Maison Verre",
+      "desc": "Category tabs · fashion store · Orders, Shipping, Returns, Payment.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/03-category-tabs/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-04-search-filter",
+      "title": "FAQ 04 · Pennant",
+      "desc": "Live search · bank help centre · highlights matches, topic chips.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/04-search-filter/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-05-card-grid",
+      "title": "FAQ 05 · Hotel Olivar",
+      "desc": "Card grid · boutique hotel · every answer visible.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/05-card-grid/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-06-sidebar-nav",
+      "title": "FAQ 06 · Harbourline Insurance",
+      "desc": "Sticky side menu · insurance · highlights the group you are reading.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/06-sidebar-nav/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-07-chat-style",
+      "title": "FAQ 07 · Nimbo Mobile",
+      "desc": "Chat style · phone network · answers arrive as chat replies.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/07-chat-style/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-08-image-swap",
+      "title": "FAQ 08 · Wrenfield Barn & Gardens",
+      "desc": "Image that changes · wedding venue · photo follows the open question.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/08-image-swap/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-09-numbered-editorial",
+      "title": "FAQ 09 · Atelier Halden",
+      "desc": "Big numbered list · architecture studio · key facts beside answers.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/09-numbered-editorial/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "faq-10-dark-feedback",
+      "title": "FAQ 10 · Parcelwire",
+      "desc": "Dark · developer API · \"Was this helpful?\", code with copy, help form.",
+      "tags": [
+        "FAQ"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "FAQ",
+          "href": "sections/faq-layouts/10-dark-feedback/index.html"
+        }
+      ],
+      "group": "faq",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-gallery",
+      "title": "Call to action layouts · all 10",
+      "desc": "Gallery of 10 call to action sections, each a different layout.",
+      "tags": [
+        "Call to action",
+        "Gallery"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/cta-layouts/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-studio",
+      "title": "CTA studio · 67 calls to action",
+      "desc": "All 67 call-to-action wireframes with real photos: split, left-aligned, one-line rows, heading-left two-column, centred, inset cards, full-width photos, a logo strip, two CTAs side by side, hover link lists and a moving photo wall — each with a buttons version and a working email sign-up version on light, dark and photo backgrounds.",
+      "tags": [
+        "CTA",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 67 CTAs",
+          "href": "sections/cta-studio/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "set"
     },
     {
       "cat": "section-layouts",
@@ -5593,7 +4757,1387 @@ window.DESIGNS = {
           "label": "All 17 sections",
           "href": "sections/blog-prefooter-studio/index.html"
         }
-      ]
+      ],
+      "group": "cta",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-offer-01-discount-banner-pizzeria-volta",
+      "title": "Offer 01 · Discount banner · Pizzeria Volta",
+      "desc": "Offer strip: loud discount banner with a copy-code button and an expiry countdown. Learn: one clear deal with a deadline.",
+      "tags": [
+        "Restaurant",
+        "Offer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Offer",
+          "href": "sections/restaurant-kit/offers/offer-01-discount-banner-pizzeria-volta.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-offer-02-newsletter-hedgerow-kitchen",
+      "title": "Offer 02 · Newsletter sign-up · Hedgerow Kitchen",
+      "desc": "Offer strip: newsletter sign-up card with topic chips, consent and a sign-up reward. Learn: give a reason to join.",
+      "tags": [
+        "Restaurant",
+        "Offer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Offer",
+          "href": "sections/restaurant-kit/offers/offer-02-newsletter-hedgerow-kitchen.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-offer-03-app-strip-bowl-theory",
+      "title": "Offer 03 · App / order online strip · Bowl Theory",
+      "desc": "Offer strip: app download / order online strip with a phone mock-up, store buttons and text-me-the-link. Learn: move regulars to ordering direct.",
+      "tags": [
+        "Restaurant",
+        "Offer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Offer",
+          "href": "sections/restaurant-kit/offers/offer-03-app-strip-bowl-theory.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-01-centered-band",
+      "title": "Call to action 01 · Shiftly",
+      "desc": "Centered colour band · staff-rota app · two buttons.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/01-centered-band/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-02-split-image",
+      "title": "Call to action 02 · Harbour & Finch",
+      "desc": "Text + photo card · estate agent · free valuation.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/02-split-image/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-03-email-capture",
+      "title": "Call to action 03 · The Commons Dispatch",
+      "desc": "Email signup · newsletter · validation + success.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/03-email-capture/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-04-gradient-glow",
+      "title": "Call to action 04 · Patchwise",
+      "desc": "Dark gradient glow · AI code review · copy install command.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/04-gradient-glow/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-05-phone-callback",
+      "title": "Call to action 05 · Brightwater Plumbing",
+      "desc": "Request a callback + 24/7 number · plumber.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/05-phone-callback/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-06-app-download",
+      "title": "Call to action 06 · Fernway",
+      "desc": "App download · mobile banking · QR code, text me a link.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/06-app-download/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-07-countdown-offer",
+      "title": "Call to action 07 · Halden & Co",
+      "desc": "Countdown offer · home goods sale · copy promo code.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/07-countdown-offer/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-08-booking-cta",
+      "title": "Call to action 08 · Brightwell Dental",
+      "desc": "Book a visit · dental clinic · day and time picks.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/08-booking-cta/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-09-donate-cta",
+      "title": "Call to action 09 · Wellspring Water Trust",
+      "desc": "Donate · water charity · amounts, monthly, Gift Aid.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/09-donate-cta/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "cta-10-minimal-type",
+      "title": "Call to action 10 · Østberg Field",
+      "desc": "Minimal big type · architecture studio · start a project.",
+      "tags": [
+        "Call to action"
+      ],
+      "date": "2026-11-20",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/cta-layouts/10-minimal-type/index.html"
+        }
+      ],
+      "group": "cta",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "gallery-studio",
+      "title": "Gallery studio · 27 image galleries",
+      "desc": "All 27 gallery wireframes with real photos: single, 2-, 3- and 4-column grids, big-plus-small layouts, masonry, edge-to-edge tiles and sliders showing one to four photos with arrows, dots, peeking slides and drag-to-scroll. Every photo opens in a full-screen viewer with keyboard and swipe.",
+      "tags": [
+        "Gallery",
+        "Slider"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 27 galleries",
+          "href": "sections/gallery-studio/index.html"
+        }
+      ],
+      "group": "gallery",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-gallery-01-masonry-lightbox",
+      "title": "Gallery 01 · Masonry grid · Osteria Fumo",
+      "desc": "Inside the restaurant: masonry photo grid with category filters and a full lightbox (keys, swipe). Learn: let people browse the room, food and terrace.",
+      "tags": [
+        "Restaurant",
+        "Gallery"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/restaurant-kit/gallery/gallery-01-masonry-lightbox.html"
+        }
+      ],
+      "group": "gallery",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-gallery-02-slider",
+      "title": "Gallery 02 · Slider · The Velvet Ledger",
+      "desc": "Inside the restaurant: dark split slider with room names, a peeking next photo and a thumbnail strip. Learn: tour the spaces one by one.",
+      "tags": [
+        "Restaurant",
+        "Gallery"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/restaurant-kit/gallery/gallery-02-slider.html"
+        }
+      ],
+      "group": "gallery",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-gallery-03-big-small-mosaic",
+      "title": "Gallery 03 · Big + small mosaic · Saltbush Café",
+      "desc": "Inside the restaurant: big feature photo with small tiles; tap a tile to swap it into the big spot. Learn: one hero image with variety around it.",
+      "tags": [
+        "Restaurant",
+        "Gallery"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/restaurant-kit/gallery/gallery-03-big-small-mosaic.html"
+        }
+      ],
+      "group": "gallery",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-gallery-04-social-feed",
+      "title": "Gallery 04 · Instagram feed look · Tacos El Columpio",
+      "desc": "Inside the restaurant: Instagram-style profile with story highlights, a 3-column photo grid and a post popup. Learn: social proof and a lively, current feel.",
+      "tags": [
+        "Restaurant",
+        "Gallery"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/restaurant-kit/gallery/gallery-04-social-feed.html"
+        }
+      ],
+      "group": "gallery",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "event-studio",
+      "title": "Event studio · 37 event sections",
+      "desc": "All 37 event wireframes with real photos: event lists with date blocks and working category tabs, webinar lists, event cards with a date badge or date-and-place icons (grids and sliders), webinar cards with speakers, and seven schedule layouts with day tabs.",
+      "tags": [
+        "Events",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 37 event sections",
+          "href": "sections/event-studio/index.html"
+        }
+      ],
+      "group": "events",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "countdown-studio",
+      "title": "Countdown studio · 10 live countdowns",
+      "desc": "Ten live countdown sections: flip-digit app launch with notify form, conference split, flash-sale bar with copyable code, festival over a photo, progress rings, wedding, restaurant opening with menu photos, webinar with add-to-calendar, workshop with seats left and a giant single-number drop.",
+      "tags": [
+        "Countdown",
+        "Events"
+      ],
+      "date": "2026-12-02",
+      "pages": [
+        {
+          "label": "All 10 countdowns",
+          "href": "sections/countdown-studio/index.html"
+        }
+      ],
+      "group": "events",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-event-01-spaces",
+      "title": "Event 01 · Spaces as photo cards · The Linden Room",
+      "desc": "Private dining & events: rooms as photo cards with seated/standing capacity and minimum spend; a guest slider shows which rooms fit. Learn: help groups pick the right space.",
+      "tags": [
+        "Restaurant",
+        "Event"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Event",
+          "href": "sections/restaurant-kit/events/event-01-spaces.html"
+        }
+      ],
+      "group": "events",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-event-02-catering-steps",
+      "title": "Event 02 · Catering steps · Masala Mehfil",
+      "desc": "Private dining & events: catering in four clear steps with a progress line and photo. Learn: make a big event feel simple.",
+      "tags": [
+        "Restaurant",
+        "Event"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Event",
+          "href": "sections/restaurant-kit/events/event-02-catering-steps.html"
+        }
+      ],
+      "group": "events",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-event-03-enquiry-banner",
+      "title": "Event 03 · Enquiry banner · Kumo Izakaya",
+      "desc": "Private dining & events: dark banner with perks and a short enquiry form. Learn: a low-effort first step for event bookings.",
+      "tags": [
+        "Restaurant",
+        "Event"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Event",
+          "href": "sections/restaurant-kit/events/event-03-enquiry-banner.html"
+        }
+      ],
+      "group": "events",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-signature-01-big-cards",
+      "title": "Signature 01 · Big photo cards · Smokestack & Pine",
+      "desc": "Signature dishes: dark poster grid of big photo cards, one double-height, name, price and tags over the photo; description slides in on hover. Learn: let the best dishes be the biggest thing.",
+      "tags": [
+        "Restaurant",
+        "Signature"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Signature",
+          "href": "sections/restaurant-kit/signature/signature-01-big-cards.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-signature-02-slider",
+      "title": "Signature 02 · Slider · Kohaku Izakaya",
+      "desc": "Signature dishes: split slider of six plates with the native dish name, description, drink pairing, allergy note and price; swipe, keys, autoplay with pause. Learn: one dish at a time, with full detail.",
+      "tags": [
+        "Restaurant",
+        "Signature"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Signature",
+          "href": "sections/restaurant-kit/signature/signature-02-slider.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-signature-03-alternating",
+      "title": "Signature 03 · Alternating rows · Thalassa Taverna",
+      "desc": "Signature dishes: four numbered rows alternating photo and text, with native names and a serves / allergens / price line. Learn: a calm reading rhythm for storytelling.",
+      "tags": [
+        "Restaurant",
+        "Signature"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Signature",
+          "href": "sections/restaurant-kit/signature/signature-03-alternating.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-signature-04-hero-plus-small",
+      "title": "Signature 04 · Hero dish + small ones · Bếp Mây",
+      "desc": "Signature dishes: one big featured dish card with a handwritten sticker beside four small dish cards with heat meters. Learn: clear hierarchy, one star plus supporting dishes.",
+      "tags": [
+        "Restaurant",
+        "Signature"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Signature",
+          "href": "sections/restaurant-kit/signature/signature-04-hero-plus-small.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-signature-05-ingredients-story",
+      "title": "Signature 05 · Ingredients & story · Limón Cevichería",
+      "desc": "Signature dishes: one dish photo with numbered ingredient hotspots, the founder's story and a prep timeline. Learn: explain why a dish is special, ingredient by ingredient.",
+      "tags": [
+        "Restaurant",
+        "Signature"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Signature",
+          "href": "sections/restaurant-kit/signature/signature-05-ingredients-story.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-01-tabs-mezze",
+      "title": "Menu 01 · Tabs by category · Cedar & Sumac",
+      "desc": "Menu: tabs by category (with native names) over a two-column grid of dishes. Learn: split a long menu so people find their section fast.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-01-tabs-mezze.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-02-dotted-bistro",
+      "title": "Menu 02 · Dotted line to price · Maison Lulu",
+      "desc": "Menu: two columns with a dotted line from each dish to its price, house classics starred, a boxed set menu. Learn: price clarity, the dotted leader.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-02-dotted-bistro.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-03-photo-cards-brunch",
+      "title": "Menu 03 · Photo cards · Sunday Yolk",
+      "desc": "Menu: photo cards with a price tab on each photo, Best seller / New badges and a save-a-dish heart. Learn: photos sell casual food; badges guide choice.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-03-photo-cards-brunch.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-04-thumbs-ramen",
+      "title": "Menu 04 · List with thumbnails · Kumo Ramen Bar",
+      "desc": "Menu: dark list with small round dish thumbnails, native names, allergen chips and spice dots; tap a thumbnail for a larger photo. Learn: a scannable list with just enough visual cue.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-04-thumbs-ramen.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-05-printed-trattoria",
+      "title": "Menu 05 · Printed-menu look · Trattoria Nonna Pia",
+      "desc": "Menu: a one-page paper menu on a wood background with a double border and a Print button. Learn: the printed-menu look builds charm and trust.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-05-printed-trattoria.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-06-accordion-bangla",
+      "title": "Menu 06 · Accordion · Shorshe Ghor",
+      "desc": "Menu: accordion of menu sections with Bangla dish names and ৳ prices, Expand all / Collapse all. Learn: long menus stay short on phones.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-06-accordion-bangla.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-07-chalkboard-seafood",
+      "title": "Menu 07 · Chalkboard · The Salty Gull",
+      "desc": "Menu: chalkboard in a wooden frame with today's catch, a crossed-out sold-out dish and an easy-read text switch. Learn: daily-changing menus feel fresh; keep readability.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-07-chalkboard-seafood.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-08-tasting-finedining",
+      "title": "Menu 08 · Tasting menu · Halcyon",
+      "desc": "Menu: tasting menu of eight numbered courses on a timeline, tasting/garden switch and wine pairing that updates the price. Learn: present courses as a journey with a clear total.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-08-tasting-finedining.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-09-filters-thai",
+      "title": "Menu 09 · Filters · Baan Phrik",
+      "desc": "Menu: filter buttons (vegetarian, vegan, spicy, gluten-free, nut-free) over dish cards, live count and empty state. Learn: help people with diets find what they can eat.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-09-filters-thai.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-menu-10-featured-taqueria",
+      "title": "Menu 10 · Featured dish + list · Casa Maíz",
+      "desc": "Menu: a big Dish of the week card next to a list of tacos, small plates and drinks; combo option changes the price. Learn: feature one dish, keep the rest simple.",
+      "tags": [
+        "Restaurant",
+        "Menu"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Menu",
+          "href": "sections/restaurant-kit/menus/menu-10-featured-taqueria.html"
+        }
+      ],
+      "group": "menus",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-booking-01-form-hours-kalamata",
+      "title": "Booking 01 · Booking form + hours · Little Kalamata House",
+      "desc": "Book a table: booking form beside the opening hours; times follow that day's hours; summary ticket on success. Learn: booking and hours together avoid wrong requests.",
+      "tags": [
+        "Restaurant",
+        "Booking"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Booking",
+          "href": "sections/restaurant-kit/booking/booking-01-form-hours-kalamata.html"
+        }
+      ],
+      "group": "booking",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-booking-02-night-map-hanok-ember",
+      "title": "Booking 02 · Map + address + hours · Hanok Ember",
+      "desc": "Find us: drawn map with metro, car and bus routes, address card with copy and directions, and 7-day hours. Learn: make getting there easy.",
+      "tags": [
+        "Restaurant",
+        "Booking"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Booking",
+          "href": "sections/restaurant-kit/booking/booking-02-night-map-hanok-ember.html"
+        }
+      ],
+      "group": "booking",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-booking-03-slot-picker-casa-tilde",
+      "title": "Booking 03 · Reservation picker · Casa Tilde",
+      "desc": "Book a table: step-by-step reservation picker (guests, date, time, details) with live slot availability. Learn: show what's free before asking for details.",
+      "tags": [
+        "Restaurant",
+        "Booking"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Booking",
+          "href": "sections/restaurant-kit/booking/booking-03-slot-picker-casa-tilde.html"
+        }
+      ],
+      "group": "booking",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-booking-04-one-tap-island-pot",
+      "title": "Booking 04 · WhatsApp & call · Island Pot",
+      "desc": "Contact: big WhatsApp and Call tiles plus a WhatsApp message builder with a live chat preview. Learn: one-tap contact is how most people book locally.",
+      "tags": [
+        "Restaurant",
+        "Booking"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Booking",
+          "href": "sections/restaurant-kit/booking/booking-04-one-tap-island-pot.html"
+        }
+      ],
+      "group": "booking",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-booking-05-branches-crust-cinder",
+      "title": "Booking 05 · Multiple branches · Crust & Cinder",
+      "desc": "Find us: branch cards linked to map pins, each with its own hours and open-now status, plus filters. Learn: help people pick the nearest open branch.",
+      "tags": [
+        "Restaurant",
+        "Booking"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Booking",
+          "href": "sections/restaurant-kit/booking/booking-05-branches-crust-cinder.html"
+        }
+      ],
+      "group": "booking",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-booking-06-delivery-zones-golden-fold",
+      "title": "Booking 06 · Delivery zones · Golden Fold",
+      "desc": "Delivery: zone checker by area or postcode with fee, time, minimum order and a free-delivery progress bar. Learn: answer \"do you deliver to me?\" instantly.",
+      "tags": [
+        "Restaurant",
+        "Booking"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Booking",
+          "href": "sections/restaurant-kit/booking/booking-06-delivery-zones-golden-fold.html"
+        }
+      ],
+      "group": "booking",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-gallery",
+      "title": "Footer layouts · all 17",
+      "desc": "Gallery of 17 footers, each a finished design from a wireframe.",
+      "tags": [
+        "Footer",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/footer-layouts/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-studio-set",
+      "title": "Footer studio set · 10 footers",
+      "desc": "Ten footers on one page: map panels (dental, café, two-branch salon), contact-first (agency, photographer), shop (leather bags, plants), SaaS, dark quote band (construction) and a minimal portfolio row.",
+      "tags": [
+        "Footer",
+        "Gallery"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "All 10 footers",
+          "href": "sections/footer-studio/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "set"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-01-columns-trattoria",
+      "title": "Footer 01 · Columns · Trattoria Nonna Lisa",
+      "desc": "Footer: columns for about, hours (today highlighted), contact and links. Learn: the classic footer, everything findable.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-01-columns-trattoria.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-02-big-wordmark-brasa",
+      "title": "Footer 02 · Big brand-name · Brasa",
+      "desc": "Footer: giant brand name across the full width with an open-late sticker. Learn: end on a memorable brand statement.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-02-big-wordmark-brasa.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-03-map-hours-saffron",
+      "title": "Footer 03 · Map + hours · Saffron Lane",
+      "desc": "Footer: drawn map card with a walking route and a weekly hours timeline with a live now marker. Learn: location and hours are what visitors look for last.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-03-map-hours-saffron.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-04-newsletter-leaf-ladle",
+      "title": "Footer 04 · Newsletter · Leaf & Ladle",
+      "desc": "Footer: newsletter sign-up as the main block with interest chips. Learn: turn the page end into a sign-up moment.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-04-newsletter-leaf-ladle.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-05-photo-strip-kai-sushi",
+      "title": "Footer 05 · Photo strip · Kai",
+      "desc": "Footer: Instagram-style photo strip with a lightbox above the footer links. Learn: one last visual nudge before people leave.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-05-photo-strip-kai-sushi.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-06-minimal-line-patty-club",
+      "title": "Footer 06 · Minimal one-line · Patty Club",
+      "desc": "Footer: one line with logo, status, links, phone, social and back to top. Learn: minimal when the page above says it all.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-06-minimal-line-patty-club.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-07-dark-book-ember-oak",
+      "title": "Footer 07 · Dark + Book a table · Ember & Oak",
+      "desc": "Footer: dark footer with a last Book a table bar (guests, date, time) above the columns. Learn: one final chance to convert.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-07-dark-book-ember-oak.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-08-delivery-kacchi-ghor",
+      "title": "Footer 08 · Delivery badges · Kacchi Ghor",
+      "desc": "Footer: delivery buttons (Foodpanda, Pathao Food as plain text) and Call to order, with an EN / বাংলা switch. Learn: show every way to order.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-08-delivery-kacchi-ghor.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-09-branches-noodle-lab",
+      "title": "Footer 09 · Multiple branches · Noodle Lab",
+      "desc": "Footer: multiple branch cards with their own hours and an open-now filter. Learn: chains need per-branch info.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-09-branches-noodle-lab.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-footer-10-elegant-centred-maison-celeste",
+      "title": "Footer 10 · Elegant centred · Maison Céleste",
+      "desc": "Footer: elegant centred footer with monogram, award line and gold-ruled columns, EN / FR switch. Learn: quiet luxury for fine dining.",
+      "tags": [
+        "Restaurant",
+        "Footer"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Footer",
+          "href": "sections/restaurant-kit/footers/footer-10-elegant-centred-maison-celeste.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-01-newsletter-giant-name",
+      "title": "Footer 01 · Fieldnote",
+      "desc": "Newsletter + columns + follow list · giant brand name · notes app.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/01-newsletter-giant-name/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-02-contact-giant-name",
+      "title": "Footer 02 · Larkspur Studio",
+      "desc": "Address & contact + two columns · giant name · architects.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/02-contact-giant-name/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-03-contact-giant-name-dark",
+      "title": "Footer 03 · Ostra",
+      "desc": "Dark · contact + columns · outlined giant name · seafood restaurant.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/03-contact-giant-name-dark/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-04-cta-six-columns",
+      "title": "Footer 04 · Kindred Health",
+      "desc": "Closing call to action · six columns · patient avatar stack.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/04-cta-six-columns/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-05-boxed-cta",
+      "title": "Footer 05 · Paperplane",
+      "desc": "Boxed call to action + two columns · travel agency.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/05-boxed-cta/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-06-cta-avatar-stack",
+      "title": "Footer 06 · Brightside Solar",
+      "desc": "Call to action + columns · rating with avatar stack · solar installer.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/06-cta-avatar-stack/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-07-boxed-contact",
+      "title": "Footer 07 · Willow & Pine",
+      "desc": "Boxed contact details + two columns · interior design.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/07-boxed-contact/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-08-boxed-columns-subscribe",
+      "title": "Footer 08 · Copperline",
+      "desc": "Boxed three columns + subscribe · coffee roaster.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/08-boxed-columns-subscribe/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-09-boxed-newsletter-follow",
+      "title": "Footer 09 · The Long Run",
+      "desc": "Boxed newsletter + columns + follow list · running club.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/09-boxed-newsletter-follow/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-10-compact-subscribe",
+      "title": "Footer 10 · Moss",
+      "desc": "Compact links row + subscribe · yoga studio.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/10-compact-subscribe/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-11-centered-minimal",
+      "title": "Footer 11 · Atelier Rue",
+      "desc": "Centred minimal logo + links · wedding photographer.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/11-centered-minimal/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-12-newsletter-six-columns",
+      "title": "Footer 12 · Stackwise",
+      "desc": "Dark · newsletter row + six columns · developer platform.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/12-newsletter-six-columns/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-13-newsletter-logo-five-columns",
+      "title": "Footer 13 · Greenhouse",
+      "desc": "Newsletter row + logo with five columns · plant shop.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/13-newsletter-logo-five-columns/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-14-one-row",
+      "title": "Footer 14 · Pebble",
+      "desc": "One row: logo, links, socials · podcast.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/14-one-row/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-15-contact-two-columns",
+      "title": "Footer 15 · Oakmere School",
+      "desc": "Address & contact + two columns · primary school.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/15-contact-two-columns/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-16-columns-subscribe",
+      "title": "Footer 16 · Lumen Books",
+      "desc": "Three columns + subscribe · bookshop.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/16-columns-subscribe/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "footer-17-newsletter-follow-us",
+      "title": "Footer 17 · Tidewater",
+      "desc": "Newsletter + columns + follow list · surf school.",
+      "tags": [
+        "Footer"
+      ],
+      "date": "2026-12-01",
+      "pages": [
+        {
+          "label": "Section",
+          "href": "sections/footer-layouts/17-newsletter-follow-us/index.html"
+        }
+      ],
+      "group": "footers",
+      "kind": "single"
+    },
+    {
+      "cat": "section-layouts",
+      "slug": "rk-gallery",
+      "title": "Restaurant kit · all sections",
+      "desc": "Gallery of every restaurant section: headers, heroes, signature dishes, menus, story, booking and footers.",
+      "tags": [
+        "Gallery"
+      ],
+      "date": "2026-11-28",
+      "pages": [
+        {
+          "label": "Gallery",
+          "href": "sections/restaurant-kit/index.html"
+        }
+      ],
+      "group": "kits",
+      "kind": "set"
     },
     {
       "cat": "industry-landing",
@@ -7668,5 +8212,85 @@ window.DESIGNS = {
         }
       ]
     }
-  ]
+  ],
+  "groups": {
+    "section-layouts": [
+      {
+        "id": "index",
+        "name": "Start here"
+      },
+      {
+        "id": "headers",
+        "name": "Headers & bars"
+      },
+      {
+        "id": "heroes",
+        "name": "Heroes"
+      },
+      {
+        "id": "features",
+        "name": "Features & bento"
+      },
+      {
+        "id": "about",
+        "name": "About & story"
+      },
+      {
+        "id": "split",
+        "name": "Image + text"
+      },
+      {
+        "id": "stats",
+        "name": "Stats & numbers"
+      },
+      {
+        "id": "team",
+        "name": "Team"
+      },
+      {
+        "id": "testimonials",
+        "name": "Testimonials & reviews"
+      },
+      {
+        "id": "logos",
+        "name": "Logos, partners & awards"
+      },
+      {
+        "id": "pricing",
+        "name": "Pricing, comparisons & deals"
+      },
+      {
+        "id": "faq",
+        "name": "FAQ"
+      },
+      {
+        "id": "cta",
+        "name": "Calls to action & newsletters"
+      },
+      {
+        "id": "gallery",
+        "name": "Galleries & sliders"
+      },
+      {
+        "id": "events",
+        "name": "Events & countdowns"
+      },
+      {
+        "id": "menus",
+        "name": "Menus & dishes"
+      },
+      {
+        "id": "booking",
+        "name": "Booking & find us"
+      },
+      {
+        "id": "footers",
+        "name": "Footers"
+      },
+      {
+        "id": "kits",
+        "name": "Full section kits"
+      }
+    ]
+  }
 };
