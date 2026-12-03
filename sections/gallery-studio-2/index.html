@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery Studio 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Italiana&family=Jost:wght@400;500&family=Manrope:wght@400;500;600&family=Marcellus&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:#18181b;background:#fff}
+img{display:block;max-width:100%}button{font:inherit;color:inherit}
+.page-top{padding:56px 28px 36px;max-width:1240px;margin:0 auto}
+.page-top h1{margin:0;font-size:34px;letter-spacing:-.025em}.page-top p{margin:8px 0 0;color:#52525b;max-width:720px}
+.band{background:#f4f4f5;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7;padding:10px 28px;font-size:14px;color:#52525b}
+.band b{color:#18181b;font-weight:600}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+
+/* ============ Lightbox (shared) ============ */
+.lb{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:none;max-height:none;background:#0b0b0d;color:#fff}
+.lb::backdrop{background:rgba(10,10,12,.6)}
+.lb-in{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr auto}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;font-size:14px;color:#d4d4d8}
+.lb-x,.lb-nav{background:rgba(255,255,255,.12);border:0;border-radius:99px;width:44px;height:44px;display:grid;place-items:center;cursor:pointer;color:#fff}
+.lb-x:hover,.lb-nav:hover{background:rgba(255,255,255,.24)}
+.lb-x svg,.lb-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding:0 76px;touch-action:pan-y}
+.lb-stage img{max-width:100%;max-height:calc(100vh - 170px);max-height:calc(100dvh - 170px);object-fit:contain;border-radius:4px;user-select:none;-webkit-user-drag:none;transition:opacity .25s}.lb-stage img.ld{opacity:0}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%)}.lb-prev{left:16px}.lb-next{right:16px}
+.lb-cap{padding:14px 20px 22px;text-align:center;font-size:15px;color:#e4e4e7;min-height:58px}
+@media(max-width:700px){.lb-stage img{max-height:calc(100vh - 240px);max-height:calc(100dvh - 240px)}.lb-stage{padding:0 8px}.lb-nav{top:auto;bottom:-56px;transform:none}.lb-prev{left:20px}.lb-next{right:20px}.lb-cap{padding:14px 80px 22px}}
+
+/* ============ 1 · Expanding strips (travel) ============ */
+.s1{background:#0f1b24;color:#e8eef0;font-family:Manrope,sans-serif;padding:96px 28px}
+.s1 .in{max-width:1320px;margin:0 auto}
+.s1 .hd{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.s1 .eb{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#8fb3ad}
+.s1 h2{font:500 clamp(40px,5vw,64px)/1 'Cormorant Garamond',serif;margin:10px 0 0;color:#fff}
+.s1 h2 em{color:#e9b384}
+.s1 .hd p{max-width:380px;margin:0;color:#b7c6ca}
+.strips{display:flex;gap:10px;height:580px}
+.strip{position:relative;flex:1;min-width:0;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#1c2b35;transition:flex .65s cubic-bezier(.2,.7,.2,1);text-align:left}
+.strip.on{flex:5.2}
+.strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.strip.on img{transform:scale(1.04)}
+.strip::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,18,24,.05) 30%,rgba(9,18,24,.85));transition:opacity .5s}
+.strip .vl{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:15px;font-weight:600;letter-spacing:.06em;white-space:nowrap;color:#fff;transition:opacity .3s}
+.strip .vl span{color:#e9b384;margin-bottom:10px}
+.strip .tx{position:absolute;z-index:2;left:30px;right:30px;bottom:28px;opacity:0;transform:translateY(14px);transition:opacity .4s .15s,transform .5s .15s;color:#fff}
+.strip.on .vl{opacity:0}.strip.on .tx{opacity:1;transform:none}
+.strip .tx small{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#e9b384}
+.strip .tx h3{font:500 40px/1.05 'Cormorant Garamond',serif;margin:6px 0 8px}
+.strip .tx p{margin:0;max-width:440px;color:#d8e2e4;font-size:15px}
+.strip .tx .go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;font-weight:600;padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.s1 .ft{display:flex;justify-content:space-between;margin-top:22px;color:#8fb3ad;font-size:14px;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){
+  .s1 .kb{display:none}.s1{padding:64px 16px}.strips{flex-direction:column;height:auto}
+  .strip{flex:none;height:74px;transition:height .55s cubic-bezier(.2,.7,.2,1)}.strip.on{height:420px}
+  .strip .vl{writing-mode:horizontal-tb;transform:none;left:20px;bottom:auto;top:50%;translate:0 -50%}
+  .strip .vl span{margin:0 10px 0 0}.strip .tx{left:20px;right:20px;bottom:20px}.strip .tx h3{font-size:32px}
+}
+
+/* ============ 2 · Pinned horizontal scroll (photographer) ============ */
+.s2{background:#efece6;color:#1d1c1a;font-family:'IBM Plex Mono',monospace}
+.s2-pin{position:relative}
+.s2-sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.s2-track{display:flex;gap:28px;align-items:center;padding:0 56px;will-change:transform}
+.s2-intro{flex:none;width:430px;padding-right:20px}
+.s2-intro .eb{font-size:14px;color:#7a7368}
+.s2-intro h2{font:800 clamp(46px,5vw,70px)/.92 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.02em;margin:14px 0 18px;text-transform:uppercase}
+.s2-intro p{margin:0;font-size:14px;line-height:1.7;color:#4a463f}
+.s2-intro .hint{margin-top:26px;display:flex;align-items:center;gap:10px;font-size:14px;color:#1d1c1a}
+.s2-intro .hint i{display:block;width:44px;height:1px;background:#1d1c1a}
+.frame{flex:none;margin:0;border:0;padding:0;background:none;cursor:zoom-in;text-align:left}
+.frame .ph{overflow:hidden;background:#d9d4cb}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease,filter .5s}
+.frame:hover img{transform:scale(1.035)}
+.frame.p .ph{width:360px;height:470px}.frame.l .ph{width:600px;height:400px}.frame.s .ph{width:300px;height:300px}
+.frame figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:14px;color:#4a463f}
+.frame figcaption b{font-weight:500;color:#1d1c1a}
+.s2-end{flex:none;width:340px;padding-left:20px}
+.s2-end h3{font:800 34px/1 Archivo,sans-serif;font-stretch:112%;text-transform:uppercase;margin:0 0 14px}
+.s2-end a{display:inline-block;font-size:14px;color:#1d1c1a;border-bottom:1px solid;padding-bottom:3px;text-decoration:none}
+.s2-bar{position:absolute;left:56px;right:56px;bottom:34px;display:flex;align-items:center;gap:16px;font-size:14px}
+.s2-bar .tr{flex:1;height:2px;background:#cfc9be;position:relative}.s2-bar .tr i{position:absolute;left:0;top:0;bottom:0;background:#1d1c1a;width:0}
+@media(max-width:860px),(prefers-reduced-motion:reduce){
+  .s2-pin{height:auto!important}.s2-sticky{position:static;height:auto;padding:64px 0 40px}
+  .s2-track{transform:none!important;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 18px;gap:16px;align-items:start;flex-wrap:nowrap}
+  .s2-track>*{scroll-snap-align:start}.s2-intro{width:82vw;max-width:360px}.s2-end{width:70vw}
+  .frame.p .ph{width:72vw;height:94vw;max-width:340px;max-height:440px}.frame.l .ph{width:84vw;height:58vw;max-width:520px;max-height:360px}.frame.s .ph{width:62vw;height:62vw;max-width:300px;max-height:300px}
+  .s2-bar{position:static;margin:6px 16px 0}
+}
+
+/* ============ 3 · Polaroid table (wedding) ============ */
+.s3{background:#f6ece6;color:#3b2b2b;font-family:Jost,sans-serif;padding:96px 28px;overflow:hidden;background-image:radial-gradient(rgba(150,100,90,.07) 1px,transparent 1px);background-size:18px 18px}
+.s3 .in{max-width:1240px;margin:0 auto}
+.s3 .hd{text-align:center;max-width:640px;margin:0 auto 30px}
+.s3 .eb{font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:#a0675d}
+.s3 h2{font:400 clamp(42px,5vw,66px)/1.05 Italiana,serif;margin:12px 0 12px;letter-spacing:.01em}
+.s3 .hd p{margin:0;color:#6b5552}
+.s3 .tools{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.s3 .btn{border:1px solid #3b2b2b;background:transparent;border-radius:99px;padding:10px 20px;font-size:14px;letter-spacing:.06em;cursor:pointer}
+.s3 .btn.dk{background:#3b2b2b;color:#f6ece6}
+.table{position:relative;height:720px;margin-top:20px}
+.pol{position:absolute;width:250px;padding:12px 12px 0;background:#fffdfb;border:0;box-shadow:0 1px 2px rgba(59,43,43,.12),0 14px 30px -12px rgba(59,43,43,.35);cursor:grab;touch-action:none;transition:box-shadow .25s,left .7s cubic-bezier(.2,.7,.2,1),top .7s cubic-bezier(.2,.7,.2,1),rotate .7s cubic-bezier(.2,.7,.2,1);rotate:var(--r);text-align:center}
+.pol.drag{cursor:grabbing;transition:box-shadow .25s;box-shadow:0 2px 4px rgba(59,43,43,.15),0 30px 50px -16px rgba(59,43,43,.45)}
+.pol img{width:100%;aspect-ratio:1/1.05;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.pol span{display:block;font:500 22px/1 'Cormorant Garamond',serif;font-style:italic;padding:14px 4px 18px;color:#4a3836}
+.pol::before{content:"";position:absolute;top:-10px;left:50%;width:84px;height:24px;translate:-50% 0;rotate:calc(var(--r) * -1.5);background:rgba(233,205,190,.7)}
+.s3 .note{text-align:center;color:#8c706b;font-size:14px;margin-top:8px}
+@media(max-width:860px){
+  .s3{padding:64px 16px}.table{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:22px 14px;margin-top:28px}
+  .pol{position:relative;left:auto!important;top:auto!important;width:auto;padding:8px 8px 0;cursor:pointer;touch-action:auto}
+  .pol span{font-size:17px;padding:10px 2px 12px}.pol::before{width:56px;height:18px}
+  .s3 .tools .shuf{display:none}
+}
+
+/* ============ 4 · Hover index list (interiors) ============ */
+.s4{background:#e9e4dc;color:#24211d;font-family:'DM Sans',sans-serif;padding:96px 28px}
+.s4 .in{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.s4 .eb{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#7d6a55}
+.s4 h2{font:400 clamp(40px,4.4vw,58px)/1.02 'DM Serif Display',serif;margin:12px 0 14px;letter-spacing:-.01em}
+.s4 h2 em{color:#9a6b45}
+.s4 .lead{margin:0 0 30px;color:#5a5249;max-width:460px}
+.idx{list-style:none;margin:0;padding:0;border-top:1px solid #c9c0b3}
+.idx button{width:100%;display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:baseline;padding:18px 6px;border:0;border-bottom:1px solid #c9c0b3;background:none;text-align:left;cursor:pointer;transition:padding .35s,background .35s}
+.idx .n{font-size:14px;color:#9b8e7e}
+.idx .t{font:400 26px/1.15 'DM Serif Display',serif}
+.idx .t small{display:block;font:400 14px/1.5 'DM Sans',sans-serif;color:#7d6a55;margin-top:4px}
+.idx .y{font-size:14px;color:#7d6a55}
+.idx button.on{padding-left:16px;background:#ded7cc}
+.idx button.on .n{color:#9a6b45}
+.viewer{position:sticky;top:32px}
+.vbox{position:relative;aspect-ratio:4/4.6;border-radius:4px;overflow:hidden;background:#d6cfc4;cursor:zoom-in;border:0;padding:0;width:100%;display:block}
+.vbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s ease,transform 1.2s ease}
+.vbox img.on{opacity:1;transform:none}
+.vmeta{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:14px;color:#5a5249}
+.vmeta b{color:#24211d;font-weight:600}
+.vbox .cnt{position:absolute;left:16px;bottom:16px;z-index:2;background:rgba(36,33,29,.78);color:#fff;font-size:14px;padding:6px 12px;border-radius:99px}
+@media(max-width:900px){
+  .s4{padding:64px 16px}.s4 .in{grid-template-columns:1fr;gap:28px}.viewer{position:static;order:-1}
+  .vbox{aspect-ratio:4/3.4}.idx .t{font-size:22px}.s4 .copy{display:contents}.s4 .copy>.head{order:-2}
+}
+
+/* ============ 5 · Hotel 1 + 4 with all photos ============ */
+.s5{background:#fffaf5;color:#2a2420;font-family:Outfit,sans-serif;padding:88px 28px}
+.s5 .in{max-width:1240px;margin:0 auto}
+.s5 .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.s5 .eb{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#c05a36}
+.s5 h2{font:400 clamp(36px,4vw,52px)/1.05 Marcellus,serif;margin:8px 0 8px}
+.s5 .meta{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;color:#6b5e55}
+.s5 .meta b{color:#2a2420;font-weight:600}
+.s5 .acts{display:flex;gap:10px}
+.s5 .acts a{font-size:15px;font-weight:500;text-decoration:none;padding:12px 20px;border-radius:12px;border:1px solid #2a2420;color:#2a2420}
+.s5 .acts a.pr{background:#c05a36;border-color:#c05a36;color:#fff}
+.mos{position:relative;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 250px;gap:8px;border-radius:20px;overflow:hidden}
+.mos button{border:0;padding:0;background:#eadfd4;cursor:zoom-in;overflow:hidden;position:relative}
+.mos button:first-child{grid-row:span 2}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .3s}
+.mos button:hover img{transform:scale(1.04);filter:brightness(.92)}
+.allbtn{position:absolute;right:18px;bottom:18px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #2a2420;border-radius:10px;padding:10px 16px;font-size:15px;font-weight:500;cursor:pointer}
+.allbtn svg{width:16px;height:16px;fill:currentColor}
+.perks{display:flex;gap:26px;flex-wrap:wrap;margin-top:24px;font-size:15px;color:#4d433c}
+.perks span{display:inline-flex;align-items:center;gap:8px}
+.perks svg{width:20px;height:20px;fill:none;stroke:#c05a36;stroke-width:1.6}
+.allp{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:none;max-height:none;background:#fffaf5;color:#2a2420;font-family:Outfit,sans-serif}
+.allp::backdrop{background:rgba(0,0,0,.4)}
+.allp .top{position:sticky;top:0;z-index:3;background:rgba(255,250,245,.96);backdrop-filter:blur(8px);border-bottom:1px solid #eadfd4}
+.allp .bar{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.allp .bar h3{margin:0;font:400 24px Marcellus,serif;flex:1}
+.allp .x{border:1px solid #d8cbbf;background:#fff;border-radius:99px;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+.allp .x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;max-width:1100px;margin:0 auto;padding:0 20px 14px}
+.chips button{flex:none;border:1px solid #d8cbbf;background:#fff;border-radius:99px;padding:8px 16px;font-size:15px;cursor:pointer}
+.chips button[aria-pressed=true]{background:#2a2420;border-color:#2a2420;color:#fff}
+.chips button span{opacity:.6;margin-left:4px}
+.agrid{max-width:1100px;margin:0 auto;padding:24px 20px 60px;columns:2;column-gap:10px}
+.agrid button{display:block;width:100%;border:0;padding:0;margin:0 0 10px;background:#eadfd4;cursor:zoom-in;break-inside:avoid;border-radius:6px;overflow:hidden;text-align:left}
+.agrid img{width:100%;height:auto}
+.agrid figcaption{background:#fffaf5;padding:8px 2px 4px;font-size:14px;color:#6b5e55}
+@media(max-width:760px){
+  .s5{padding:64px 16px}.mos{grid-template-columns:1fr 1fr;grid-template-rows:240px 130px 130px;border-radius:14px}
+  .mos button:first-child{grid-column:span 2;grid-row:auto}.allbtn{right:10px;bottom:10px}
+  .s5 .acts{width:100%}.s5 .acts a{flex:1;text-align:center}.agrid{columns:1}
+}
+</style>
+</head>
+<body>
+
+<header class="page-top">
+  <h1>Gallery studio 2 · 5 image galleries</h1>
+  <p>Five gallery sections, each with a different way to browse photos. Every photo opens in a full-screen viewer (arrow keys, swipe, Esc to close).</p>
+</header>
+
+<!-- ================= 1 ================= -->
+<div class="band"><b>Gallery 1 · Expanding strips</b> — travel journal. Hover, focus or tap a strip to open it; tap the open one for the full photo.</div>
+<section class="s1" aria-labelledby="s1h">
+  <div class="in">
+    <div class="hd">
+      <div><div class="eb">Saltmarsh &amp; Summit · Field journal</div><h2 id="s1h">Six places that <em>slowed us down</em></h2></div>
+      <p>One photo from every trip this year: lakes, high passes and long roads, picked by the two of us who were there.</p>
+    </div>
+    <div class="strips" id="strips"></div>
+    <div class="ft"><span>Photos from our 2026 trips · 6 places, 41 days</span><span class="kb">Use ← → to move between strips</span></div>
+  </div>
+</section>
+
+<!-- ================= 2 ================= -->
+<div class="band"><b>Gallery 2 · Scroll-pinned film strip</b> — landscape photographer. Scrolling down moves the photos sideways; on phones it's a swipe row.</div>
+<section class="s2" aria-labelledby="s2h">
+  <div class="s2-pin" id="s2pin">
+    <div class="s2-sticky">
+      <div class="s2-track" id="s2track">
+        <div class="s2-intro">
+          <div class="eb">Ines Varga · Field notes, vol. 4</div>
+          <h2 id="s2h">Quiet land&shy;scapes</h2>
+          <p>Nine frames from a year of early starts: fog over pine, cliffs at first light and the long blue hour on the coast. Prints available in three sizes.</p>
+          <div class="hint"><i></i> Keep scrolling</div>
+        </div>
+        <!-- frames inserted by JS -->
+        <div class="s2-end"><h3>Want one on your wall?</h3><p style="font-size:14px;color:#4a463f;margin:0 0 16px">Archival prints from 30 × 40 cm, signed and numbered.</p><a href="#">See print sizes →</a></div>
+      </div>
+      <div class="s2-bar"><span id="s2n">01 / 09</span><div class="tr"><i id="s2p"></i></div><span>Vol. 4</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3 ================= -->
+<div class="band"><b>Gallery 3 · Polaroid table</b> — wedding photographer. Drag the prints around, tap one to view it, or shuffle the pile.</div>
+<section class="s3" aria-labelledby="s3h">
+  <div class="in">
+    <div class="hd">
+      <div class="eb">Juniper &amp; Lace · Weddings</div>
+      <h2 id="s3h">Little moments, kept</h2>
+      <p>A handful of favourites from last season’s weddings, from garden ceremonies to windy beaches.</p>
+      <div class="tools"><button class="btn shuf" type="button" id="shuffle">Shuffle the prints</button><a class="btn dk" href="#" style="text-decoration:none">Check our dates</a></div>
+    </div>
+    <div class="table" id="table"></div>
+    <p class="note">10 prints · drag to move them, tap to see full size</p>
+  </div>
+</section>
+
+<!-- ================= 4 ================= -->
+<div class="band"><b>Gallery 4 · Hover index list</b> — interior studio. Hover or focus a project to swap the large photo; click it to open the viewer.</div>
+<section class="s4" aria-labelledby="s4h">
+  <div class="in">
+    <div class="copy">
+      <div class="head">
+        <div class="eb">Rowan &amp; Tide Interiors</div>
+        <h2 id="s4h">Rooms we’ve <em>lived in</em> for a while</h2>
+        <p class="lead">Nine finished projects across homes and apartments. Each one started with how the family actually uses the room.</p>
+      </div>
+      <ul class="idx" id="idx"></ul>
+    </div>
+    <div class="viewer">
+      <button class="vbox" type="button" id="vbox" aria-label="Open the selected project photo"><span class="cnt" id="vcnt">01 / 09</span></button>
+      <div class="vmeta"><span id="vname"><b>—</b></span><span id="vtype"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5 ================= -->
+<div class="band"><b>Gallery 5 · 1 + 4 grid with “all photos”</b> — boutique hotel. Tap any photo, or open every photo sorted by area.</div>
+<section class="s5" aria-labelledby="s5h">
+  <div class="in">
+    <div class="hd">
+      <div>
+        <div class="eb">Casa Marisol · Beach resort</div>
+        <h2 id="s5h">A slow week by the water</h2>
+        <div class="meta"><span><b>4.9</b> · 312 guest reviews</span><span>24 rooms &amp; villas</span><span>Inani Beach</span></div>
+      </div>
+      <div class="acts"><a href="#">Ask a question</a><a class="pr" href="#">Check availability</a></div>
+    </div>
+    <div class="mos" id="mos">
+      <button class="allbtn" type="button" id="allbtn"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="4" height="4" rx="1"/><rect x="6" y="1" width="4" height="4" rx="1"/><rect x="11" y="1" width="4" height="4" rx="1"/><rect x="1" y="6" width="4" height="4" rx="1"/><rect x="6" y="6" width="4" height="4" rx="1"/><rect x="11" y="6" width="4" height="4" rx="1"/><rect x="1" y="11" width="4" height="4" rx="1"/><rect x="6" y="11" width="4" height="4" rx="1"/><rect x="11" y="11" width="4" height="4" rx="1"/></svg><span id="alltxt">Show all photos</span></button>
+    </div>
+    <div class="perks">
+      <span><svg viewBox="0 0 24 24"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 14c2 0 2-1.5 4-1.5S8 14 10 14s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg>Two pools, one by the sea</span>
+      <span><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M10 20v-6h4v6"/></svg>Rooms and private villas</span>
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Spa open 9 am – 9 pm</span>
+      <span><svg viewBox="0 0 24 24"><path d="M6 3v8a3 3 0 0 0 6 0V3M9 3v18M17 3c-2 2-2 6 0 8v10"/></svg>Seafood terrace restaurant</span>
+    </div>
+  </div>
+</section>
+
+<dialog class="allp" id="allp" aria-labelledby="allph">
+  <div class="top">
+    <div class="bar"><button class="x" type="button" id="allx" aria-label="Close all photos"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h3 id="allph">Casa Marisol · all photos</h3></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter photos by area"></div>
+  </div>
+  <div class="agrid" id="agrid"></div>
+</dialog>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <div class="lb-in">
+    <div class="lb-top"><span id="lbn">1 / 1</span><button class="lb-x" type="button" id="lbx" aria-label="Close viewer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="lb-stage" id="lbs">
+      <img id="lbi" alt="">
+      <button class="lb-nav lb-prev" type="button" id="lbp" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button class="lb-nav lb-next" type="button" id="lbnx" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <p class="lb-cap" id="lbc" aria-live="polite"></p>
+  </div>
+</dialog>
+
+<script>
+const U = (id, w, h) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=75`;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+/* ---------- shared lightbox ---------- */
+const LB = { list: [], i: 0, back: null };
+function openLB(list, i) {
+  LB.list = list; LB.i = i; LB.back = document.activeElement; showLB();
+  const d = $('#lb'); if (!d.open) d.showModal();
+}
+function showLB() {
+  const p = LB.list[LB.i];
+  const im = $('#lbi'); im.classList.add('ld'); im.onload = () => im.classList.remove('ld'); im.src = U(p.id, 1800); im.alt = p.alt;
+  $('#lbc').textContent = p.cap || p.alt;
+  $('#lbn').textContent = `${LB.i + 1} / ${LB.list.length}`;
+  const one = LB.list.length < 2; $('#lbp').hidden = one; $('#lbnx').hidden = one;
+}
+const step = d => { LB.i = (LB.i + d + LB.list.length) % LB.list.length; showLB(); };
+$('#lbp').onclick = () => step(-1); $('#lbnx').onclick = () => step(1);
+$('#lbx').onclick = () => $('#lb').close();
+$('#lb').addEventListener('close', () => LB.back && LB.back.focus && LB.back.focus());
+$('#lb').addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+$('#lb').addEventListener('click', e => { if (e.target === $('#lbs')) $('#lb').close(); });
+let sx = null;
+$('#lbs').addEventListener('pointerdown', e => sx = e.clientX);
+$('#lbs').addEventListener('pointerup', e => { if (sx !== null && Math.abs(e.clientX - sx) > 50) step(e.clientX < sx ? 1 : -1); sx = null; });
+
+/* ---------- 1 · strips ---------- */
+const S1 = [
+  { id: '1501785888041-af3ef285b470', place: 'Lake Braies', where: 'Dolomites, Italy', days: '6 days', alt: 'Wooden rowing boat on a turquoise lake below steep mountains', note: 'We hired the first boat out at 6 am and had the whole lake to ourselves.' },
+  { id: '1470071459604-3b5ec3a7fe05', place: 'Cloud forest ridge', where: 'Isle of Skye, Scotland', days: '5 days', alt: 'Green ridge with low cloud and a winding road at sunrise', note: 'Three days of rain, then one morning like this.' },
+  { id: '1500530855697-b586d89ba3ee', place: 'Red rock road', where: 'Valley of Fire, Nevada', days: '4 days', alt: 'Empty road running between red rock cliffs', note: 'No signal, no traffic, just the car and the heat.' },
+  { id: '1519681393784-d120267933ba', place: 'Night above the snow', where: 'Annapurna, Nepal', days: '12 days', alt: 'Milky Way over snowy mountain peaks at night', note: 'Minus nine degrees and worth every minute.' },
+  { id: '1433086966358-54859d0ed716', place: 'Falls and footbridge', where: 'Columbia Gorge, Oregon', days: '3 days', alt: 'Tall waterfall with a stone footbridge in a green gorge', note: 'A short walk from the car park, so go early.' },
+  { id: '1464822759023-fed622ff2c3b', place: 'Valley of lakes', where: 'Southern Alps, New Zealand', days: '11 days', alt: 'Mountain range with a valley lake under blue sky', note: 'The bus stops here for ten minutes. We stayed a week.' }
+];
+const strips = $('#strips');
+strips.innerHTML = S1.map((p, i) => `<button class="strip${i === 0 ? ' on' : ''}" type="button" aria-expanded="${i === 0}" aria-label="${esc(p.place)}, ${esc(p.where)}">
+  <img src="${U(p.id, 1100, 900)}" alt="" loading="lazy">
+  <span class="vl"><span>0${i + 1}</span>${esc(p.place)}</span>
+  <span class="tx"><small>0${i + 1} · ${esc(p.where)} · ${p.days}</small><h3>${esc(p.place)}</h3><p>${esc(p.note)}</p><span class="go">View full photo ↗</span></span>
+</button>`).join('');
+const sBtns = [...strips.children];
+const setStrip = i => sBtns.forEach((b, n) => { b.classList.toggle('on', n === i); b.setAttribute('aria-expanded', n === i); });
+const fine = matchMedia('(hover:hover)').matches;
+sBtns.forEach((b, i) => {
+  if (fine) b.addEventListener('mouseenter', () => setStrip(i));
+  b.addEventListener('focus', () => setStrip(i));
+  b.addEventListener('click', () => {
+    if (b.classList.contains('on')) openLB(S1.map(p => ({ id: p.id, alt: p.alt, cap: `${p.place} · ${p.where}` })), i);
+    else setStrip(i);
+  });
+  b.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); sBtns[(i + 1) % sBtns.length].focus(); }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); sBtns[(i - 1 + sBtns.length) % sBtns.length].focus(); }
+  });
+});
+
+/* ---------- 2 · pinned film strip ---------- */
+const S2 = [
+  { id: '1469474968028-56623f02e42e', f: 'l', t: 'First light, Plateau', m: 'F/8 · 1/250', alt: 'Sun breaking through mist over rocky hills' },
+  { id: '1441974231531-c6227db76b6e', f: 'p', t: 'Pine cathedral', m: 'F/5.6 · 1/60', alt: 'Tall pine trees lit by low sun in a forest' },
+  { id: '1505142468610-359e7d316be0', f: 's', t: 'Shoreline from above', m: 'Drone · 120 m', alt: 'Aerial view of turquoise waves meeting a pale beach' },
+  { id: '1426604966848-d7adac402bff', f: 'l', t: 'Granite wall', m: 'F/11 · 1/125', alt: 'Granite cliff rising above pines and a meadow' },
+  { id: '1418065460487-3e41a6c84dc5', f: 'p', t: 'Fog line', m: 'F/4 · 1/500', alt: 'Dark pine forest fading into thick fog' },
+  { id: '1472214103451-9374bd1c798e', f: 'l', t: 'Fairy circle', m: 'F/9 · 1/200', alt: 'Green hills with a spiral of stones at sunset' },
+  { id: '1447752875215-b2761acb3c5d', f: 's', t: 'The bridge', m: 'F/6.3 · 1/80', alt: 'Wooden footbridge leading into a dense forest' },
+  { id: '1506905925346-21bda4d32df4', f: 'l', t: 'Above the clouds', m: 'F/10 · 1/320', alt: 'Mountain peaks rising above a sea of clouds' },
+  { id: '1528127269322-539801943592', f: 'p', t: 'Bay at dawn', m: 'F/8 · 1/160', alt: 'Limestone islands rising from a calm bay at dawn' }
+];
+const end = document.querySelector('.s2-end');
+S2.forEach((p, i) => {
+  const f = document.createElement('figure'); f.className = 'frame ' + p.f; f.tabIndex = 0; f.setAttribute('role', 'button');
+  f.setAttribute('aria-label', `Open photo ${i + 1}: ${p.t}`);
+  f.innerHTML = `<div class="ph"><img src="${U(p.id, p.f === 'l' ? 1200 : 760, p.f === 'l' ? 800 : p.f === 'p' ? 990 : 760)}" alt="${esc(p.alt)}" loading="lazy"></div><figcaption><b>${String(i + 1).padStart(2, '0')} — ${esc(p.t)}</b><span>${p.m}</span></figcaption>`;
+  const go = () => openLB(S2.map(x => ({ id: x.id, alt: x.alt, cap: x.t })), i);
+  f.onclick = go; f.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
+  end.before(f);
+});
+const pin = $('#s2pin'), track = $('#s2track'), mqPin = matchMedia('(min-width:861px) and (prefers-reduced-motion:no-preference)');
+let dist = 0;
+function sizePin() {
+  if (!mqPin.matches) { pin.style.height = ''; track.style.transform = ''; return; }
+  dist = Math.max(0, track.scrollWidth - innerWidth);
+  pin.style.height = (innerHeight + dist) + 'px'; movePin();
+}
+function movePin() {
+  const frames = track.querySelectorAll('.frame');
+  let p;
+  if (mqPin.matches) {
+    p = Math.min(1, Math.max(0, -pin.getBoundingClientRect().top / (dist || 1)));
+    track.style.transform = `translateX(${-p * dist}px)`;
+  } else p = track.scrollLeft / Math.max(1, track.scrollWidth - track.clientWidth);
+  $('#s2p').style.width = (p * 100) + '%';
+  $('#s2n').textContent = `${String(Math.min(frames.length, Math.max(1, Math.round(p * (frames.length - 1)) + 1))).padStart(2, '0')} / ${String(frames.length).padStart(2, '0')}`;
+}
+addEventListener('scroll', () => mqPin.matches && requestAnimationFrame(movePin), { passive: true });
+track.addEventListener('scroll', () => !mqPin.matches && movePin(), { passive: true });
+addEventListener('resize', sizePin); mqPin.addEventListener('change', sizePin);
+addEventListener('load', sizePin); sizePin();
+/* keyboard focus inside the pinned row scrolls the page to show it */
+track.addEventListener('focusin', e => {
+  if (!mqPin.matches) return;
+  const f = e.target.closest('.frame'); if (!f) return;
+  const x = f.offsetLeft + f.offsetWidth / 2 - innerWidth / 2;
+  scrollTo({ top: pin.offsetTop + Math.min(dist, Math.max(0, x)) });
+});
+
+/* ---------- 3 · polaroids ---------- */
+const S3 = [
+  { id: '1519741497674-611481863552', c: 'Golden hour bouquet', alt: 'Bride holding a bouquet in warm evening light' },
+  { id: '1606216794074-735e91aa2c92', c: 'Under the palms', alt: 'Couple laughing as they walk under palm trees' },
+  { id: '1465495976277-4387d4b0b4c6', c: 'Rings on', alt: 'Close-up of the couple’s hands with wedding rings and flowers' },
+  { id: '1511285560929-80b456fea0bc', c: 'Balloons up', alt: 'Couple releasing white balloons at an outdoor ceremony' },
+  { id: '1523438885200-e635ba2c371e', c: 'The garden pavilion', alt: 'White pavilion dressed with flowers in a garden' },
+  { id: '1469371670807-013ccf25f16a', c: 'Down the aisle', alt: 'Aisle lined with roses and chairs leading to a floral arch' },
+  { id: '1537633552985-df8429e8048b', c: 'Windy beach vows', alt: 'Bride and groom embracing on a grey beach with a long veil' },
+  { id: '1532712938310-34cb3982ef74', c: 'Walking off', alt: 'Couple walking hand in hand across hills at dusk' },
+  { id: '1522673607200-164d1b6ce486', c: 'Two chairs', alt: 'Two decorated chairs on a lawn by the sea' },
+  { id: '1515934751635-c81c6bc9a2d8', c: 'Blush &amp; gold', alt: 'Two gold rings resting on pale pink roses' }
+];
+const table = $('#table'); let z = 20;
+const s3list = S3.map(p => ({ id: p.id, alt: p.alt, cap: p.c.replace('&amp;', '&') }));
+const pols = S3.map((p, i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'pol';
+  b.setAttribute('aria-label', `Open print: ${p.c.replace('&amp;', '&')}`);
+  b.innerHTML = `<img src="${U(p.id, 520, 546)}" alt="" loading="lazy" draggable="false"><span>${p.c}</span>`;
+  table.append(b); return b;
+});
+const rnd = (a, b) => a + Math.random() * (b - a);
+function layout(scatter) {
+  const W = table.clientWidth, H = table.clientHeight, cols = 5;
+  pols.forEach((b, i) => {
+    const col = i % cols, row = Math.floor(i / cols);
+    const x = scatter ? rnd(0, W - 260) : (W - 260) * (col / (cols - 1)) + (row ? -30 : 30) * (col % 2 ? 1 : -1);
+    const y = scatter ? rnd(0, H - 330) : row * (H - 340) + (col % 2 ? 30 : 0);
+    b.style.left = Math.max(0, Math.min(W - 260, x)) + 'px'; b.style.top = Math.max(0, y) + 'px';
+    b.style.setProperty('--r', (scatter ? rnd(-14, 14) : [-6, 4, -3, 7, -5, 5, -7, 3, 6, -4][i]).toFixed(1) + 'deg');
+    b.style.zIndex = i + 1;
+  });
+}
+layout(false);
+$('#shuffle').onclick = () => layout(true);
+pols.forEach((b, i) => {
+  let st = null;
+  b.addEventListener('pointerdown', e => {
+    if (innerWidth <= 860) return;
+    st = { x: e.clientX, y: e.clientY, l: b.offsetLeft, t: b.offsetTop, moved: false };
+    b.setPointerCapture(e.pointerId); b.style.zIndex = ++z;
+  });
+  b.addEventListener('pointermove', e => {
+    if (!st) return; const dx = e.clientX - st.x, dy = e.clientY - st.y;
+    if (!st.moved && Math.hypot(dx, dy) < 6) return;
+    st.moved = true; b.classList.add('drag');
+    b.style.left = Math.max(-40, Math.min(table.clientWidth - 220, st.l + dx)) + 'px';
+    b.style.top = Math.max(-20, Math.min(table.clientHeight - 260, st.t + dy)) + 'px';
+  });
+  const done = () => { if (st) { b.classList.remove('drag'); b.dataset.moved = st.moved ? 1 : ''; } st = null; };
+  b.addEventListener('pointerup', done); b.addEventListener('pointercancel', done);
+  b.addEventListener('click', () => { if (b.dataset.moved) { b.dataset.moved = ''; return; } b.style.zIndex = ++z; openLB(s3list, i); });
+});
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => innerWidth > 860 && layout(false), 200); });
+
+/* ---------- 4 · index list ---------- */
+const S4 = [
+  { id: '1616486338812-3dadae4b4ace', t: 'Lakeview Apartment', w: 'Gulshan · living room', y: '2026', alt: 'Calm living room with a cream sofa, round table and wall clock' },
+  { id: '1618220179428-22790b461013', t: 'The Mustard Corner', w: 'Dhanmondi · reading nook', y: '2026', alt: 'Orange armchair beside a mustard sideboard and plants' },
+  { id: '1616594039964-ae9021a400a0', t: 'Charcoal Suite', w: 'Banani · main bedroom', y: '2025', alt: 'Bedroom with a charcoal wall, white upholstered bed and brass light' },
+  { id: '1600121848594-d8644e57abab', t: 'Grey Family Lounge', w: 'Uttara · TV room', y: '2025', alt: 'Grey family lounge with large windows, rug and pendant lamp' },
+  { id: '1556912173-3bb406ef7e77', t: 'White Marble Kitchen', w: 'Baridhara · kitchen', y: '2025', alt: 'White kitchen with marble worktop, range cooker and open shelves' },
+  { id: '1505693416388-ac5ce068fe85', t: 'Soft Guest Room', w: 'Mirpur DOHS · guest bedroom', y: '2024', alt: 'Bright guest bedroom with a tufted headboard and bench' },
+  { id: '1493663284031-b7e3aefcae8e', t: 'Teal Cushion Den', w: 'Bashundhara · den', y: '2024', alt: 'Grey tufted sofa with teal cushions in a sunny den' },
+  { id: '1502005229762-cf1b2da7c5d6', t: 'Stair Loft', w: 'Purbachal · double-height hall', y: '2024', alt: 'Open loft with a floating timber staircase and hanging lights' },
+  { id: '1522708323590-d24dbb6b0267', t: 'City Studio Flat', w: 'Old Dhaka · studio', y: '2023', alt: 'Small studio flat with a dining table, red chair and tall windows' }
+];
+const idx = $('#idx'), vbox = $('#vbox');
+S4.forEach((p, i) => {
+  const im = document.createElement('img'); im.src = U(p.id, 1100, 1260); im.alt = p.alt; im.loading = i ? 'lazy' : 'eager'; vbox.append(im);
+  const li = document.createElement('li');
+  li.innerHTML = `<button type="button" aria-pressed="false"><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="t">${esc(p.t)}<small>${esc(p.w)}</small></span><span class="y">${p.y}</span></button>`;
+  idx.append(li);
+});
+const iBtns = [...idx.querySelectorAll('button')], iImgs = [...vbox.querySelectorAll('img')]; let cur = 0;
+function setIdx(i) {
+  cur = i;
+  iBtns.forEach((b, n) => { b.classList.toggle('on', n === i); b.setAttribute('aria-pressed', n === i); });
+  iImgs.forEach((im, n) => im.classList.toggle('on', n === i));
+  $('#vcnt').textContent = `${String(i + 1).padStart(2, '0')} / ${String(S4.length).padStart(2, '0')}`;
+  $('#vname').innerHTML = `<b>${esc(S4[i].t)}</b>`; $('#vtype').textContent = `${S4[i].w} · ${S4[i].y}`;
+  vbox.setAttribute('aria-label', `Open photo: ${S4[i].t}`);
+}
+const s4list = S4.map(p => ({ id: p.id, alt: p.alt, cap: `${p.t} · ${p.w}` }));
+iBtns.forEach((b, i) => {
+  if (fine) b.addEventListener('mouseenter', () => setIdx(i));
+  b.addEventListener('focus', () => setIdx(i));
+  b.addEventListener('click', () => { if (cur === i && (fine || b.dataset.seen)) openLB(s4list, i); else setIdx(i); b.dataset.seen = 1; });
+});
+vbox.onclick = () => openLB(s4list, cur);
+setIdx(0);
+
+/* ---------- 5 · hotel ---------- */
+const S5 = [
+  { id: '1540541338287-41700207dee6', a: 'Pool & beach', alt: 'Infinity pool with palms and white loungers above the sea' },
+  { id: '1582719478250-c89cae4dc85b', a: 'Rooms', alt: 'Sea-view room with a white bed and timber floor' },
+  { id: '1520250497591-112f2f40a3f4', a: 'Pool & beach', alt: 'Turquoise pool among thatched villas and green hills' },
+  { id: '1544161515-4ab6ce6db874', a: 'Spa', alt: 'Therapist pouring oil during a back massage' },
+  { id: '1584132967334-10e028bd69f7', a: 'Pool & beach', alt: 'Timber deck and pool looking out over a calm bay' },
+  { id: '1611892440504-42a792e24d32', a: 'Rooms', alt: 'Warm-lit villa bedroom with dark timber and garden doors' },
+  { id: '1566073771259-6a8506099945', a: 'Pool & beach', alt: 'Pool deck with loungers in front of timber villas' },
+  { id: '1590490360182-c33d57733427', a: 'Rooms', alt: 'Suite with a sofa, upholstered bed and tall curtains' },
+  { id: '1559339352-11d035aa65de', a: 'Dining', alt: 'Covered terrace restaurant above the water at dusk' },
+  { id: '1571896349842-33c89424de2d', a: 'Pool & beach', alt: 'Long pool reflecting the main house and evening sky' },
+  { id: '1517248135467-4c7edcad34c4', a: 'Dining', alt: 'Dining room with dark wood tables and pendant lights' },
+  { id: '1542314831-068cd1dbfeeb', a: 'Pool & beach', alt: 'Lit pool at night in front of the main building' },
+  { id: '1551882547-ff40c63fe5fa', a: 'Pool & beach', alt: 'White villas and palms around a pool at sunset' }
+];
+const s5list = S5.map(p => ({ id: p.id, alt: p.alt, cap: `${p.a} · ${p.alt}` }));
+const mos = $('#mos');
+S5.slice(0, 5).forEach((p, i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', `Open photo: ${p.alt}`);
+  b.innerHTML = `<img src="${U(p.id, i ? 640 : 1200, i ? 500 : 1000)}" alt="" ${i ? 'loading="lazy"' : ''}>`;
+  b.onclick = () => openLB(s5list, i); mos.insertBefore(b, $('#allbtn'));
+});
+$('#alltxt').textContent = `Show all ${S5.length} photos`;
+const areas = ['All', ...new Set(S5.map(p => p.a))]; let area = 'All';
+$('#chips').innerHTML = areas.map(a => `<button type="button" aria-pressed="${a === 'All'}" data-a="${esc(a)}">${esc(a)}<span>${a === 'All' ? S5.length : S5.filter(p => p.a === a).length}</span></button>`).join('');
+function drawAll() {
+  const list = S5.map((p, i) => ({ ...p, i })).filter(p => area === 'All' || p.a === area);
+  $('#agrid').innerHTML = list.map(p => `<button type="button" data-i="${p.i}"><img src="${U(p.id, 900)}" alt="${esc(p.alt)}" loading="lazy"><figcaption>${esc(p.a)}</figcaption></button>`).join('');
+}
+$('#chips').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return; area = b.dataset.a;
+  $('#chips').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawAll();
+};
+$('#agrid').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const list = S5.map((p, i) => ({ ...s5list[i], a: p.a })).filter(p => area === 'All' || p.a === area);
+  openLB(list, list.findIndex(p => p.id === S5[b.dataset.i].id));
+};
+$('#allbtn').onclick = () => { drawAll(); $('#allp').showModal(); $('#allp').scrollTop = 0; };
+$('#allx').onclick = () => $('#allp').close();
+$('#allp').addEventListener('close', () => $('#allbtn').focus());
+</script>
+</body>
+</html>

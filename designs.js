@@ -5019,6 +5019,25 @@ window.DESIGNS = {
     },
     {
       "cat": "section-layouts",
+      "slug": "gallery-studio-2",
+      "title": "Gallery studio 2 · 5 image galleries",
+      "desc": "Five ways to browse photos: expanding strips (travel), a scroll-pinned film strip (photographer), draggable polaroids (wedding), a hover index list (interiors) and a hotel 1 + 4 grid with an all-photos view and area filters. Every photo opens in a full-screen viewer.",
+      "tags": [
+        "Gallery",
+        "Slider"
+      ],
+      "date": "2026-12-03",
+      "group": "gallery",
+      "kind": "set",
+      "pages": [
+        {
+          "label": "Studio",
+          "href": "sections/gallery-studio-2/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
       "slug": "rk-gallery-01-masonry-lightbox",
       "title": "Gallery 01 · Masonry grid · Osteria Fumo",
       "desc": "Inside the restaurant: masonry photo grid with category filters and a full lightbox (keys, swipe). Learn: let people browse the room, food and terrace.",
