@@ -5038,6 +5038,25 @@ window.DESIGNS = {
     },
     {
       "cat": "section-layouts",
+      "slug": "video-gallery-studio",
+      "title": "Video gallery studio · 5 video galleries",
+      "desc": "Five ways to show video: featured player with an episode playlist (travel), hover-to-play grid (motion studio), vertical reels that play in view (restaurant), full-screen chapters that play one after another (surf retreat) and a course library with subject filters. Every clip opens in a full-screen player.",
+      "tags": [
+        "Gallery",
+        "Video"
+      ],
+      "date": "2026-12-03",
+      "group": "gallery",
+      "kind": "set",
+      "pages": [
+        {
+          "label": "Studio",
+          "href": "sections/video-gallery-studio/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "section-layouts",
       "slug": "rk-gallery-01-masonry-lightbox",
       "title": "Gallery 01 · Masonry grid · Osteria Fumo",
       "desc": "Inside the restaurant: masonry photo grid with category filters and a full lightbox (keys, swipe). Learn: let people browse the room, food and terrace.",
