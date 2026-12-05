@@ -8143,6 +8143,74 @@ window.DESIGNS = {
       ]
     },
     {
+      "cat": "landing-pages",
+      "slug": "ironclad-boxing",
+      "title": "Ironclad Boxing Club · Dark & bold",
+      "desc": "Near-black boxing gym page with huge condensed type and acid-yellow accent: tickers, programs, coaches, count-up stats, timetable tabs, membership and a booking form.",
+      "tags": [
+        "Dark & bold",
+        "Fitness"
+      ],
+      "date": "2026-12-05",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/ironclad-boxing/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "doodle-den-kids",
+      "title": "Doodle Den · Colourful & playful",
+      "desc": "Bright, rounded kids art studio page: blob hero with stickers, colour-coded classes by age, parties, gallery, parent reviews, class packs, FAQ and booking form.",
+      "tags": [
+        "Playful",
+        "Kids"
+      ],
+      "date": "2026-12-05",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/doodle-den-kids/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "maison-aurelle",
+      "title": "Maison Aurelle · Luxury & elegant",
+      "desc": "Cream and serif perfume house page with lots of space: arch hero, collection with notes and prices, atelier story, dark bespoke section and appointment form.",
+      "tags": [
+        "Luxury",
+        "Beauty"
+      ],
+      "date": "2026-12-05",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/maison-aurelle/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "landing-pages",
+      "slug": "halden-ko-studio",
+      "title": "Halden & Ko · Big-type minimal",
+      "desc": "Swiss-style design studio page with giant headlines and almost no photos: visible grid, line reveals, numbered work index, services, process, live clock and contact form.",
+      "tags": [
+        "Minimal",
+        "Studio"
+      ],
+      "date": "2026-12-05",
+      "pages": [
+        {
+          "label": "Page",
+          "href": "landing-pages/halden-ko-studio/index.html"
+        }
+      ]
+    },
+    {
       "cat": "mobile",
       "slug": "void-theme",
       "title": "Void Theme",

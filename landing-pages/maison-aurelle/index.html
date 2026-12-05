@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Aurelle</title>
+<meta name="description" content="Maison Aurelle — a small Paris perfume house composing fragrances by hand in the Marais. Collection, bespoke fragrance and private consultations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f5f0e8;
+    --ivory:#faf7f1;
+    --sand:#ebe3d6;
+    --ink:#221a15;
+    --ink-soft:#54473c;
+    --oxblood:#6b1e24;
+    --gold:#c9a96a;
+    --night:#1b1512;
+    --night-2:#251d18;
+    --on-night:#f1e9dc;
+    --on-night-soft:#c9bba7;
+    --rule:rgba(34,26,21,.18);
+    --rule-night:rgba(241,233,220,.2);
+    --serif:"Cormorant Garamond", "Times New Roman", serif;
+    --sans:"Jost", "Helvetica Neue", Arial, sans-serif;
+    --max:1240px;
+    --gutter:clamp(20px, 5vw, 72px);
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:var(--sans);font-size:17px;line-height:1.7;font-weight:400;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  h1,h2,h3,blockquote{font-family:var(--serif);font-weight:300;margin:0;line-height:1.08;letter-spacing:-.005em}
+  em{font-style:italic}
+  p{margin:0}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+  .label{
+    font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  .rule{height:1px;background:var(--rule);border:0;margin:0}
+  .skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--cream);padding:10px 16px;font-size:14px;text-decoration:none}
+  .skip:focus{top:16px}
+  :focus-visible{outline:2px solid var(--oxblood);outline-offset:4px}
+  .dark :focus-visible{outline-color:var(--gold)}
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:14px 30px;
+    font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;
+    border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;
+    transition:background .6s var(--ease), color .6s var(--ease), border-color .6s var(--ease);
+  }
+  .btn:hover{background:var(--ink);color:var(--cream)}
+  .btn--solid{background:var(--ink);color:var(--cream)}
+  .btn--solid:hover{background:var(--oxblood);border-color:var(--oxblood)}
+  .btn--light{border-color:var(--on-night);color:var(--on-night)}
+  .btn--light:hover{background:var(--on-night);color:var(--night)}
+  .link{
+    display:inline-block;white-space:nowrap;font-size:14px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;
+    padding-bottom:6px;background:linear-gradient(currentColor,currentColor) left bottom/100% 1px no-repeat;
+    transition:background-size .7s var(--ease);
+  }
+  .link:hover{background-size:30% 1px}
+
+  /* Header */
+  .site-header{
+    position:fixed;inset:0 0 auto 0;z-index:50;
+    transition:background .6s var(--ease), box-shadow .6s var(--ease);
+  }
+  .site-header.is-scrolled{background:rgba(245,240,232,.94);box-shadow:0 1px 0 var(--rule);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .header-inner{
+    max-width:1440px;margin:0 auto;padding:0 var(--gutter);height:88px;
+    display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;
+  }
+  .nav-left{display:flex;gap:36px}
+  .nav-left a{font-size:14px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:6px 0;position:relative}
+  .nav-left a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:currentColor;transition:right .6s var(--ease)}
+  .nav-left a:hover::after{right:0}
+  .wordmark{
+    font-family:var(--serif);font-weight:400;font-size:28px;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;
+    white-space:nowrap;padding-left:.32em;text-align:center;line-height:1;
+  }
+  .wordmark small{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.3em;margin-top:8px;color:var(--ink-soft);font-weight:400;text-transform:uppercase}
+  .header-cta{justify-self:end}
+  .header-cta .btn{min-height:44px;padding:11px 22px}
+  .menu-toggle{
+    display:none;justify-self:start;background:none;border:0;padding:10px 0;cursor:pointer;color:var(--ink);
+    font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+    align-items:center;gap:12px;min-height:44px;
+  }
+  .menu-toggle .bars{width:26px;height:9px;position:relative;display:inline-block}
+  .menu-toggle .bars::before,.menu-toggle .bars::after{content:"";position:absolute;left:0;right:0;height:1px;background:currentColor;transition:transform .5s var(--ease), top .5s var(--ease)}
+  .menu-toggle .bars::before{top:0}
+  .menu-toggle .bars::after{top:8px}
+  .menu-toggle[aria-expanded="true"] .bars::before{top:4px;transform:rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] .bars::after{top:4px;transform:rotate(-45deg)}
+
+  .mobile-menu{
+    position:fixed;inset:0;z-index:40;background:var(--cream);
+    display:flex;flex-direction:column;justify-content:center;padding:120px var(--gutter) 48px;
+    opacity:0;visibility:hidden;transition:opacity .6s var(--ease), visibility 0s linear .6s;
+  }
+  .mobile-menu.is-open{opacity:1;visibility:visible;transition:opacity .6s var(--ease), visibility 0s}
+  .mobile-menu ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+  .mobile-menu li{border-bottom:1px solid var(--rule)}
+  .mobile-menu a.m-link{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;font-family:var(--serif);font-size:34px;font-weight:300;text-decoration:none}
+  .mobile-menu a.m-link span{font-family:var(--sans);font-size:14px;letter-spacing:.18em;color:var(--ink-soft)}
+  .mobile-menu .m-foot{margin-top:40px;display:grid;gap:20px}
+  .mobile-menu .m-foot p{font-size:15px;color:var(--ink-soft)}
+
+  /* Hero */
+  .hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:128px 0 72px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0, 400px) minmax(0,.8fr);gap:clamp(32px,5vw,80px);align-items:end;width:100%}
+  .hero-copy{align-self:center}
+  .hero h1{font-size:clamp(46px,4.4vw,68px);font-weight:300}
+  .hero h1 em{color:var(--oxblood)}
+  .hero-copy .label{margin-bottom:28px;display:block}
+  .hero-media{position:relative}
+  .hero-media .arch{width:min(100%, calc((100svh - 230px) * .68));min-width:260px;margin:0 auto}
+  .arch{border-radius:999px 999px 0 0;overflow:hidden;background:var(--sand);aspect-ratio:3/4.4}
+  .arch img{width:100%;height:100%;object-fit:cover}
+  .hero-media .arch img{transform:scale(1.08);transition:transform 3.2s var(--ease)}
+  .is-loaded .hero-media .arch img{transform:scale(1)}
+  .hero-aside{align-self:end;padding-bottom:8px}
+  .hero-aside p{font-size:17px;color:var(--ink-soft);max-width:30ch;margin-bottom:28px}
+  .scroll-cue{position:absolute;left:var(--gutter);bottom:22px;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .scroll-cue::after{content:"";width:1px;height:36px;background:var(--rule)}
+
+  /* Sections */
+  section{position:relative}
+  .section{padding:clamp(96px,13vw,190px) 0}
+  .section-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:clamp(48px,6vw,88px);flex-wrap:wrap}
+  .section-head h2{font-size:clamp(40px,4.6vw,68px)}
+  .section-head .label{display:block;margin-bottom:22px}
+  .section-head p{max-width:36ch;color:var(--ink-soft)}
+
+  /* Philosophy */
+  .philosophy{text-align:center}
+  .philosophy .label{display:block;margin-bottom:40px}
+  .philosophy p.big{
+    font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,50px);line-height:1.28;max-width:24em;margin:0 auto;
+  }
+  .philosophy p.big em{color:var(--oxblood)}
+  .sign{margin-top:48px;display:flex;flex-direction:column;align-items:center;gap:14px}
+  .sign::before{content:"";width:1px;height:56px;background:var(--rule)}
+  .sign span{font-family:var(--serif);font-style:italic;font-size:24px}
+
+  /* Collection */
+  .collection{background:var(--ivory)}
+  .products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
+  .product{display:flex;flex-direction:column}
+  .product .frame{overflow:hidden;background:var(--sand);aspect-ratio:3/4;margin-bottom:26px}
+  .product .frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.8s var(--ease)}
+  .product:hover .frame img{transform:scale(1.04)}
+  .product .no{font-size:14px;letter-spacing:.2em;color:var(--ink-soft);font-weight:500}
+  .product h3{font-size:32px;margin:10px 0 12px;font-weight:400}
+  .product h3 em{font-weight:300}
+  .product .notes{font-size:15px;color:var(--ink-soft);line-height:1.6;margin-bottom:22px}
+  .product .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding-top:16px;font-size:15px}
+  .product .meta .price{font-family:var(--serif);font-size:24px}
+  .collection-foot{margin-top:clamp(56px,6vw,88px);display:flex;justify-content:center}
+
+  /* Atelier split */
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,8vw,140px);align-items:center}
+  .split .tall{aspect-ratio:4/5.4;overflow:hidden;background:var(--sand)}
+  .split .tall img{width:100%;height:100%;object-fit:cover}
+  .split h2{font-size:clamp(40px,4.4vw,64px);margin:22px 0 32px}
+  .split h2 em{color:var(--oxblood)}
+  .split .lede{color:var(--ink-soft);max-width:42ch;margin-bottom:48px}
+  .facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+  .facts li{display:grid;grid-template-columns:110px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+  .facts .num{font-family:var(--serif);font-size:40px;line-height:1;font-weight:300}
+  .facts .txt{font-size:16px;color:var(--ink-soft)}
+  .facts .txt strong{display:block;color:var(--ink);font-weight:500;font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px}
+  .split-offset{margin-top:clamp(40px,6vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,8vw,140px)}
+  .caption{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink-soft);margin-top:18px}
+
+  /* Dark bespoke */
+  .dark{background:var(--night);color:var(--on-night)}
+  .dark .label{color:var(--on-night-soft)}
+  .dark .rule{background:var(--rule-night)}
+  .bespoke-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(48px,8vw,140px);align-items:start}
+  .bespoke h2{font-size:clamp(42px,4.8vw,72px);margin:22px 0 32px}
+  .bespoke h2 em{color:var(--gold)}
+  .bespoke .lede{color:var(--on-night-soft);max-width:40ch;margin-bottom:44px}
+  .bespoke .media{position:sticky;top:120px}
+  .bespoke .media .arch{background:var(--night-2)}
+  .bespoke .price-line{display:flex;gap:28px;flex-wrap:wrap;align-items:baseline;margin-bottom:44px}
+  .bespoke .price-line .p{font-family:var(--serif);font-size:34px}
+  .bespoke .price-line .t{font-size:15px;color:var(--on-night-soft)}
+  .steps{list-style:none;margin:0 0 52px;padding:0;border-top:1px solid var(--rule-night);counter-reset:step}
+  .steps li{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:30px 0;border-bottom:1px solid var(--rule-night)}
+  .steps .n{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold);line-height:1.2}
+  .steps h3{font-size:30px;font-weight:400;margin-bottom:8px}
+  .steps p{color:var(--on-night-soft);font-size:16px;max-width:46ch}
+
+  /* Quote */
+  .quote{text-align:center}
+  .quote blockquote{font-size:clamp(32px,4.2vw,60px);line-height:1.18;max-width:20em;margin:0 auto;font-style:italic;font-weight:300}
+  .quote blockquote::before{content:"\201C";display:block;font-size:1.6em;line-height:.6;color:var(--oxblood);font-style:normal;margin-bottom:24px}
+  .quote figcaption{margin-top:44px}
+  .quote figcaption .label{display:block;color:var(--ink)}
+  .quote figcaption .src{display:block;margin-top:6px;font-size:15px;color:var(--ink-soft)}
+
+  /* Appointment */
+  .appointment{background:var(--sand)}
+  .appt-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(48px,8vw,140px)}
+  .appt-info h2{font-size:clamp(40px,4.4vw,64px);margin:22px 0 28px}
+  .appt-info h2 em{color:var(--oxblood)}
+  .appt-info .lede{color:var(--ink-soft);margin-bottom:44px;max-width:36ch}
+  .contact-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+  .contact-list li{padding:18px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px}
+  .contact-list .label{font-size:14px}
+  .contact-list a{text-decoration:none}
+  .contact-list a:hover{text-decoration:underline;text-underline-offset:4px}
+
+  form{display:grid;grid-template-columns:1fr 1fr;gap:34px 32px}
+  .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .field--full{grid-column:1 / -1}
+  .field label,.field legend{font-size:14px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+  .field .opt{text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink-soft)}
+  .field input,.field select,.field textarea{
+    font:inherit;font-size:17px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(34,26,21,.45);
+    padding:12px 0;border-radius:0;width:100%;min-width:0;-webkit-appearance:none;appearance:none;
+    transition:border-color .5s var(--ease);
+  }
+  .field select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 6px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:28px}
+  .field textarea{min-height:120px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom-color:var(--oxblood);box-shadow:0 1px 0 var(--oxblood)}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--oxblood);outline-offset:6px}
+  fieldset.field{border:0;padding:0;margin:0}
+  .choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+  .choice{position:relative}
+  .choice input{position:absolute;opacity:0;width:1px;height:1px}
+  .choice span{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border:1px solid rgba(34,26,21,.45);font-size:15px;cursor:pointer;transition:background .5s var(--ease), color .5s var(--ease)}
+  .choice input:checked + span{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .choice input:focus-visible + span{outline:2px solid var(--oxblood);outline-offset:3px}
+  .form-foot{grid-column:1 / -1;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:8px}
+  .form-foot p{font-size:15px;color:var(--ink-soft);max-width:40ch}
+
+  /* Footer */
+  .site-footer{background:var(--night);color:var(--on-night);padding:clamp(80px,9vw,130px) 0 40px}
+  .footer-top{text-align:center;padding-bottom:clamp(56px,6vw,88px)}
+  .footer-top .wordmark{font-size:clamp(30px,4vw,48px);display:inline-block}
+  .footer-top .wordmark small{color:var(--on-night-soft)}
+  .footer-top p{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--on-night-soft);margin-top:24px}
+  .footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px;padding:56px 0;border-top:1px solid var(--rule-night);border-bottom:1px solid var(--rule-night)}
+  .footer-cols h3{font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--on-night-soft);margin-bottom:20px}
+  .footer-cols ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .footer-cols a,.footer-cols li,.footer-cols p{font-size:16px;text-decoration:none;color:var(--on-night)}
+  .footer-cols a:hover{text-decoration:underline;text-underline-offset:4px}
+  .footer-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:32px;font-size:14px;color:var(--on-night-soft)}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity 1.6s var(--ease), transform 1.6s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal[data-delay="1"]{transition-delay:.15s}
+  .reveal[data-delay="2"]{transition-delay:.3s}
+  .reveal[data-delay="3"]{transition-delay:.45s}
+  .no-js .reveal{opacity:1;transform:none}
+
+  /* Responsive */
+  @media (max-width:1180px){
+    .products{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:64px}
+  }
+  @media (max-width:980px){
+    .nav-left,.header-cta{display:none}
+    .menu-toggle{display:inline-flex}
+    .header-inner{height:76px}
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .hero-copy{order:1}
+    .hero-media{order:2;max-width:440px;width:100%;margin:0 auto}
+    .hero-aside{order:3}
+    .split,.bespoke-grid,.appt-grid{grid-template-columns:1fr}
+    .bespoke .media{position:static;max-width:420px}
+    .footer-cols{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:981px){
+    .mobile-menu{display:none}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wordmark{font-size:22px;letter-spacing:.26em;padding-left:.26em}
+    .wordmark small{display:none}
+    .menu-toggle .txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .header-inner{grid-template-columns:44px 1fr 44px;gap:8px}
+    .hero{padding-top:112px}
+    .hero-media{max-width:340px}
+    .scroll-cue{display:none}
+    .products{grid-template-columns:1fr;row-gap:64px}
+    .facts li{grid-template-columns:80px 1fr;gap:16px}
+    .facts .num{font-size:34px}
+    .steps li{grid-template-columns:48px 1fr;gap:14px}
+    .steps h3{font-size:26px}
+    form{grid-template-columns:1fr;gap:30px}
+    .form-foot .btn{width:100%}
+    .footer-cols{grid-template-columns:1fr;gap:36px}
+    .mobile-menu a.m-link{font-size:30px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition-duration:.01ms !important;transition-delay:0s !important;animation:none !important}
+    .reveal{opacity:1;transform:none}
+    .hero-media .arch img{transform:none}
+  }
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <nav class="nav-left" aria-label="Primary">
+      <a href="#collection">Collection</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#bespoke">Bespoke</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="bars" aria-hidden="true"></span><span class="txt">Menu</span>
+    </button>
+    <a class="wordmark" href="#top" aria-label="Maison Aurelle, home">Aurelle<small>Maison · Paris</small></a>
+    <div class="header-cta">
+      <a class="btn" href="#appointment">Book a consultation</a>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a class="m-link" href="#collection">The Collection <span>I</span></a></li>
+      <li><a class="m-link" href="#atelier">The Atelier <span>II</span></a></li>
+      <li><a class="m-link" href="#bespoke">Bespoke <span>III</span></a></li>
+      <li><a class="m-link" href="#appointment">Visit us <span>IV</span></a></li>
+    </ul>
+  </nav>
+  <div class="m-foot">
+    <a class="btn btn--solid" href="#appointment">Book a consultation</a>
+    <p>14 rue de Turenne, 75004 Paris<br>017 00000000</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="label reveal">Parfums faits main · Le Marais</span>
+        <h1 id="hero-title" class="reveal" data-delay="1">A garden,<br>remembered<br><em>in glass.</em></h1>
+      </div>
+      <div class="hero-media reveal" data-delay="1">
+        <div class="arch">
+          <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1000&q=80" width="1000" height="1460" alt="A single pale pink rose on a long stem in a clear glass vase, lit by soft afternoon light against a blush wall" fetchpriority="high">
+        </div>
+      </div>
+      <div class="hero-aside reveal" data-delay="2">
+        <p>Fragrances composed, macerated and bottled by hand in a small atelier in Paris. Never more than two hundred of each.</p>
+        <a class="link" href="#collection">Discover the collection</a>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#philosophy">Scroll</a>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="section philosophy" id="philosophy" aria-labelledby="phil-title">
+    <div class="wrap">
+      <h2 id="phil-title" class="label reveal">Our philosophy</h2>
+      <p class="big reveal" data-delay="1">We believe a perfume should be <em>slow</em> — made from real flowers, rested until it is ready, and worn close enough that only the people you love will notice it.</p>
+      <div class="sign reveal" data-delay="2"><span>Hélène Aurelle, nose &amp; founder</span></div>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section class="section collection" id="collection" aria-labelledby="coll-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="reveal">
+          <span class="label">The collection · Hiver 2026</span>
+          <h2 id="coll-title">Four <em>compositions</em></h2>
+        </div>
+        <p class="reveal" data-delay="1">Each eau de parfum is concentrated at 22% and rests eight weeks before it is bottled.</p>
+      </div>
+
+      <div class="products">
+        <article class="product reveal">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=800&q=80" width="800" height="1067" loading="lazy" alt="An amber glass perfume bottle resting on rumpled ivory linen in warm sunlight"></div>
+          <span class="no">No. 01</span>
+          <h3>Ambre <em>Nocturne</em></h3>
+          <p class="notes">Labdanum, smoked vanilla, a thread of saffron. Warm skin after midnight.</p>
+          <div class="meta"><span>50 ml</span><span class="price">€ 185</span></div>
+        </article>
+        <article class="product reveal" data-delay="1">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1594125311687-3b1b3eafa9f4?auto=format&fit=crop&w=800&q=80" width="800" height="1067" loading="lazy" alt="A clear square perfume bottle with a black cap standing on pale marble outdoors"></div>
+          <span class="no">No. 02</span>
+          <h3>Iris <em>Pâle</em></h3>
+          <p class="notes">Orris butter, white tea, Atlas cedar. Powdered, cool, quietly expensive.</p>
+          <div class="meta"><span>50 ml</span><span class="price">€ 195</span></div>
+        </article>
+        <article class="product reveal" data-delay="2">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1622618991746-fe6004db3a47?auto=format&fit=crop&w=800&q=80" width="800" height="1067" loading="lazy" alt="Glass perfume bottles casting long golden shadows across a warm ochre surface"></div>
+          <span class="no">No. 03</span>
+          <h3>Figuier <em>d’Été</em></h3>
+          <p class="notes">Green fig, crushed leaf, sea salt. A terrace in Provence at four o’clock.</p>
+          <div class="meta"><span>100 ml</span><span class="price">€ 220</span></div>
+        </article>
+        <article class="product reveal" data-delay="3">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" width="800" height="1067" loading="lazy" alt="An amber dropper bottle of perfume oil on a turned wooden stand, with palm-leaf shadows on the wall"></div>
+          <span class="no">No. 04</span>
+          <h3>Huile <em>Sauvage</em></h3>
+          <p class="notes">Perfume oil of vetiver, oud and rose absolute. Applied by hand, it lasts all day.</p>
+          <div class="meta"><span>30 ml</span><span class="price">€ 145</span></div>
+        </article>
+      </div>
+
+      <div class="collection-foot reveal">
+        <a class="btn" href="#appointment">Request a sample set · € 35</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atelier -->
+  <section class="section atelier" id="atelier" aria-labelledby="atelier-title">
+    <div class="wrap">
+      <div class="split">
+        <figure class="reveal" style="margin:0">
+          <div class="tall"><img src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=80" width="1000" height="1350" loading="lazy" alt="A small glass dropper bottle of golden oil on a round wooden board, beside a sprig of eucalyptus on white linen"></div>
+          <figcaption class="caption">Rue de Turenne, the morning blend.</figcaption>
+        </figure>
+        <div>
+          <span class="label reveal">The atelier</span>
+          <h2 id="atelier-title" class="reveal" data-delay="1">Three people,<br>one small room,<br><em>no shortcuts.</em></h2>
+          <p class="lede reveal" data-delay="1">Behind a blue door in the Marais, every bottle is weighed, filled and sealed by hand. We source our absolutes from growers we have visited — rose from Grasse, iris from Tuscany, vetiver from Haiti.</p>
+          <ul class="facts reveal" data-delay="2">
+            <li><span class="num">200</span><span class="txt"><strong>Bottles per batch</strong>Numbered and signed, never reissued.</span></li>
+            <li><span class="num">8</span><span class="txt"><strong>Weeks of rest</strong>Macerated in the dark until the notes marry.</span></li>
+            <li><span class="num">22%</span><span class="txt"><strong>Concentration</strong>Enough to last a day, soft enough to stay close.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bespoke (dark) -->
+  <section class="section dark bespoke" id="bespoke" aria-labelledby="bespoke-title">
+    <div class="wrap bespoke-grid">
+      <div class="media reveal">
+        <div class="arch"><img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&w=900&q=80" width="900" height="1320" loading="lazy" alt="A deep red rose with dewdrops on its petals against a dark background"></div>
+      </div>
+      <div>
+        <span class="label reveal">Parfum sur mesure</span>
+        <h2 id="bespoke-title" class="reveal" data-delay="1">A fragrance<br>that is <em>only yours.</em></h2>
+        <p class="lede reveal" data-delay="1">Over three private sittings, Hélène composes a scent around a memory, a place or a person. The formula is yours alone, kept in our ledger for every refill.</p>
+        <div class="price-line reveal" data-delay="2"><span class="p">From € 1 800</span><span class="t">Six to eight weeks · 100 ml flacon, engraved</span></div>
+        <ol class="steps">
+          <li class="reveal"><span class="n">i.</span><div><h3>The conversation</h3><p>Two hours in the atelier, smelling raw materials and talking about the places you return to.</p></div></li>
+          <li class="reveal" data-delay="1"><span class="n">ii.</span><div><h3>First sketches</h3><p>Three directions are composed and sent to you on blotters to live with for a fortnight.</p></div></li>
+          <li class="reveal" data-delay="2"><span class="n">iii.</span><div><h3>Refinement</h3><p>We return together to the one you keep reaching for, and adjust it, note by note.</p></div></li>
+          <li class="reveal" data-delay="3"><span class="n">iv.</span><div><h3>Your flacon</h3><p>Hand-filled, engraved with your initials, and recorded in our ledger for life.</p></div></li>
+        </ol>
+        <a class="btn btn--light reveal" href="#appointment">Begin a bespoke commission</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="section quote" aria-label="Press">
+    <div class="wrap">
+      <figure class="reveal" style="margin:0">
+        <blockquote>The rare house that still treats scent the way couturiers treat cloth — slowly, and entirely by hand.</blockquote>
+        <figcaption><span class="label">Le Carnet Olfactif</span><span class="src">Winter issue, on Iris Pâle</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- Appointment -->
+  <section class="section appointment" id="appointment" aria-labelledby="appt-title">
+    <div class="wrap appt-grid">
+      <div class="appt-info">
+        <span class="label reveal">Private appointments</span>
+        <h2 id="appt-title" class="reveal" data-delay="1">Come and <em>smell</em><br>with us.</h2>
+        <p class="lede reveal" data-delay="1">Consultations last one hour, one guest at a time, with a glass of something cold. We reply within a day.</p>
+        <ul class="contact-list reveal" data-delay="2">
+          <li><span class="label">Atelier</span><span>14 rue de Turenne, 75004 Paris</span></li>
+          <li><span class="label">Hours</span><span>Tuesday – Saturday, 11h – 19h</span></li>
+          <li><span class="label">Telephone</span><a href="tel:01700000000">017 00000000</a></li>
+          <li><span class="label">Email</span><a href="mailto:hello@example.com">hello@example.com</a></li>
+        </ul>
+      </div>
+
+      <form action="/_forms/contact" method="post" class="reveal" data-delay="1">
+        <div class="field">
+          <label for="f-name">Full name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Telephone <span class="opt">(optional)</span></label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="f-date">Preferred date</label>
+          <input id="f-date" name="date" type="date">
+        </div>
+        <fieldset class="field field--full">
+          <legend>Consultation</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="type" value="Atelier visit" checked><span>Atelier visit</span></label>
+            <label class="choice"><input type="radio" name="type" value="Bespoke commission"><span>Bespoke commission</span></label>
+            <label class="choice"><input type="radio" name="type" value="Virtual consultation"><span>Virtual</span></label>
+          </div>
+        </fieldset>
+        <div class="field field--full">
+          <label for="f-lang">Language</label>
+          <select id="f-lang" name="language">
+            <option>English</option>
+            <option>Français</option>
+            <option>Italiano</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="f-msg">Tell us about a scent you remember <span class="opt">(optional)</span></label>
+          <textarea id="f-msg" name="message" rows="4"></textarea>
+        </div>
+        <div class="form-foot">
+          <p>We use your details only to arrange your appointment.</p>
+          <button class="btn btn--solid" type="submit">Request appointment</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer dark">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="wordmark" href="#top" aria-label="Maison Aurelle, back to top">Aurelle<small>Maison · Paris</small></a>
+      <p>Parfums faits main depuis 2014.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h3>Maison</h3>
+        <ul>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#atelier">The atelier</a></li>
+          <li><a href="#bespoke">Bespoke</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Collection</h3>
+        <ul>
+          <li><a href="#collection">Ambre Nocturne</a></li>
+          <li><a href="#collection">Iris Pâle</a></li>
+          <li><a href="#collection">Figuier d’Été</a></li>
+          <li><a href="#collection">Huile Sauvage</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>14 rue de Turenne<br>75004 Paris</li>
+          <li>Tue – Sat, 11h – 19h</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:01700000000">017 00000000</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#appointment">Book a consultation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Maison Aurelle</span>
+      <span>Made slowly in Paris</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var body = document.body;
+  body.classList.remove('no-js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero image settle
+  window.setTimeout(function () {
+    body.classList.add('is-loaded');
+    document.querySelectorAll('.hero .reveal').forEach(function (el) { el.classList.add('in'); });
+  }, 60);
+
+  // Header background on scroll
+  var header = document.querySelector('.site-header');
+  function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 24); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Mobile menu
+  var toggle = document.querySelector('.menu-toggle');
+  var menu = document.getElementById('mobile-menu');
+  var label = toggle.querySelector('.txt');
+  var main = document.getElementById('main');
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Close' : 'Menu';
+    menu.classList.toggle('is-open', open);
+    menu.setAttribute('aria-hidden', String(!open));
+    body.style.overflow = open ? 'hidden' : '';
+    if ('inert' in main) { main.inert = open; }
+    if (open) {
+      header.classList.add('is-scrolled');
+      var first = menu.querySelector('a');
+      if (first) { first.focus(); }
+    } else {
+      onScroll();
+    }
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { setMenu(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  window.matchMedia('(min-width: 981px)').addEventListener('change', function (mq) {
+    if (mq.matches) { setMenu(false); }
+  });
+
+  // Slow reveals
+  var items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  // Earliest bookable date: tomorrow
+  var date = document.getElementById('f-date');
+  if (date) {
+    var t = new Date(Date.now() + 864e5);
+    date.min = t.toISOString().slice(0, 10);
+  }
+})();
+</script>
+</body>
+</html>

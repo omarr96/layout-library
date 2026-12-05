@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doodle Den — Kids' Art &amp; Play Studio</title>
+<meta name="description" content="Doodle Den is a kids' art and play studio for ages 3 to 12: after-school art clubs, holiday camps and creative birthday parties in small, friendly groups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF8EC;
+  --cream-2:#FFF1DA;
+  --ink:#2B2140;
+  --ink-soft:#4A3F5E;
+  --yellow:#FFD23F;
+  --tangerine:#FF8A3D;
+  --pink:#FF8DC0;
+  --mint:#7FE0C1;
+  --sky:#8FD0FF;
+  --lilac:#C3B3FF;
+  --white:#FFFFFF;
+  --radius:28px;
+  --shadow:6px 6px 0 var(--ink);
+  --shadow-sm:4px 4px 0 var(--ink);
+  --border:3px solid var(--ink);
+  --head:"Fredoka", "Baloo 2", system-ui, sans-serif;
+  --body:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --max:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.1;margin:0 0 .5em;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+.section{position:relative;overflow:hidden;padding:96px 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-60px;z-index:200;background:var(--ink);color:var(--white);padding:10px 18px;border-radius:999px;font-weight:800;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--yellow);border-radius:12px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--head);font-weight:600;font-size:1.05rem;line-height:1;padding:16px 26px;border-radius:999px;border:var(--border);background:var(--yellow);color:var(--ink);text-decoration:none;box-shadow:var(--shadow-sm);cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease}
+.btn:hover{transform:translate(-2px,-2px) rotate(-1.5deg);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn--pink{background:var(--pink)}
+.btn--white{background:var(--white)}
+.btn--mint{background:var(--mint)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* Eyebrow / headings */
+.eyebrow{display:inline-block;font-family:var(--head);font-weight:600;font-size:.95rem;letter-spacing:.02em;background:var(--white);border:var(--border);border-radius:999px;padding:6px 16px;margin-bottom:18px;box-shadow:3px 3px 0 var(--ink);transform:rotate(-2deg)}
+.section-head{text-align:center;max-width:720px;margin:0 auto 56px}
+.section-head h2{font-size:clamp(2.1rem,4.2vw,3.25rem)}
+.section-head p{font-size:1.125rem;color:var(--ink-soft)}
+.squiggle{display:block;width:140px;height:18px;margin:4px auto 0;color:var(--tangerine)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,248,236,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:3px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:80px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:1.6rem}
+.logo svg{width:44px;height:44px;flex:none;transition:transform .3s ease}
+.logo:hover svg{transform:rotate(-12deg) scale(1.08)}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;text-decoration:none;font-weight:700;font-size:1rem;padding:10px 14px;border-radius:999px;transition:background .15s ease}
+.nav-links a:hover{background:var(--yellow)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.menu-btn{display:none;width:52px;height:52px;border-radius:50%;border:var(--border);background:var(--yellow);box-shadow:3px 3px 0 var(--ink);cursor:pointer;align-items:center;justify-content:center;padding:0;color:var(--ink)}
+.menu-btn svg{width:26px;height:26px}
+.menu-btn .icon-close{display:none}
+.menu-btn[aria-expanded="true"] .icon-open{display:none}
+.menu-btn[aria-expanded="true"] .icon-close{display:block}
+.mobile-panel{display:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 110px;background:var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);margin-bottom:22px}
+.hero h1 .hl{position:relative;display:inline-block;white-space:nowrap;z-index:0}
+.hero h1 .hl::after{content:"";position:absolute;left:-4px;right:-4px;bottom:.08em;height:.36em;background:var(--yellow);border-radius:999px;z-index:-1;transform:rotate(-1.5deg)}
+.hero h1 .pink{color:#D9327A}
+.hero-lead{font-size:1.2rem;color:var(--ink-soft);max-width:540px;margin-bottom:32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:36px}
+.hero-proof{display:flex;align-items:center;gap:14px;font-weight:700;font-size:1rem}
+.avatars{display:flex}
+.avatars span{width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:.95rem;margin-left:-12px}
+.avatars span:first-child{margin-left:0}
+.stars{color:#B4570F;letter-spacing:2px}
+.hero-art{position:relative;max-width:520px;margin:0 auto;width:100%;isolation:isolate}
+.blob-frame{position:relative;aspect-ratio:1/1.08;border:4px solid var(--ink);border-radius:58% 42% 52% 48% / 46% 54% 46% 54%;overflow:hidden;box-shadow:10px 10px 0 var(--ink);background:var(--pink);animation:morph 12s ease-in-out infinite}
+.blob-frame img{width:100%;height:100%;object-fit:cover}
+.blob-bg{position:absolute;inset:-6% -8% auto auto;width:78%;aspect-ratio:1;background:var(--mint);border-radius:42% 58% 63% 37% / 52% 38% 62% 48%;z-index:-1}
+.hero-art .blob-wrap{position:relative;z-index:1}
+.sticker{position:absolute;z-index:3;font-family:var(--head);font-weight:700;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:grid;place-items:center;text-align:center;line-height:1.05}
+.sticker--round{width:128px;height:128px;border-radius:50%;background:var(--yellow);top:-10px;left:-22px;font-size:1.05rem;transform:rotate(-12deg);padding:10px}
+.sticker--pill{bottom:56px;right:-18px;background:var(--white);border-radius:999px;padding:12px 18px;font-size:1rem;transform:rotate(6deg);display:flex;gap:8px}
+.sticker--pill b{background:var(--mint);border-radius:999px;padding:2px 10px}
+.sticker--tag{bottom:-14px;left:16%;background:var(--sky);border-radius:18px;padding:10px 16px;font-size:1rem;transform:rotate(-4deg)}
+.deco{position:absolute;pointer-events:none;z-index:0}
+.section > .container,.hero > .container,.site-footer > .container{position:relative;z-index:1}
+.float{animation:floaty 6s ease-in-out infinite}
+.float-2{animation:floaty 7s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-12px) rotate(6deg)}}
+@keyframes morph{0%,100%{border-radius:58% 42% 52% 48% / 46% 54% 46% 54%}50%{border-radius:46% 54% 42% 58% / 56% 44% 56% 44%}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}70%{transform:translateY(-3px)}}
+
+/* Trust row */
+.trust{background:var(--ink);color:var(--white);padding:26px 0;position:relative;overflow:hidden}
+.trust ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.trust li{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1rem;line-height:1.3}
+.trust .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none;color:var(--ink);border:2px solid var(--white)}
+.trust .ic svg{width:24px;height:24px}
+.trust li:hover .ic{animation:wiggle .5s ease}
+
+/* Classes */
+.classes{background:var(--cream-2)}
+.class-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.class-card{position:relative;background:var(--white);border:var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease}
+.class-card:nth-child(odd){transform:rotate(-1deg)}
+.class-card:nth-child(even){transform:rotate(1deg)}
+.class-card:hover{transform:rotate(0) translateY(-8px);box-shadow:10px 12px 0 var(--ink)}
+.class-top{padding:26px 26px 22px;position:relative;border-bottom:var(--border)}
+.class-top .age{display:inline-block;background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:800;font-size:.95rem;margin-bottom:14px}
+.class-top h3{font-size:1.75rem;margin:0}
+.class-top .emoji{position:absolute;right:20px;top:18px;width:64px;height:64px;transition:transform .3s ease}
+.class-card:hover .emoji{animation:wiggle .6s ease}
+.class-body{padding:22px 26px 26px;display:flex;flex-direction:column;flex:1}
+.class-body p{color:var(--ink-soft);font-size:1rem}
+.meta{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.meta li{display:flex;align-items:flex-start;gap:10px;font-weight:700;font-size:1rem}
+.meta svg{width:20px;height:20px;flex:none;margin-top:3px}
+.class-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.price{font-family:var(--head);font-weight:700;font-size:1.6rem}
+.price small{font-family:var(--body);font-size:.95rem;font-weight:700;color:var(--ink-soft)}
+.link-arrow{font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:6px;border-bottom:3px solid currentColor;padding-bottom:2px;font-size:1rem}
+.link-arrow:hover svg{animation:bounce .5s ease}
+.link-arrow svg{width:18px;height:18px}
+.bg-pink{background:var(--pink)}.bg-yellow{background:var(--yellow)}.bg-mint{background:var(--mint)}.bg-sky{background:var(--sky)}.bg-tangerine{background:var(--tangerine)}.bg-lilac{background:var(--lilac)}
+.class-card--wide{grid-column:span 2;flex-direction:row}
+.class-card--wide .class-top{border-bottom:0;border-right:var(--border);flex:0 0 44%;display:flex;flex-direction:column;justify-content:flex-end;min-height:260px;padding:0;overflow:hidden}
+.class-card--wide .class-top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.class-card--wide .class-top .label{position:relative;margin:18px;background:var(--tangerine);border:3px solid var(--ink);border-radius:20px;padding:14px 18px;box-shadow:3px 3px 0 var(--ink)}
+
+/* How it works */
+.how{background:var(--sky)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;position:relative;counter-reset:step}
+.step{background:var(--white);border:var(--border);border-radius:var(--radius);padding:34px 28px 30px;box-shadow:var(--shadow);position:relative;text-align:center;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.step:hover{transform:translateY(-6px) rotate(-1deg)}
+.step-num{width:72px;height:72px;margin:-70px auto 18px;border-radius:50%;border:var(--border);display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:2rem;box-shadow:var(--shadow-sm)}
+.step h3{font-size:1.5rem}
+.step p{color:var(--ink-soft);margin:0;font-size:1rem}
+.steps-line{position:absolute;top:-36px;left:16%;right:16%;height:30px;z-index:0;color:var(--ink)}
+.how .steps{margin-top:56px}
+
+/* Party */
+.party{background:var(--pink)}
+.party-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.party h2{font-size:clamp(2.1rem,4.2vw,3.25rem)}
+.party-lead{font-size:1.15rem;margin-bottom:24px}
+.party-list{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:12px}
+.party-list li{display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:1.05rem}
+.tick{width:30px;height:30px;border-radius:50%;background:var(--yellow);border:2px solid var(--ink);display:grid;place-items:center;flex:none}
+.tick svg{width:16px;height:16px}
+.party-themes{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{display:inline-block;background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.95rem;transition:transform .2s ease}
+.chip:hover{transform:rotate(-4deg) scale(1.05)}
+.party-photos{position:relative;min-height:600px}
+.polaroid{position:absolute;background:var(--white);border:var(--border);border-radius:22px;padding:12px 12px 16px;box-shadow:var(--shadow);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.polaroid img{border-radius:14px;width:100%;height:100%;object-fit:cover;border:2px solid var(--ink)}
+.polaroid figcaption{font-family:var(--head);font-weight:600;font-size:1rem;text-align:center;margin-top:10px}
+.polaroid--a{width:64%;top:0;left:0;transform:rotate(-5deg)}
+.polaroid--a figcaption{text-align:left;padding-left:6px}
+.polaroid--a .ph{height:270px}
+.polaroid--b{width:52%;bottom:0;right:0;transform:rotate(5deg)}
+.polaroid--b .ph{height:250px}
+.polaroid:hover{transform:rotate(0) scale(1.03);z-index:2}
+.party-price{display:inline-flex;align-items:baseline;gap:8px;background:var(--yellow);border:var(--border);border-radius:20px;padding:10px 18px;box-shadow:var(--shadow-sm);font-weight:800;transform:rotate(-2deg);margin-right:14px;margin-bottom:12px}
+.party-price strong{font-family:var(--head);font-size:1.6rem}
+
+/* Gallery */
+.gallery{background:var(--cream)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;grid-auto-flow:dense;gap:22px}
+.gal-item{position:relative;margin:0;border:var(--border);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .3s cubic-bezier(.34,1.56,.64,1), box-shadow .3s ease}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal-item:hover{transform:rotate(-1.5deg) translateY(-4px);box-shadow:var(--shadow)}
+.gal-item:nth-child(even):hover{transform:rotate(1.5deg) translateY(-4px)}
+.gal-item:hover img{transform:scale(1.06)}
+.gal-item figcaption{position:absolute;left:12px;bottom:12px;right:12px;width:fit-content;max-width:calc(100% - 24px);background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.95rem;line-height:1.3}
+.gal-item.tall{grid-row:span 2}
+.gal-item.wide{grid-column:span 2}
+
+/* Testimonials */
+.testimonials{background:var(--mint)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:start}
+.t-card{background:var(--white);border:var(--border);border-radius:var(--radius);padding:30px 28px;box-shadow:var(--shadow);position:relative;margin:0;transition:transform .25s ease}
+.t-card:nth-child(1){transform:rotate(-1.5deg)}
+.t-card:nth-child(2){transform:rotate(1deg) translateY(24px)}
+.t-card:nth-child(3){transform:rotate(-.5deg)}
+.t-card:hover{transform:rotate(0) translateY(-4px)}
+.t-card .quote-mark{position:absolute;top:-26px;right:22px;width:58px;height:58px;border-radius:50%;border:var(--border);display:grid;place-items:center;font-family:var(--head);font-size:2.4rem;line-height:1;padding-top:14px}
+.t-card blockquote{margin:0 0 22px;font-size:1.06rem}
+.t-card figcaption{display:flex;align-items:center;gap:12px}
+.t-card .av{width:50px;height:50px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:1.1rem;flex:none}
+.t-card cite{font-style:normal;font-weight:800;display:block;font-size:1rem}
+.t-card .who span{font-size:.95rem;color:var(--ink-soft);font-weight:600}
+
+/* Pricing */
+.pricing{background:var(--cream-2)}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+.p-card{background:var(--white);border:var(--border);border-radius:var(--radius);padding:34px 30px;box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.p-card:hover{transform:translateY(-8px)}
+.p-card.featured{background:var(--yellow);transform:scale(1.03)}
+.p-card.featured:hover{transform:scale(1.03) translateY(-8px)}
+.p-badge{position:absolute;top:-20px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--pink);border:var(--border);border-radius:999px;padding:6px 18px;font-family:var(--head);font-weight:700;font-size:1rem;white-space:nowrap;box-shadow:3px 3px 0 var(--ink)}
+.p-card h3{font-size:1.6rem;margin-bottom:6px}
+.p-card .p-sub{color:var(--ink-soft);font-size:1rem;margin-bottom:18px}
+.p-card.featured .p-sub{color:var(--ink)}
+.p-amount{font-family:var(--head);font-weight:700;font-size:3.2rem;line-height:1;margin-bottom:6px}
+.p-per{font-weight:700;font-size:1rem;margin-bottom:22px}
+.p-list{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px}
+.p-list li{display:flex;gap:10px;align-items:flex-start;font-size:1rem;font-weight:600}
+.p-list svg{width:22px;height:22px;flex:none;margin-top:2px}
+.p-card .btn{margin-top:auto;width:100%}
+.p-note{text-align:center;margin-top:40px;font-weight:700;font-size:1rem}
+
+/* FAQ */
+.faq{background:var(--cream)}
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq-side h2{font-size:clamp(2.1rem,4.2vw,3.25rem)}
+.faq-side p{color:var(--ink-soft);font-size:1.1rem}
+.faq-card{background:var(--lilac);border:var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin-top:24px;transform:rotate(-1.5deg)}
+.faq-card p{color:var(--ink);margin-bottom:14px;font-size:1rem}
+.faq-list{display:grid;gap:16px}
+.faq-item{background:var(--white);border:var(--border);border-radius:22px;box-shadow:var(--shadow-sm);overflow:hidden;transition:background .2s ease}
+.faq-item[open]{background:var(--white)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;font-family:var(--head);font-weight:600;font-size:1.2rem;line-height:1.3}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover .plus{transform:rotate(90deg)}
+.faq-item summary:focus-visible{outline-offset:-6px;border-radius:20px}
+.plus{width:38px;height:38px;border-radius:50%;border:2px solid var(--ink);background:var(--yellow);display:grid;place-items:center;flex:none;transition:transform .3s ease, background .2s ease}
+.plus svg{width:18px;height:18px}
+.faq-item[open] .plus{transform:rotate(45deg);background:var(--pink)}
+.faq-answer{padding:0 22px 20px;color:var(--ink-soft);font-size:1rem}
+.faq-answer p{margin:0}
+
+/* CTA / booking */
+.cta{background:var(--yellow)}
+.cta-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.cta h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.cta-lead{font-size:1.15rem;margin-bottom:28px}
+.contact-list{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:14px}
+.contact-list li{display:flex;align-items:center;gap:14px;font-weight:800;font-size:1.05rem}
+.contact-list .ic{width:48px;height:48px;border-radius:16px;border:var(--border);display:grid;place-items:center;background:var(--white);flex:none}
+.contact-list .ic svg{width:22px;height:22px}
+.contact-list a{text-decoration:none}
+.contact-list a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.address{font-weight:700;font-size:1rem;background:var(--white);border:var(--border);border-radius:22px;padding:16px 20px;box-shadow:var(--shadow-sm);display:inline-block;transform:rotate(1deg)}
+.form-card{background:var(--white);border:var(--border);border-radius:32px;padding:36px;box-shadow:10px 10px 0 var(--ink);position:relative}
+.form-card h3{font-size:1.75rem;margin-bottom:6px}
+.form-card > p{color:var(--ink-soft);font-size:1rem;margin-bottom:22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label,.field legend{font-weight:800;font-size:1rem}
+.field .hint{font-weight:600;color:var(--ink-soft);font-size:.9rem}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--cream);border:2px solid var(--ink);border-radius:16px;padding:13px 16px;width:100%;transition:box-shadow .15s ease, background .15s ease}
+textarea{min-height:110px;resize:vertical}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2140' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px;padding-right:44px}
+input:focus,select:focus,textarea:focus{outline:none;background:var(--white);box-shadow:4px 4px 0 var(--pink)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+fieldset{border:0;padding:0;margin:0}
+.radio-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.radio-pill{position:relative}
+.radio-pill input{position:absolute;opacity:0;width:1px;height:1px}
+.radio-pill span{display:inline-block;padding:9px 16px;border:2px solid var(--ink);border-radius:999px;font-weight:800;font-size:1rem;cursor:pointer;background:var(--cream);transition:background .15s ease, transform .15s ease}
+.radio-pill span:hover{transform:translateY(-2px)}
+.radio-pill input:checked + span{background:var(--mint);box-shadow:3px 3px 0 var(--ink)}
+.radio-pill input:focus-visible + span{outline:3px solid var(--ink);outline-offset:3px}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:1rem;font-weight:600}
+.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--ink)}
+.form-card .btn{width:100%;margin-top:6px;font-size:1.15rem}
+.form-small{font-size:.9rem;color:var(--ink-soft);margin:14px 0 0;text-align:center}
+
+/* Footer */
+.site-footer{background:var(--ink);color:var(--cream);padding:72px 0 32px;position:relative;overflow:hidden}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;position:relative;z-index:1}
+.site-footer .logo{color:var(--cream);margin-bottom:16px}
+.site-footer p{color:#E6DDF5;font-size:1rem}
+.site-footer h4{font-size:1.15rem;color:var(--yellow);margin-bottom:14px}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot-links a{text-decoration:none;color:#E6DDF5;font-size:1rem;font-weight:600}
+.foot-links a:hover{color:var(--white);text-decoration:underline;text-underline-offset:4px}
+.socials{display:flex;gap:10px;margin-top:18px}
+.socials a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--cream);color:var(--cream);transition:transform .2s ease, background .2s ease}
+.socials a:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow);animation:wiggle .5s ease}
+.socials svg{width:20px;height:20px}
+.foot-bottom{margin-top:48px;padding-top:24px;border-top:2px dashed rgba(255,248,236,.3);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.95rem;color:#E6DDF5;position:relative;z-index:1}
+.site-footer :focus-visible{outline-color:var(--yellow);box-shadow:none}
+
+/* Decorative shapes */
+.dot-grid{background-image:radial-gradient(var(--ink) 2px, transparent 2.5px);background-size:18px 18px;opacity:.18}
+
+/* Responsive */
+@media (max-width:1100px){
+  .trust ul{grid-template-columns:repeat(3,1fr)}
+  .nav-links a{padding:10px 10px}
+}
+@media (max-width:980px){
+  .nav-links,.nav-cta .btn{display:none}
+  .menu-btn{display:inline-flex}
+  .mobile-panel{display:block;position:fixed;inset:80px 0 auto 0;background:var(--cream);border-bottom:3px solid var(--ink);padding:16px 20px 28px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .2s ease, transform .2s ease, visibility 0s linear .2s;max-height:calc(100vh - 80px);overflow:auto;z-index:99}
+  .mobile-panel.open{transform:none;opacity:1;visibility:visible;transition:opacity .2s ease, transform .2s ease}
+  .mobile-panel ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+  .mobile-panel a:not(.btn){display:block;text-decoration:none;font-family:var(--head);font-weight:600;font-size:1.3rem;padding:12px 18px;border:2px solid var(--ink);border-radius:18px;background:var(--white)}
+  .mobile-panel li:nth-child(5n+1) a{background:var(--yellow)}
+  .mobile-panel li:nth-child(5n+2) a{background:var(--pink)}
+  .mobile-panel li:nth-child(5n+3) a{background:var(--mint)}
+  .mobile-panel li:nth-child(5n+4) a{background:var(--sky)}
+  .mobile-panel li:nth-child(5n+5) a{background:var(--lilac)}
+  .mobile-panel .btn{width:100%}
+  .hero-grid,.party-grid,.faq-wrap,.cta-grid{grid-template-columns:1fr}
+  .hero-grid{gap:64px}
+  .hero-art{max-width:440px}
+  .class-grid{grid-template-columns:repeat(2,1fr)}
+  .class-card--wide{grid-column:span 2}
+  .steps{grid-template-columns:1fr;gap:64px;max-width:520px;margin-left:auto;margin-right:auto}
+  .steps-line{display:none}
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .t-grid{grid-template-columns:1fr;max-width:600px;margin:0 auto;gap:40px}
+  .t-card:nth-child(2){transform:rotate(1deg)}
+  .p-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto;gap:40px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .party-photos{max-width:520px;width:100%;margin:0 auto}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .container{padding:0 16px}
+  .section{padding:72px 0}
+  .nav{height:72px}
+  .mobile-panel{inset:72px 0 auto 0;max-height:calc(100vh - 72px);padding:16px 16px 24px}
+  .logo{font-size:1.4rem}
+  .logo svg{width:38px;height:38px}
+  .hero{padding:44px 0 80px}
+  .hero-lead{font-size:1.08rem}
+  .hero-actions .btn{width:100%}
+  .sticker--round{width:100px;height:100px;font-size:.9rem;left:-6px;top:-14px}
+  .sticker--pill{right:-4px;font-size:.9rem;padding:10px 14px}
+  .sticker--tag{font-size:.9rem;left:8%}
+  .blob-frame{box-shadow:7px 7px 0 var(--ink)}
+  .trust ul{grid-template-columns:1fr 1fr;gap:16px 12px}
+  .trust li{font-size:.9rem;gap:10px}
+  .trust .ic{width:40px;height:40px}
+  .trust li:last-child{grid-column:1/-1}
+  .class-grid{grid-template-columns:1fr}
+  .class-card--wide{grid-column:auto;flex-direction:column}
+  .class-card--wide .class-top{border-right:0;border-bottom:var(--border);flex:none;min-height:220px}
+  .class-card,.class-card:nth-child(odd),.class-card:nth-child(even){transform:none}
+  .party-photos{min-height:470px}
+  .polaroid--a .ph{height:190px}
+  .polaroid--b .ph{height:170px}
+  .polaroid--a{width:78%}
+  .polaroid--b{width:72%}
+  .hero .deco{display:none}
+  .gal-grid{grid-auto-rows:170px;gap:14px}
+  .gal-item.wide{grid-column:span 2}
+  .gal-item figcaption{font-size:.875rem;padding:4px 10px;left:8px;bottom:8px;max-width:calc(100% - 16px)}
+  .form-card{padding:24px 18px;border-radius:26px;box-shadow:6px 6px 0 var(--ink)}
+  .form-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:32px}
+  .p-amount{font-size:2.8rem}
+  .faq-item summary{font-size:1.08rem;padding:18px}
+  .faq-answer{padding:0 18px 18px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .btn:hover,.class-card:hover,.step:hover,.gal-item:hover,.p-card:hover,.t-card:hover,.polaroid:hover,.chip:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M3.5 10h17M8 3v4m8-4v4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.7.8 2.7 2.5 3 5.2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><path d="M14.5 4.5 19.5 9.5 11 18l-5-5 8.5-8.5Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 13c-2 0-3.5 1.5-3.5 3.5 0 1.5-.5 2.5-1 3 3.5.5 7-.5 7.5-3.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></symbol>
+    <symbol id="squig" viewBox="0 0 140 18"><path d="M3 11c10-9 18 7 28 0s18-9 28 0 18 7 28 0 18-9 28 0 14 5 22 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="Doodle Den home">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 3c9 0 13 5 17 10s5 13 1 19-10 13-19 13S8 41 5 34 2 19 7 12 15 3 24 3Z" fill="#FFD23F" stroke="#2B2140" stroke-width="3"/>
+        <circle cx="17" cy="20" r="3.5" fill="#FF8DC0" stroke="#2B2140" stroke-width="2"/>
+        <circle cx="30" cy="16" r="3.5" fill="#7FE0C1" stroke="#2B2140" stroke-width="2"/>
+        <circle cx="33" cy="28" r="3.5" fill="#8FD0FF" stroke="#2B2140" stroke-width="2"/>
+        <path d="M14 31c4 4 9 5 13 2" fill="none" stroke="#2B2140" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      Doodle Den
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#parties">Parties</a></li>
+        <li><a href="#pricing">Prices</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn" href="#book">Book a trial class</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobile-menu">
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#parties">Parties</a></li>
+        <li><a href="#pricing">Prices</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn" href="#book">Book a trial class</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <svg class="deco float" style="top:60px;left:-40px;width:150px;color:var(--sky)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <svg class="deco float-2" style="bottom:40px;left:42%;width:60px;color:var(--tangerine)" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 16.8 6.1 20l1.3-6.6L2.5 8.9l6.6-.8L12 2Z" fill="currentColor" stroke="#2B2140" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  <svg class="deco" style="top:120px;right:-60px;width:220px;height:40px;color:var(--pink)" viewBox="0 0 140 18" aria-hidden="true"><use href="#squig"/></svg>
+  <div class="deco dot-grid" style="bottom:-20px;right:6%;width:180px;height:120px"></div>
+
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Art &amp; play studio for ages 3–12</span>
+      <h1 id="hero-title">Where little hands make <span class="hl">big, messy</span> <span class="pink">masterpieces</span></h1>
+      <p class="hero-lead">After-school art clubs, holiday camps and paint-splattered birthday parties — led by friendly, qualified teachers in small groups of 8. We bring the aprons. You bring the fridge space.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#book">Book an £8 trial class <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--white" href="#classes">See classes by age</a>
+      </div>
+      <div class="hero-proof">
+        <div class="avatars" aria-hidden="true">
+          <span class="bg-pink">AK</span><span class="bg-mint">JR</span><span class="bg-sky">TS</span><span class="bg-yellow">+</span>
+        </div>
+        <div><span class="stars" aria-hidden="true">★★★★★</span><br>Loved by 300+ local families</div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="blob-bg" aria-hidden="true"></div>
+      <div class="blob-wrap">
+        <div class="blob-frame">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=80" alt="A smiling little girl with paint smudged on her cheeks and dress after an art session" width="900" height="972" fetchpriority="high">
+        </div>
+      </div>
+      <div class="sticker sticker--round" aria-hidden="true">Messy is<br>welcome!</div>
+      <div class="sticker sticker--pill"><b>New</b> Spring term booking now</div>
+      <div class="sticker sticker--tag" aria-hidden="true">🎨 All materials included</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust" aria-label="Why parents trust us">
+  <div class="container">
+    <ul>
+      <li><span class="ic bg-yellow"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Small groups of 8</li>
+      <li><span class="ic bg-pink"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>DBS-checked teachers</li>
+      <li><span class="ic bg-mint"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>Paediatric first-aid trained</li>
+      <li><span class="ic bg-sky"><svg aria-hidden="true"><use href="#i-brush"/></svg></span>Every material included</li>
+      <li><span class="ic bg-lilac"><svg aria-hidden="true"><use href="#i-star"/></svg></span>4.9 stars from 300+ parents</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section class="section classes" id="classes" aria-labelledby="classes-title">
+  <svg class="deco float" style="top:40px;right:-50px;width:160px;color:var(--yellow)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Weekly art clubs</span>
+      <h2 id="classes-title">A class for every age (and every kind of creative)</h2>
+      <svg class="squiggle" aria-hidden="true"><use href="#squig"/></svg>
+      <p>Each club runs in 10-week terms with a new project every week — from clay monsters to cardboard castles. Drop-in places are available when there's space.</p>
+    </div>
+
+    <div class="class-grid">
+      <article class="class-card">
+        <div class="class-top bg-pink">
+          <span class="age">Ages 3–5</span>
+          <h3>Tiny Doodlers</h3>
+          <svg class="emoji" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#FFD23F" stroke="#2B2140" stroke-width="3"/><circle cx="24" cy="28" r="3" fill="#2B2140"/><circle cx="40" cy="28" r="3" fill="#2B2140"/><path d="M22 39c6 6 14 6 20 0" fill="none" stroke="#2B2140" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+        <div class="class-body">
+          <p>Finger painting, sticky collage and squishy play-dough with a grown-up close by. Big on senses, short on sitting still.</p>
+          <ul class="meta">
+            <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Saturdays</li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg>9:30–10:30am (60 mins)</li>
+          </ul>
+          <div class="class-foot">
+            <span class="price">£11 <small>/ class</small></span>
+            <a class="link-arrow" href="#book" aria-label="Book Tiny Doodlers">Book <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card">
+        <div class="class-top bg-yellow">
+          <span class="age">Ages 5–7</span>
+          <h3>Mini Makers</h3>
+          <svg class="emoji" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 46 40 20l6 6-26 26H14v-6Z" fill="#FF8DC0" stroke="#2B2140" stroke-width="3" stroke-linejoin="round"/><path d="M40 20l5-5a4 4 0 0 1 6 6l-5 5" fill="#8FD0FF" stroke="#2B2140" stroke-width="3" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="class-body">
+          <p>Paint, print, glue and build. Kids learn colour mixing and simple techniques while making something to take home every week.</p>
+          <ul class="meta">
+            <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Mondays &amp; Wednesdays</li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg>3:45–5:00pm (75 mins)</li>
+          </ul>
+          <div class="class-foot">
+            <span class="price">£13 <small>/ class</small></span>
+            <a class="link-arrow" href="#book" aria-label="Book Mini Makers">Book <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card">
+        <div class="class-top bg-mint">
+          <span class="age">Ages 8–10</span>
+          <h3>Big Brushes</h3>
+          <svg class="emoji" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c13 0 24 9 24 21 0 7-5 9-10 9-4 0-6 3-6 6 0 5-3 10-9 10C18 54 8 44 8 31 8 18 19 8 32 8Z" fill="#FFF8EC" stroke="#2B2140" stroke-width="3"/><circle cx="22" cy="24" r="4" fill="#FF8DC0" stroke="#2B2140" stroke-width="2"/><circle cx="34" cy="19" r="4" fill="#FFD23F" stroke="#2B2140" stroke-width="2"/><circle cx="20" cy="38" r="4" fill="#8FD0FF" stroke="#2B2140" stroke-width="2"/></svg>
+        </div>
+        <div class="class-body">
+          <p>Real artist techniques — watercolour, lino printing, clay and comic drawing — with a mini exhibition at the end of each term.</p>
+          <ul class="meta">
+            <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Tuesdays &amp; Thursdays</li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg>4:00–5:30pm (90 mins)</li>
+          </ul>
+          <div class="class-foot">
+            <span class="price">£14 <small>/ class</small></span>
+            <a class="link-arrow" href="#book" aria-label="Book Big Brushes">Book <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card">
+        <div class="class-top bg-sky">
+          <span class="age">Ages 10–12</span>
+          <h3>Studio Juniors</h3>
+          <svg class="emoji" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="12" width="40" height="32" rx="4" fill="#FFF8EC" stroke="#2B2140" stroke-width="3"/><path d="M16 38l10-12 8 8 6-6 8 10" fill="none" stroke="#2B2140" stroke-width="3" stroke-linejoin="round"/><circle cx="42" cy="21" r="4" fill="#FF8A3D" stroke="#2B2140" stroke-width="2"/><path d="M24 44l-4 10m20-10 4 10" stroke="#2B2140" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+        <div class="class-body">
+          <p>Sketchbook projects, acrylic painting and stop-motion animation. Perfect for older kids who want to grow their own style.</p>
+          <ul class="meta">
+            <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Fridays</li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg>4:00–5:45pm (105 mins)</li>
+          </ul>
+          <div class="class-foot">
+            <span class="price">£15 <small>/ class</small></span>
+            <a class="link-arrow" href="#book" aria-label="Book Studio Juniors">Book <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card class-card--wide">
+        <div class="class-top">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80" alt="Children working on art projects together around a classroom table" loading="lazy" width="800" height="533">
+          <div class="label">
+            <span class="age">Ages 4–12</span>
+            <h3>Holiday Art Camps</h3>
+          </div>
+        </div>
+        <div class="class-body">
+          <p>Five themed days every school holiday: think Under the Sea, Space Explorers and Mini Monet. Kids are grouped by age, and every day ends with a show-and-tell for parents.</p>
+          <ul class="meta">
+            <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Every half-term, Easter &amp; summer holiday</li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg>9:00am–3:00pm · early drop-off from 8:15am</li>
+            <li><svg aria-hidden="true"><use href="#i-users"/></svg>Bring a packed lunch — we provide snacks &amp; fruit</li>
+          </ul>
+          <div class="class-foot">
+            <span class="price">£42 <small>/ day · £190 full week</small></span>
+            <a class="link-arrow" href="#book" aria-label="Book a holiday camp">Book a camp <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section how" id="how" aria-labelledby="how-title">
+  <svg class="deco float-2" style="bottom:-40px;left:-40px;width:180px;color:var(--white);opacity:.6" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <svg class="deco float" style="top:60px;right:8%;width:50px;color:var(--yellow)" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 16.8 6.1 20l1.3-6.6L2.5 8.9l6.6-.8L12 2Z" fill="currentColor" stroke="#2B2140" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Easy peasy</span>
+      <h2 id="how-title">How it works</h2>
+      <p>From first click to first masterpiece in three simple steps.</p>
+    </div>
+    <div class="steps">
+      <svg class="steps-line" viewBox="0 0 800 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 15c40-14 80 14 120 0s80-14 120 0 80 14 120 0 80-14 120 0 80 14 120 0 80-14 120 0 60 10 80 0" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 10" stroke-linecap="round"/></svg>
+      <div class="step">
+        <div class="step-num bg-yellow" aria-hidden="true">1</div>
+        <h3>Book an £8 trial</h3>
+        <p>Pick a class for your child's age and choose a date. Not sure which fits? Tell us a little about them and we'll suggest one.</p>
+      </div>
+      <div class="step">
+        <div class="step-num bg-pink" aria-hidden="true">2</div>
+        <h3>Come and create</h3>
+        <p>Turn up in clothes that can get mucky. We supply aprons, materials and a warm welcome — parents of under-5s stay and play.</p>
+      </div>
+      <div class="step">
+        <div class="step-num bg-mint" aria-hidden="true">3</div>
+        <h3>Join the club</h3>
+        <p>Loved it? Your £8 comes off a term or class pack. Then it's weekly art, termly exhibitions and a very proud fridge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTIES -->
+<section class="section party" id="parties" aria-labelledby="party-title">
+  <svg class="deco" style="top:30px;left:-30px;width:240px;height:40px;color:var(--yellow)" viewBox="0 0 140 18" aria-hidden="true"><use href="#squig"/></svg>
+  <svg class="deco float" style="bottom:-50px;right:-50px;width:200px;color:var(--tangerine)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <div class="container party-grid">
+    <div>
+      <span class="eyebrow">Birthday parties</span>
+      <h2 id="party-title">The party they'll talk about all year</h2>
+      <p class="party-lead">Two hours of hands-on art, games and cake in our studio — and you don't have to tidy a single glitter speck.</p>
+      <ul class="party-list">
+        <li><span class="tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>A dedicated party host plus a second teacher</li>
+        <li><span class="tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>A themed art project every guest takes home</li>
+        <li><span class="tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Private party room with balloons and table décor</li>
+        <li><span class="tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>E-invitations and a reminder to your guests</li>
+      </ul>
+      <p class="sr-only">Popular party themes:</p>
+      <div class="party-themes">
+        <span class="chip">🦄 Unicorn Studio</span>
+        <span class="chip">🦖 Dino Dig</span>
+        <span class="chip">🚀 Space Painters</span>
+        <span class="chip">🧜 Mermaid Lagoon</span>
+        <span class="chip">🎭 Mask Makers</span>
+      </div>
+      <div>
+        <span class="party-price"><strong>£240</strong> for up to 12 kids</span>
+        <a class="btn btn--white" href="#book">Ask about a date</a>
+      </div>
+    </div>
+    <div class="party-photos">
+      <figure class="polaroid polaroid--a">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80" alt="A ceiling full of bright party balloons in green, pink, yellow and blue" loading="lazy" width="700" height="467"></div>
+        <figcaption>Balloons? Sorted.</figcaption>
+      </figure>
+      <figure class="polaroid polaroid--b">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=600&q=80" alt="A birthday cake topped with colourful lit candles spelling Happy Birthday" loading="lazy" width="600" height="400"></div>
+        <figcaption>Cake time in the party room</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="deco dot-grid" style="top:40px;left:4%;width:160px;height:120px"></div>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Fresh from the studio</span>
+      <h2 id="gallery-title">A peek inside Doodle Den</h2>
+      <svg class="squiggle" aria-hidden="true"><use href="#squig"/></svg>
+      <p>Paint pots, paper chains and proud faces. Here's what a typical week looks like.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-item tall">
+        <img src="https://images.unsplash.com/photo-1560421683-6856ea585c78?auto=format&fit=crop&w=600&q=80" alt="Children's hands painting a bright, swirly abstract picture with pink, blue and orange paint" loading="lazy" width="600" height="900">
+        <figcaption>Splatter Fridays</figcaption>
+      </figure>
+      <figure class="gal-item wide">
+        <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=900&q=80" alt="Kids drawing with felt-tip pens, paints and pebbles on a wooden table" loading="lazy" width="900" height="600">
+        <figcaption>Pebble painting, Big Brushes</figcaption>
+      </figure>
+      <figure class="gal-item">
+        <img src="https://images.unsplash.com/photo-1456086272160-b28b0645b729?auto=format&fit=crop&w=500&q=80" alt="A child dipping a brush into a ring of colourful paint pots" loading="lazy" width="500" height="333">
+        <figcaption>Colour mixing</figcaption>
+      </figure>
+      <figure class="gal-item tall">
+        <img src="https://images.unsplash.com/photo-1525909002-1b05e0c869d8?auto=format&fit=crop&w=600&q=80" alt="Four paint rollers leaving green, red, orange and blue stripes on white paper" loading="lazy" width="600" height="900">
+        <figcaption>Rainbow rollers</figcaption>
+      </figure>
+      <figure class="gal-item">
+        <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=500&q=80" alt="Two young girls drawing together at a yellow table" loading="lazy" width="500" height="333">
+        <figcaption>Sketchbook buddies</figcaption>
+      </figure>
+      <figure class="gal-item">
+        <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=500&q=80" alt="Craft supplies laid out on a blue table: washi tape, scissors and sticky notes" loading="lazy" width="500" height="333">
+        <figcaption>Collage kit</figcaption>
+      </figure>
+      <figure class="gal-item">
+        <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=500&q=80" alt="Children concentrating on drawings at a shared table" loading="lazy" width="500" height="333">
+        <figcaption>Quiet drawing time</figcaption>
+      </figure>
+      <figure class="gal-item wide">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80" alt="A paintbrush sweeping bright orange and red paint across a canvas beside tubes of colour" loading="lazy" width="900" height="600">
+        <figcaption>Acrylics with Studio Juniors</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials" id="reviews" aria-labelledby="reviews-title">
+  <svg class="deco float" style="top:-40px;left:-40px;width:180px;color:var(--yellow)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <svg class="deco" style="bottom:40px;right:-40px;width:220px;height:40px;color:var(--pink)" viewBox="0 0 140 18" aria-hidden="true"><use href="#squig"/></svg>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Happy parents</span>
+      <h2 id="reviews-title">Don't take our word for it</h2>
+    </div>
+    <div class="t-grid">
+      <figure class="t-card">
+        <span class="quote-mark bg-pink" aria-hidden="true">“</span>
+        <blockquote><p>Isla was so shy at her first Tiny Doodlers session. Six weeks later she runs in, grabs an apron and tells the teacher what she's making. The small group makes all the difference.</p></blockquote>
+        <figcaption><span class="av bg-yellow" aria-hidden="true">RM</span><span class="who"><cite>Rachel M.</cite><span>Mum to Isla, 4</span></span></figcaption>
+      </figure>
+      <figure class="t-card">
+        <span class="quote-mark bg-yellow" aria-hidden="true">“</span>
+        <blockquote><p>Holiday camp saved our summer. Both boys came home every day buzzing (and covered in paint), and the Friday show-and-tell was genuinely brilliant. Already booked October.</p></blockquote>
+        <figcaption><span class="av bg-sky" aria-hidden="true">DO</span><span class="who"><cite>Daniel O.</cite><span>Dad to Kofi, 7 &amp; Ade, 10</span></span></figcaption>
+      </figure>
+      <figure class="t-card">
+        <span class="quote-mark bg-sky" aria-hidden="true">“</span>
+        <blockquote><p>Best party we've ever thrown, and I didn't lift a finger. Twelve eight-year-olds made dinosaur masks, ate cake and left happy. The team handled everything.</p></blockquote>
+        <figcaption><span class="av bg-pink" aria-hidden="true">PS</span><span class="who"><cite>Priya S.</cite><span>Mum to Arjun, 8</span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Simple prices</span>
+      <h2 id="pricing-title">Pick a class pack</h2>
+      <svg class="squiggle" aria-hidden="true"><use href="#squig"/></svg>
+      <p>All materials, aprons and snacks are included. Siblings get 10% off every pack.</p>
+    </div>
+    <div class="p-grid">
+      <div class="p-card">
+        <h3>Trial class</h3>
+        <p class="p-sub">Come and see if it clicks</p>
+        <div class="p-amount">£8</div>
+        <p class="p-per">one session, any club</p>
+        <ul class="p-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Any age group, any weekday</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Take-home artwork</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>£8 off your first pack</li>
+        </ul>
+        <a class="btn btn--white" href="#book">Book a trial</a>
+      </div>
+      <div class="p-card featured">
+        <span class="p-badge">Most popular</span>
+        <h3>Term pack</h3>
+        <p class="p-sub">10 weekly classes, same slot</p>
+        <div class="p-amount">£115</div>
+        <p class="p-per">from £11.50 per class</p>
+        <ul class="p-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Guaranteed weekly place</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>End-of-term mini exhibition</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>One free catch-up class</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Spread the cost in 2 payments</li>
+        </ul>
+        <a class="btn btn--pink" href="#book">Choose term pack</a>
+      </div>
+      <div class="p-card">
+        <h3>Flexi 5-pack</h3>
+        <p class="p-sub">For busy, changing weeks</p>
+        <div class="p-amount">£62</div>
+        <p class="p-per">from £12.40 per class</p>
+        <ul class="p-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Book any club with space</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Valid for 4 months</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Share between siblings</li>
+        </ul>
+        <a class="btn btn--mint" href="#book">Choose flexi pack</a>
+      </div>
+    </div>
+    <p class="p-note">Prices shown are for Tiny Doodlers and Mini Makers. Older groups have longer sessions — see each class for details.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq" id="faq" aria-labelledby="faq-title">
+  <svg class="deco float-2" style="top:80px;left:-60px;width:170px;color:var(--mint)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <div class="container faq-wrap">
+    <div class="faq-side">
+      <span class="eyebrow">Questions?</span>
+      <h2 id="faq-title">Things parents often ask</h2>
+      <p>Everything you need to know before your first visit. Still wondering about something? Give us a ring.</p>
+      <div class="faq-card">
+        <p><strong>Talk to a real person</strong><br>We answer the phone Monday to Saturday, 9am–6pm.</p>
+        <a class="btn btn--white" href="tel:01700000000"><svg aria-hidden="true"><use href="#i-phone"/></svg>017 00000000</a>
+      </div>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What should my child wear?<span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="faq-answer"><p>Comfy clothes you don't mind getting a bit messy. We provide full-length aprons and all paints are washable, but acrylics used by the older groups can be stubborn on fabric.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do parents need to stay?<span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="faq-answer"><p>For Tiny Doodlers (ages 3–5) one grown-up stays and joins in. From age 5 it's drop-off, and there's a cosy café corner if you'd rather wait nearby.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Who are the teachers?<span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="faq-answer"><p>Every teacher is a working artist or qualified art educator with an enhanced DBS check and paediatric first-aid training. Groups never go above 8 children per teacher.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What if we miss a class?<span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="faq-answer"><p>Let us know 24 hours ahead and we'll offer a catch-up in another club that same term. Term packs include one free catch-up; after that it's subject to space.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can you support children with additional needs?<span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="faq-answer"><p>Absolutely. Tell us what helps your child when you book and we'll chat it through. We offer quieter seating, visual timetables and a sensory-friendly session on the first Sunday of each month.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do you cater for allergies?<span class="plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
+        <div class="faq-answer"><p>Our studio is nut-free and we use gluten-free play-dough. Snacks are simple fruit and rice cakes, and we'll always check allergies at sign-in.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / BOOKING -->
+<section class="section cta" id="book" aria-labelledby="book-title">
+  <svg class="deco float" style="top:-50px;right:-50px;width:220px;color:var(--pink)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <svg class="deco float-2" style="bottom:-60px;left:-60px;width:200px;color:var(--sky)" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <div class="container cta-grid">
+    <div>
+      <span class="eyebrow">Let's get creative</span>
+      <h2 id="book-title">Book an £8 trial class today</h2>
+      <p class="cta-lead">Fill in the form and we'll reply within one working day to confirm your child's place. No payment needed until you've got a date.</p>
+      <ul class="contact-list">
+        <li><span class="ic" aria-hidden="true"><svg><use href="#i-phone"/></svg></span><a href="tel:01700000000">017 00000000</a></li>
+        <li><span class="ic" aria-hidden="true"><svg><use href="#i-mail"/></svg></span><a href="mailto:hello@example.com">hello@example.com</a></li>
+        <li><span class="ic" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>Unit 4, The Old Print Works, Mill Lane</li>
+      </ul>
+      <p class="address"><strong>Studio hours</strong><br>Mon–Fri 3:30–6pm · Sat 9am–4pm · Holidays 8:15am–3pm</p>
+    </div>
+
+    <div class="form-card">
+      <h3>Request a trial class</h3>
+      <p>Fields marked * are required.</p>
+      <form action="/_forms/contact" method="post">
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-name">Parent / carer name *</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-child">Child's first name *</label>
+            <input id="f-child" name="child_name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email *</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label for="f-age">Child's age *</label>
+            <select id="f-age" name="child_age" required>
+              <option value="">Choose an age</option>
+              <option>3</option><option>4</option><option>5</option><option>6</option><option>7</option>
+              <option>8</option><option>9</option><option>10</option><option>11</option><option>12</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-class">Interested in *</label>
+            <select id="f-class" name="interest" required>
+              <option value="">Choose an option</option>
+              <option>Tiny Doodlers (3–5)</option>
+              <option>Mini Makers (5–7)</option>
+              <option>Big Brushes (8–10)</option>
+              <option>Studio Juniors (10–12)</option>
+              <option>Holiday Art Camp</option>
+              <option>Birthday party</option>
+              <option>Not sure — please advise</option>
+            </select>
+          </div>
+          <fieldset class="field full">
+            <legend>Best time of day</legend>
+            <div class="radio-row">
+              <label class="radio-pill"><input type="radio" name="time_pref" value="After school" checked><span>After school</span></label>
+              <label class="radio-pill"><input type="radio" name="time_pref" value="Saturday"><span>Saturday</span></label>
+              <label class="radio-pill"><input type="radio" name="time_pref" value="Holidays"><span>Holidays</span></label>
+            </div>
+          </fieldset>
+          <div class="field full">
+            <label for="f-msg">Anything we should know? <span class="hint">(optional)</span></label>
+            <textarea id="f-msg" name="message" placeholder="Allergies, additional needs, favourite things to make…"></textarea>
+          </div>
+          <div class="field full">
+            <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I'm happy for Doodle Den to contact me about this booking. *</span></label>
+          </div>
+        </div>
+        <button class="btn btn--pink" type="submit">Send my request <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="form-small">We never share your details. Promise.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <svg class="deco" style="bottom:-70px;right:-60px;width:200px;color:var(--tangerine);opacity:.85" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c20 0 30 12 38 26s10 32-2 46-30 22-46 18S6 78 4 60 8 22 20 12 34 4 50 4Z" fill="currentColor"/></svg>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="Doodle Den, back to top">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 3c9 0 13 5 17 10s5 13 1 19-10 13-19 13S8 41 5 34 2 19 7 12 15 3 24 3Z" fill="#FFD23F" stroke="#FFF8EC" stroke-width="3"/>
+            <circle cx="17" cy="20" r="3.5" fill="#FF8DC0" stroke="#2B2140" stroke-width="2"/>
+            <circle cx="30" cy="16" r="3.5" fill="#7FE0C1" stroke="#2B2140" stroke-width="2"/>
+            <circle cx="33" cy="28" r="3.5" fill="#8FD0FF" stroke="#2B2140" stroke-width="2"/>
+            <path d="M14 31c4 4 9 5 13 2" fill="none" stroke="#2B2140" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          Doodle Den
+        </a>
+        <p>A bright, friendly art &amp; play studio for children aged 3–12. Small groups, big imaginations, very washable paint.</p>
+        <div class="socials">
+          <a href="#" aria-label="Doodle Den on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Doodle Den on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6H16l.5-4h-3V9c0-.6.4-1 1-1Z" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Doodle Den on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="#classes">Weekly classes</a></li>
+          <li><a href="#classes">Holiday camps</a></li>
+          <li><a href="#parties">Birthday parties</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Parents</h4>
+        <ul class="foot-links">
+          <li><a href="#pricing">Prices &amp; packs</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Safeguarding policy</a></li>
+          <li><a href="#">Gift vouchers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Say hello</h4>
+        <ul class="foot-links">
+          <li><a href="tel:01700000000">017 00000000</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>Unit 4, The Old Print Works, Mill Lane</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Doodle Den Art Studio. Made with glitter and glue.</span>
+      <span><a href="#">Privacy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn');
+  var panel = document.getElementById('mobile-menu');
+  if (!btn || !panel) return;
+
+  function setOpen(open) {
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    panel.classList.toggle('open', open);
+  }
+
+  btn.addEventListener('click', function () {
+    setOpen(btn.getAttribute('aria-expanded') !== 'true');
+  });
+
+  panel.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setOpen(false);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      btn.focus();
+    }
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 980) setOpen(false);
+  });
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
