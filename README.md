@@ -6,6 +6,7 @@ HTML design mockups, one folder per design. Open `index.html` to browse them all
 
 | Folder | What's in it |
 |---|---|
+| `zejify-sites/` | Full websites built with Zejify, grouped by business type (rebuild with `python3 tools/zejify-sites/build.py "<Zejify sites folder>"`) |
 | `site-builder/` | Editor, AI builder and builder panels |
 | `site-dashboard/` | Site overview, publishing, domains and MCP |
 | `woocommerce/` | DiviMerc shop, product grids and carousels |

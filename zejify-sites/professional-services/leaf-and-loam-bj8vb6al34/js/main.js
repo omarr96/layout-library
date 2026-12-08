@@ -1,0 +1,98 @@
+/* Hero headline fit (added by code) */
+(() => { const h = document.querySelector('[data-hero] h1'); if (!h) return;
+  const lines = () => Math.round(h.getBoundingClientRect().height / (parseFloat(getComputedStyle(h).lineHeight) || parseFloat(getComputedStyle(h).fontSize) * 1.15));
+  const fit = () => { h.style.fontSize = ''; h.style.maxWidth = ''; const most = innerWidth >= 1024 ? 3 : 4; const floor = innerWidth >= 1024 ? 40 : 32;
+    if (lines() > most) { const mw = parseFloat(getComputedStyle(h).maxWidth); const room = h.parentElement ? h.parentElement.getBoundingClientRect().width : innerWidth; if (mw && mw < room - 1) h.style.maxWidth = 'none'; }
+    let size = parseFloat(getComputedStyle(h).fontSize); let n = 0;
+    while (lines() > most && size > floor && n < 20) { size = Math.max(floor, size * 0.94); h.style.fontSize = size + 'px'; n += 1; } };
+  fit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(fit, 150); });
+})();
+
+/* Light words on a photo with no shade get one (added by code; owner 2026-12-03: Merewell's white headline sat on a sand-coloured photo) */
+(() => {
+  const hero = document.querySelector('[data-hero]'); if (!hero) return;
+  const rgb = (c) => { const m = /rgba?\(([\d.]+)[, ]+([\d.]+)[, ]+([\d.]+)(?:[, /]+([\d.]+))?/.exec(c || ''); if (!m) return null; return { l: (0.2126 * m[1] + 0.7152 * m[2] + 0.0722 * m[3]) / 255, a: m[4] === undefined ? 1 : +m[4] }; };
+  const words = Array.prototype.filter.call(hero.querySelectorAll('h1, h1 ~ p, .lead'), (e) => { const c = rgb(getComputedStyle(e).color); return c && c.l > 0.6 && e.getBoundingClientRect().width; });
+  if (!words.length) return;
+  const shade = () => {
+    if (hero.hasAttribute('data-shaded')) return;
+    const photos = new Set();
+    for (const e of words) {
+      const r = e.getBoundingClientRect();
+      for (const fx of [0.1, 0.5, 0.9]) for (const fy of [0.3, 0.7]) {
+        const x = r.left + r.width * fx; const y = r.top + r.height * fy;
+        if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) continue;
+        for (const el of document.elementsFromPoint(x, y)) {
+          if (el === e || e.contains(el) || !hero.contains(el) && el !== hero) continue;
+          if (/^(IMG|VIDEO)$/.test(el.tagName)) { photos.add(el); break; }
+          const st = getComputedStyle(el); const bi = st.backgroundImage || 'none';
+          if (/url\(/.test(bi)) { photos.add(el); break; }
+          if (bi !== 'none') break;
+          const bg = rgb(st.backgroundColor); if (bg && bg.a >= 0.3) break;
+        }
+      }
+    }
+    if (!photos.size) return;
+    const all = new Set(photos);
+    photos.forEach((el) => { const sw = el.closest('.swiper'); if (sw) sw.querySelectorAll('img, video').forEach((x) => all.add(x)); });
+    all.forEach((el) => el.setAttribute(/^(IMG|VIDEO)$/.test(el.tagName) ? 'data-shaded' : 'data-shaded-ground', ''));
+    hero.setAttribute('data-shaded', '');
+  };
+  if (document.readyState === 'complete') shade(); else addEventListener('load', shade);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(shade);
+})();
+
+/* Header */
+(() => {
+  const root = document.querySelector(".s-header");
+  if (!root) return;
+/* Site header menu (added by code) */
+(() => {
+  const h = root.matches('header') ? root : root.querySelector('header');
+  const btn = h && h.querySelector('.menu-toggle');
+  const nav = h && h.querySelector('.site-nav');
+  if (!h || !btn || !nav) return;
+  // A logo the design centred between links (owner, 2026-12-03): the header is marked whatever layout was asked, so
+  // no button sits in its bar on wide screens (a top bar may carry one).
+  const logo = h.querySelector('.s-header-logo, a[class*="logo"], [class*="brand"]');
+  const markCentre = () => { if (!logo || window.innerWidth < 1024 || h.hasAttribute('data-centred-logo')) return; const r = h.getBoundingClientRect(); const l = logo.getBoundingClientRect(); if (!l.width) return; const links = Array.prototype.map.call(nav.querySelectorAll('a:not(.btn)'), (a) => a.getBoundingClientRect()).filter((b) => b.width); const mid = l.left + l.width / 2; if (Math.abs(mid - (r.left + r.width / 2)) < r.width * 0.06 && links.some((b) => b.right <= l.left) && links.some((b) => b.left >= l.right)) h.setAttribute('data-centred-logo', ''); };
+  markCentre();
+  window.addEventListener('resize', markCentre);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(markCentre);
+  const set = (open) => { if (open) h.setAttribute('data-open', ''); else h.removeAttribute('data-open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.setAttribute('aria-label', open ? 'Close the menu' : 'Open the menu'); };
+  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && h.hasAttribute('data-open')) { set(false); btn.focus(); } });
+  document.addEventListener('click', (e) => { if (h.hasAttribute('data-open') && !h.contains(e.target)) set(false); });
+  // Scrolled: the header knows it (an "over" header takes its ground; the editor's Scrolled look).
+  const stuck = () => { if (window.scrollY > 8) h.setAttribute('data-stuck', ''); else h.removeAttribute('data-stuck'); };
+  window.addEventListener('scroll', stuck, { passive: true });
+  stuck();
+  // Light under a see-through header: it takes its dark ground at once (light text never sits on a light hero).
+  const under = document.querySelector('main > [data-under-header]:first-child');
+  const lum = (c) => { const m = /rgba?\(([\d.]+)[, ]+([\d.]+)[, ]+([\d.]+)(?:[, /]+([\d.]+))?/.exec(c || ''); if (!m || (m[4] !== undefined && +m[4] < 0.5)) return null; return (0.2126 * m[1] + 0.7152 * m[2] + 0.0722 * m[3]) / 255; };
+  const groundAt = (x, y) => { const el = document.elementsFromPoint(x, y).find((e) => !h.contains(e)); for (let e = el; e && e !== document.documentElement; e = e.parentElement) { if (/^(IMG|VIDEO|PICTURE|CANVAS|IFRAME)$/.test(e.tagName)) return 'photo'; const st = getComputedStyle(e); const bi = st.backgroundImage || 'none'; if (bi !== 'none') { if (/url\(/.test(bi)) return 'photo'; const ls = (bi.match(/rgba?\([^)]*\)/g) || []).map(lum).filter((v) => v !== null); if (ls.length) return ls.reduce((a, b) => a + b, 0) / ls.length > 0.5 ? 'light' : 'dark'; } const l = lum(st.backgroundColor); if (l !== null) return l > 0.5 ? 'light' : 'dark'; } return 'light'; };
+  const checkGround = () => { if (!under || h.getAttribute('data-zj-header') !== 'over' || window.scrollY > 8) return; const r = h.getBoundingClientRect(); const y = r.top + r.height / 2; const light = [0.15, 0.5, 0.85].some((f) => groundAt(window.innerWidth * f, y) === 'light'); if (light) h.setAttribute('data-on-light', ''); else h.removeAttribute('data-on-light'); };
+  if (document.readyState === 'complete') checkGround(); else window.addEventListener('load', checkGround);
+  window.addEventListener('resize', checkGround);
+  window.addEventListener('scroll', () => { if (window.scrollY <= 8) checkGround(); }, { passive: true });
+  const wide = matchMedia('(min-width: 1024px)');
+  if (wide.addEventListener) wide.addEventListener('change', (m) => { if (m.matches) set(false); });
+})();
+})();
+
+/* Shop by category */
+(() => {
+  const root = document.querySelector(".s-categories");
+  if (!root) return;
+const tabs=root.querySelectorAll('[role=tab]');
+const panels=root.querySelectorAll('[role=tabpanel]');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.setAttribute('aria-selected',x===t?'true':'false'));
+  panels.forEach(p=>{
+    const on=p.id===t.getAttribute('aria-controls');
+    p.hidden=!on;
+    p.classList.toggle('is-active',on);
+  });
+}));
+})();

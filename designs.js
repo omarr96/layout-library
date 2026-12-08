@@ -2,6 +2,11 @@
 window.DESIGNS = {
   "cats": [
     {
+      "id": "zejify-sites",
+      "name": "Zejify sites",
+      "desc": "120 full websites built with Zejify, grouped by business type"
+    },
+    {
       "id": "tools",
       "name": "Tools",
       "desc": "Working pages kept up to date with real data"
@@ -113,6 +118,2276 @@ window.DESIGNS = {
     }
   ],
   "items": [
+    {
+      "cat": "zejify-sites",
+      "group": "index",
+      "slug": "zejify-sites-index",
+      "title": "All Zejify sites by category",
+      "desc": "One page listing all 120 sites in 15 categories, with search and live previews.",
+      "tags": [
+        "index",
+        "zejify"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Index",
+          "href": "zejify-sites/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "beauty-and-wellness",
+      "slug": "zejify-glow-and-grace-d860gvzs1k",
+      "title": "Glow & Grace",
+      "desc": "Glow & Grace is a calm skin and beauty studio in Banani offering facials, skin treatments, bridal makeup and nail care. Book your appointment today.",
+      "tags": [
+        "zejify",
+        "beauty"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/beauty-and-wellness/glow-and-grace-d860gvzs1k/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "beauty-and-wellness",
+      "slug": "zejify-lumi-re-skin-3muliidn1n",
+      "title": "Lumière Skin",
+      "desc": "Lumière Skin makes natural serums, creams and lip care in Dhaka, with clean, carefully chosen ingredients. Order online or by phone.",
+      "tags": [
+        "zejify",
+        "beauty"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/beauty-and-wellness/lumi-re-skin-3muliidn1n/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "beauty-and-wellness",
+      "slug": "zejify-nadia-rahman-health-and-wellness-coach-in-dhaka-9g37v7j71q",
+      "title": "Nadia Rahman, Health & Wellness Coach in Dhaka",
+      "desc": "Nadia Rahman helps busy women in Dhaka eat better and move more, with simple plans that fit real life. Book a free call to start.",
+      "tags": [
+        "zejify",
+        "beauty"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/beauty-and-wellness/nadia-rahman-health-and-wellness-coach-in-dhaka-9g37v7j71q/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "beauty-and-wellness",
+      "slug": "zejify-velour-beauty-studio-47b1w3wy3z",
+      "title": "Velour Beauty Studio",
+      "desc": "A calm, modern beauty salon for hair styling, skincare, manicures, makeup and treatments. Book your appointment online or by phone.",
+      "tags": [
+        "zejify",
+        "beauty"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/beauty-and-wellness/velour-beauty-studio-47b1w3wy3z/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "corporate-and-industry",
+      "slug": "zejify-delta-trade-link-fy0xf9mc2y",
+      "title": "Delta Trade Link",
+      "desc": "Delta Trade Link exports jute goods, leather and frozen fish from Chattogram to Europe and the Middle East, and imports machinery. Request a quote.",
+      "tags": [
+        "zejify",
+        "corporate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/corporate-and-industry/delta-trade-link-fy0xf9mc2y/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "corporate-and-industry",
+      "slug": "zejify-greencycle-waste-services-ev27k9182z",
+      "title": "GreenCycle Waste Services",
+      "desc": "Commercial and industrial waste collection, recycling and sustainable disposal, with certified processes and a free quotation. Sample contact details shown until the business confirms its own.",
+      "tags": [
+        "zejify",
+        "corporate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/corporate-and-industry/greencycle-waste-services-ev27k9182z/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "corporate-and-industry",
+      "slug": "zejify-luxury-solar-and-battery-systems-for-california-p83vzajg4m",
+      "title": "Luxury Solar & Battery Systems for California Estates",
+      "desc": "Discreet solar panels, battery backup, solar roofing and EV charging for luxury homes, estates and vineyards across coastal California, built and cared for.",
+      "tags": [
+        "zejify",
+        "corporate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/index.html"
+        },
+        {
+          "label": "About",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/about.html"
+        },
+        {
+          "label": "Battery storage",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/battery-storage.html"
+        },
+        {
+          "label": "Careers",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/careers.html"
+        },
+        {
+          "label": "Commercial",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/commercial.html"
+        },
+        {
+          "label": "Concierge care",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/concierge-care.html"
+        },
+        {
+          "label": "Contact",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/contact.html"
+        },
+        {
+          "label": "Ev charging",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/ev-charging.html"
+        },
+        {
+          "label": "Faq",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/faq.html"
+        },
+        {
+          "label": "Financing",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/financing.html"
+        },
+        {
+          "label": "Journal",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/journal.html"
+        },
+        {
+          "label": "Process",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/process.html"
+        },
+        {
+          "label": "Projects",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/projects.html"
+        },
+        {
+          "label": "Residential",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/residential.html"
+        },
+        {
+          "label": "Reviews",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/reviews.html"
+        },
+        {
+          "label": "Savings calculator",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/savings-calculator.html"
+        },
+        {
+          "label": "Service areas",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/service-areas.html"
+        },
+        {
+          "label": "Solar roofing",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/solar-roofing.html"
+        },
+        {
+          "label": "Technology",
+          "href": "zejify-sites/corporate-and-industry/luxury-solar-and-battery-systems-for-california-p83vzajg4m/technology.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "corporate-and-industry",
+      "slug": "zejify-meghna-knit-textiles-4b4noqwf3j",
+      "title": "Meghna Knit Textiles",
+      "desc": "Meghna Knit Textiles manufactures jersey, fleece and rib knit fabric and finished garments in Gazipur, Bangladesh, for international brands. Request a quote.",
+      "tags": [
+        "zejify",
+        "corporate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/corporate-and-industry/meghna-knit-textiles-4b4noqwf3j/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "corporate-and-industry",
+      "slug": "zejify-precision-metal-components-smkit2nj41",
+      "title": "Precision Metal Components",
+      "desc": "Precision metal components for industrial clients across Europe: CNC machining, cutting, welding and moulding, with ISO-certified quality and quotes within 48 hours.",
+      "tags": [
+        "zejify",
+        "corporate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/corporate-and-industry/precision-metal-components-smkit2nj41/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "corporate-and-industry",
+      "slug": "zejify-swiftline-logistics-uo28kwuj2g",
+      "title": "Swiftline Logistics",
+      "desc": "Swiftline Logistics moves cargo by truck and container across Bangladesh from Chattogram. Request a quote, track your load and ship with a team you can count on.",
+      "tags": [
+        "zejify",
+        "corporate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/corporate-and-industry/swiftline-logistics-uo28kwuj2g/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-bold-ember-bawul4jpm",
+      "title": "Bold Ember",
+      "desc": "Bold Ember is a creative agency in Dhaka building branding, websites and campaigns for ambitious startups.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/bold-ember-bawul4jpm/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-frame-ninety-9krykd3kb",
+      "title": "Frame Ninety · v1",
+      "desc": "Frame Ninety is a motion design and video production studio making commercials, brand films, documentaries and social content. View the showreel and book a call.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/frame-ninety-9krykd3kb/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-frame-ninety-hbjnt3p2a",
+      "title": "Frame Ninety · v2",
+      "desc": "Frame Ninety is a motion design and video production studio making ads and brand films. Watch the showreel and book a call.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/frame-ninety-hbjnt3p2a/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-gallery-nine-nvatuez06",
+      "title": "Gallery Nine",
+      "desc": "Gallery Nine in Gulshan, Dhaka shows contemporary work by young Bangladeshi artists. Current exhibition, featured artists, upcoming shows and visiting information.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/gallery-nine-nvatuez06/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-graphic-design-portfolio-fddo3w4k1v",
+      "title": "Graphic Design Portfolio",
+      "desc": "Independent graphic designer creating bold identities, packaging and print work. View selected projects and start a conversation.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/graphic-design-portfolio-fddo3w4k1v/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-graphic-studio-graphic-design-portfolio-4w9b0tde1l",
+      "title": "Graphic Studio Graphic Design Portfolio",
+      "desc": "Logos, brand identities and posters by an independent graphic designer. See the case studies and start a project.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/graphic-studio-graphic-design-portfolio-4w9b0tde1l/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-kite-and-co-5d1zcl031n",
+      "title": "Kite & Co",
+      "desc": "Kite & Co is a branding and packaging studio in Dhaka, making bold, playful identities and packaging for food and fashion brands.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/kite-and-co-5d1zcl031n/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-loudhouse-mi1eryh442",
+      "title": "Loudhouse · v1",
+      "desc": "Loudhouse is a small creative agency in Dhaka making brand identity, packaging and social campaigns for food and lifestyle brands. Email hello@loudhouse.example.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/loudhouse-mi1eryh442/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-loudhouse-z4n864ix1h",
+      "title": "Loudhouse · v2",
+      "desc": "Loudhouse is a creative agency in Dhaka for food and lifestyle brands: brand identity, packaging and social campaigns that get noticed.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/loudhouse-z4n864ix1h/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-nadia-rahman-b1ifu1jr3q",
+      "title": "Nadia Rahman · v1",
+      "desc": "Calm, honest wedding and portrait photography in Dhaka by Nadia Rahman. View recent weddings and portraits, packages, and book a date.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/nadia-rahman-b1ifu1jr3q/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-nadia-rahman-vu15qyv43v",
+      "title": "Nadia Rahman · v2",
+      "desc": "Quiet, honest wedding and portrait photography in Dhaka by Nadia Rahman. View recent weddings, packages and book a date.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/nadia-rahman-vu15qyv43v/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-northlight-films-2amgzkyw3g",
+      "title": "Northlight Films",
+      "desc": "Northlight Films is an independent documentary studio making films, brand films and music videos. Watch the showreel and start a project with studio@northlight.example.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/northlight-films-2amgzkyw3g/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-northline-studio-rmwjtqr3h",
+      "title": "Northline Studio",
+      "desc": "Northline Studio is a Dhaka design, branding and web agency. We build brand identity, packaging and websites for startups and local brands.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/northline-studio-rmwjtqr3h/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-omar-zbabz10s22",
+      "title": "Omar",
+      "desc": "Wildlife photography by Omar from Dhaka: big cats, birds, the Sundarbans mangroves and East Africa. Limited prints, small-group trips and commissions.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/omar-zbabz10s22/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-rafi-ahmed-ezdjbxu0k",
+      "title": "Rafi Ahmed",
+      "desc": "Rafi Ahmed is a freelance product designer in Dhaka, designing apps and websites for startups. See selected work and get in touch.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/rafi-ahmed-ezdjbxu0k/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-shohor-bandi-ar3067yc2h",
+      "title": "Shohor Bandi",
+      "desc": "Shohor Bandi is a five-piece jazz and folk fusion band from Chattogram, playing together since 2012. Listen to the new album, see upcoming concerts and book the band for events and festivals.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/shohor-bandi-ar3067yc2h/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-studio-graphics-2u8lbzpy2e",
+      "title": "Studio Graphics",
+      "desc": "Independent graphic designer: logos, brand identity, packaging and print. See selected work and start a project.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/studio-graphics-2u8lbzpy2e/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-tanvir-ahmed-a14l705r11",
+      "title": "Tanvir Ahmed",
+      "desc": "Product designer helping startups ship clearer apps, sharper brands and faster launches. Selected work, services and how to get in touch.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/tanvir-ahmed-a14l705r11/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-wild-frame-photography-d4bs5p161b",
+      "title": "Wild Frame Photography",
+      "desc": "Wildlife photographer specialising in big cats, birds and elephants. Fine-art prints, field sessions and commissions. Sample contact details shown.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/wild-frame-photography-d4bs5p161b/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-wild-lens-studio-gs72uglm1l",
+      "title": "Wild Lens Studio",
+      "desc": "Wildlife photographer specialising in big cats, birds and elephants. Fine-art prints, safari commissions and licensing. Browse the portfolio and book a shoot.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/wild-lens-studio-gs72uglm1l/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "creative-and-media",
+      "slug": "zejify-wildlife-photographer-portfolio-izd9y1px1q",
+      "title": "Wildlife Photographer Portfolio",
+      "desc": "Wildlife photography portfolio: birds, mammals and landscapes captured in the field. View the series and book a shoot or print.",
+      "tags": [
+        "zejify",
+        "creative"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/creative-and-media/wildlife-photographer-portfolio-izd9y1px1q/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-little-sparks-9ig5jxtf5m",
+      "title": "Little Sparks · v1",
+      "desc": "Little Sparks is an after-school coding and robotics club for kids aged 7–14 in Uttara. Small classes, friendly teachers and a free trial class.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/little-sparks-9ig5jxtf5m/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-little-sparks-9s9xx1n27p",
+      "title": "Little Sparks · v2",
+      "desc": "Little Sparks is an after-school coding and robotics club for kids aged 7–14 in Uttara. Friendly teachers, hands-on projects, and a free trial class.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/little-sparks-9s9xx1n27p/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-little-sparks-aly21m3x9w",
+      "title": "Little Sparks · v3",
+      "desc": "Little Sparks is an after-school coding and robotics club for kids aged 7–14 in Uttara. Friendly teachers, hands-on robots, and a free trial class.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/little-sparks-aly21m3x9w/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-open-hands-68cvf9dqt",
+      "title": "Open Hands · v1",
+      "desc": "Open Hands pays school fees and buys books and uniforms for children from poor families in Dhaka. See our work, meet the children and give today.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/open-hands-68cvf9dqt/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-open-hands-a4hjv8101v",
+      "title": "Open Hands · v2",
+      "desc": "Open Hands pays school fees and buys books and uniforms for children from poor families in Dhaka. See our work and how your donation helps.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/open-hands-a4hjv8101v/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-open-hands-o8lbb3qh1r",
+      "title": "Open Hands · v3",
+      "desc": "Open Hands pays school fees, buys books and uniforms for children from poor families in Dhaka. See our work and how your donation is used.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/open-hands-o8lbb3qh1r/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-shapla-agro-farm-z3xufipl21",
+      "title": "Shapla Agro Farm",
+      "desc": "Shapla Agro Farm, a family farm near Gazipur growing rice and vegetables and raising cows, goats and chickens since 1995. Fresh produce, milk and eggs, and farm visits for families and schools.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/shapla-agro-farm-z3xufipl21/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "education",
+      "slug": "zejify-sur-sangeet-music-school-dhanmondi-oxpfmoul2c",
+      "title": "Sur Sangeet Music School, Dhanmondi",
+      "desc": "Learn guitar, tabla, harmonium and vocal, including Rabindra and Nazrul sangeet, at Sur Sangeet in Dhanmondi, Dhaka. Classes for children and adults since 2005.",
+      "tags": [
+        "zejify",
+        "education"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/education/sur-sangeet-music-school-dhanmondi-oxpfmoul2c/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "fitness-and-sports",
+      "slug": "zejify-iron-pulse-gym-mirpur-dhaka-2bojdj9n3i",
+      "title": "Iron Pulse Gym Mirpur Dhaka",
+      "desc": "Iron Pulse Gym in Mirpur, Dhaka: group classes, a weekly timetable, personal training and flexible memberships. Join today and get a free trial session.",
+      "tags": [
+        "zejify",
+        "fitness"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/fitness-and-sports/iron-pulse-gym-mirpur-dhaka-2bojdj9n3i/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "fitness-and-sports",
+      "slug": "zejify-iron-pulse-gym-mirpur-dhaka-i5gkss1k9",
+      "title": "Iron Pulse Gym Mirpur, Dhaka",
+      "desc": "Iron Pulse Gym in Mirpur, Dhaka: group classes, personal training, open gym and bootcamps. See the weekly timetable, membership plans and book a free trial today.",
+      "tags": [
+        "zejify",
+        "fitness"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/fitness-and-sports/iron-pulse-gym-mirpur-dhaka-i5gkss1k9/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "fitness-and-sports",
+      "slug": "zejify-old-town-united-qyqyooh921",
+      "title": "Old Town United",
+      "desc": "Old Town United, the community football club of Old Dhaka, playing in the local league since 1998. Fixtures, results, league table, squad, membership and sponsors.",
+      "tags": [
+        "zejify",
+        "fitness"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/fitness-and-sports/old-town-united-qyqyooh921/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "fitness-and-sports",
+      "slug": "zejify-shakti-fit-60goxllh3",
+      "title": "Shakti Fit",
+      "desc": "Shakti Fit is a women-only gym in Gulshan with female trainers, strength training, Zumba, yoga and a private studio. Join for free and book your trial today.",
+      "tags": [
+        "zejify",
+        "fitness"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/fitness-and-sports/shakti-fit-60goxllh3/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-beach-view-7nxd8hfo4j",
+      "title": "Beach View",
+      "desc": "Grilled seafood, slow-smoked BBQ, cold drinks and live concerts, right on the beach. Book a table or order ahead.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/beach-view-7nxd8hfo4j/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-brew-and-bloom-rkxvl0ei4f",
+      "title": "Brew & Bloom",
+      "desc": "Brew & Bloom is a cosy coffee shop in Banani, Dhaka. Fresh coffee, winter menu, homemade bakes and a warm corner to sit. Open daily 8:00 to 22:00.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/brew-and-bloom-rkxvl0ei4f/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-crumb-and-ladle-catering-uo93y5e2o",
+      "title": "Crumb & Ladle Catering",
+      "desc": "Friendly food catering for weddings, office lunches and birthdays. Fresh, homemade dishes delivered and served by our team.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/crumb-and-ladle-catering-uo93y5e2o/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-daybreak-coffee-jhy86fob5",
+      "title": "Daybreak Coffee",
+      "desc": "Daybreak Coffee is a cozy specialty coffee shop in Banani, Dhaka. Fresh-roasted beans, pour-overs and homemade pastries, made with care every morning.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/daybreak-coffee-jhy86fob5/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-ember-and-rye-h2dsv1xku",
+      "title": "Ember and Rye",
+      "desc": "Wood-fired sourdough, cinnamon knots and slow coffee at Ember and Rye in Banani, Dhaka. Open daily. Visit or order ahead.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/ember-and-rye-h2dsv1xku/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-freshnest-renovations-crr040yv4n",
+      "title": "FreshNest Renovations",
+      "desc": "FreshNest Renovations transforms kitchens, bathrooms and full flats across Dhaka. See before and after results, our step-by-step process and request a free quote.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/freshnest-renovations-crr040yv4n/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-green-acre-farm-ate5sw861n",
+      "title": "Green Acre Farm",
+      "desc": "An organic vegetable and dairy farm near Savar, Dhaka. Weekly vegetable boxes, fresh milk and eggs, and Friday farm visits. Order on WhatsApp.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/green-acre-farm-ate5sw861n/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-green-pasture-dairy-and-cattle-farm-hl3n859t4k",
+      "title": "Green Pasture Dairy & Cattle Farm",
+      "desc": "Family-run dairy and cattle farm near Manikganj, Dhaka, raising Sahiwal and Holstein cows since 2004. Fresh milk, ghee, yogurt and beef, with home delivery in Dhaka.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/green-pasture-dairy-and-cattle-farm-hl3n859t4k/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-green-roots-farm-spbxstak10",
+      "title": "Green Roots Farm",
+      "desc": "Organic vegetables, rice and eggs from Green Roots Farm near Savar, delivered as a weekly box across Dhaka. Order your box today.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/green-roots-farm-spbxstak10/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-green-valley-farm-2rg5kf124o",
+      "title": "Green Valley Farm",
+      "desc": "A family-run organic farm near Sreemangal growing tea, vegetables and fruit. Book a farm stay or order our weekly produce box.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/green-valley-farm-2rg5kf124o/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-loudhouse-w22btyfu17",
+      "title": "Loudhouse",
+      "desc": "Loudhouse runs social media and content for restaurants, cafés and local brands in Dhaka. Monthly packages from ৳12,000, and a free audit of your accounts.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/loudhouse-w22btyfu17/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-padma-dairy-esiwvq0vw",
+      "title": "Padma Dairy",
+      "desc": "Fresh milk, ghee, yogurt, butter and cheese from Padma Dairy, a Sahiwal and Holstein farm in Pabna with 80 cows. Home delivery across Dhaka.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/padma-dairy-esiwvq0vw/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "food-and-drink",
+      "slug": "zejify-sobuj-mati-organic-farm-q8e2fuxj1a",
+      "title": "Sobuj Mati Organic Farm",
+      "desc": "A 20-acre organic farm in Savar, Dhaka. Seasonal vegetables, fruit and honey straight from the field, with a weekly vegetable box for Dhaka homes.",
+      "tags": [
+        "zejify",
+        "food"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/food-and-drink/sobuj-mati-organic-farm-q8e2fuxj1a/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "health-and-medical",
+      "slug": "zejify-hearth-and-oak-renovations-vj9orl2z3d",
+      "title": "Hearth & Oak Renovations",
+      "desc": "Premium home renovations: kitchen remodeling, bathroom renovations, flooring and extensions. Before-and-after projects, clear packages and a free consultation.",
+      "tags": [
+        "zejify",
+        "health"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/health-and-medical/hearth-and-oak-renovations-vj9orl2z3d/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "health-and-medical",
+      "slug": "zejify-kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill",
+      "title": "Kitchen, Bathroom, Flooring & Extension Renovations",
+      "desc": "Premium kitchen remodeling, bathroom renovations, flooring and home extensions. Before-and-after results, clear packages and a free, no-obligation consultation.",
+      "tags": [
+        "zejify",
+        "health"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/health-and-medical/kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill/index.html"
+        },
+        {
+          "label": "About",
+          "href": "zejify-sites/health-and-medical/kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill/about.html"
+        },
+        {
+          "label": "Gallery",
+          "href": "zejify-sites/health-and-medical/kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill/gallery.html"
+        },
+        {
+          "label": "Packages",
+          "href": "zejify-sites/health-and-medical/kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill/packages.html"
+        },
+        {
+          "label": "Reviews",
+          "href": "zejify-sites/health-and-medical/kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill/reviews.html"
+        },
+        {
+          "label": "Services",
+          "href": "zejify-sites/health-and-medical/kitchen-bathroom-flooring-and-extension-renovati-ksnjg3ill/services.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "health-and-medical",
+      "slug": "zejify-stillwater-physio-and-chiropractic-uxejd30j11",
+      "title": "Stillwater Physio & Chiropractic",
+      "desc": "Stillwater is a calm physio and chiropractic clinic in Portland. Gentle, clear care for back, neck, joint and sports pain. Book a free consultation today.",
+      "tags": [
+        "zejify",
+        "health"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/health-and-medical/stillwater-physio-and-chiropractic-uxejd30j11/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "health-and-medical",
+      "slug": "zejify-stillwater-physio-and-chiropractic-clinic-banani-zh5qtssd84",
+      "title": "Stillwater Physio & Chiropractic Clinic, Banani, Dhaka",
+      "desc": "Gentle physiotherapy and chiropractic care in Banani, Dhaka. Book a calm first assessment with our practitioners.",
+      "tags": [
+        "zejify",
+        "health"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/health-and-medical/stillwater-physio-and-chiropractic-clinic-banani-zh5qtssd84/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "health-and-medical",
+      "slug": "zejify-stillwater-physio-and-chiropractic-banani-dhaka-unhza9oj8t",
+      "title": "Stillwater Physio & Chiropractic, Banani, Dhaka · v1",
+      "desc": "Gentle physiotherapy and chiropractic care in Banani, Dhaka. Book a calm first assessment at Stillwater.",
+      "tags": [
+        "zejify",
+        "health"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/health-and-medical/stillwater-physio-and-chiropractic-banani-dhaka-unhza9oj8t/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "health-and-medical",
+      "slug": "zejify-stillwater-physio-and-chiropractic-banani-dhaka-zyy1fn0a2q",
+      "title": "Stillwater Physio & Chiropractic, Banani, Dhaka · v2",
+      "desc": "Gentle physiotherapy and chiropractic care in Banani, Dhaka. Book an assessment, see transparent prices and meet our practitioners.",
+      "tags": [
+        "zejify",
+        "health"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/health-and-medical/stillwater-physio-and-chiropractic-banani-dhaka-zyy1fn0a2q/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "home-and-local-services",
+      "slug": "zejify-autofix-garage-tejgaon-06dm15rc21",
+      "title": "AutoFix Garage Tejgaon",
+      "desc": "AutoFix Garage in Tejgaon, Dhaka: engine repair, brakes, AC, denting and painting, oil change. Fixed prices, clear quotes and emergency call-outs.",
+      "tags": [
+        "zejify",
+        "home"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/home-and-local-services/autofix-garage-tejgaon-06dm15rc21/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "home-and-local-services",
+      "slug": "zejify-freshnest-cthdhfo044",
+      "title": "FreshNest · v1",
+      "desc": "Friendly, spotless home cleaning in Dhanmondi, Gulshan and Banani, Dhaka. Insured cleaners, same-day booking and fixed prices.",
+      "tags": [
+        "zejify",
+        "home"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/home-and-local-services/freshnest-cthdhfo044/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "home-and-local-services",
+      "slug": "zejify-freshnest-uuzmiu5t2x",
+      "title": "FreshNest · v2",
+      "desc": "Friendly, spotless home cleaning in Dhanmondi, Gulshan and Banani. Regular, deep and move-out cleans with fixed prices. Book online or call us.",
+      "tags": [
+        "zejify",
+        "home"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/home-and-local-services/freshnest-uuzmiu5t2x/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "home-and-local-services",
+      "slug": "zejify-freshnest-cleaning-er92l29i1f",
+      "title": "FreshNest Cleaning",
+      "desc": "Regular, deep and kitchen cleaning for homes in Uttara, Dhaka. Trained, background-checked staff, fixed prices and booking in three simple steps.",
+      "tags": [
+        "zejify",
+        "home"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/home-and-local-services/freshnest-cleaning-er92l29i1f/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "home-and-local-services",
+      "slug": "zejify-purehome-care-qosajg2i10",
+      "title": "PureHome Care",
+      "desc": "Family-run weekly home cleaning, bathroom and kitchen deep cleans, and eco-friendly products in Dhanmondi and Mohammadpur. Simple monthly plans. Book now.",
+      "tags": [
+        "zejify",
+        "home"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/home-and-local-services/purehome-care-qosajg2i10/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "home-and-local-services",
+      "slug": "zejify-sparklepro-services-h98rlu3kg",
+      "title": "SparklePro Services",
+      "desc": "Office cleaning, carpet and sofa shampoo, and move-in/move-out cleaning in Gulshan and Banani. Vetted, insured cleaners, fixed prices and a free quote.",
+      "tags": [
+        "zejify",
+        "home"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/home-and-local-services/sparklepro-services-h98rlu3kg/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "personal-and-publishing",
+      "slug": "zejify-farhan-kabir-nuzvhnnm4q",
+      "title": "Farhan Kabir",
+      "desc": "Farhan Kabir is a UI designer in Dhaka, designing clear, useful interfaces for apps and websites. See skills, experience, selected projects and get in touch.",
+      "tags": [
+        "zejify",
+        "personal"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/personal-and-publishing/farhan-kabir-nuzvhnnm4q/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "personal-and-publishing",
+      "slug": "zejify-shapla-print-house-7ix3yaccm",
+      "title": "Shapla Print House",
+      "desc": "Shapla Print House in Nilkhet, Dhaka: wedding cards, business cards, banners and books. Sample prices, paper and finish options, how an order works, and a quote in one form.",
+      "tags": [
+        "zejify",
+        "personal"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/personal-and-publishing/shapla-print-house-7ix3yaccm/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "professional-services",
+      "slug": "zejify-arden-and-vale-g6qa5v678",
+      "title": "Arden and Vale · v1",
+      "desc": "Arden and Vale is a family law firm in Dhaka. Divorce, custody, maintenance and family property, with a free case review and clear fees. Book your consultation today.",
+      "tags": [
+        "zejify",
+        "professional services"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/professional-services/arden-and-vale-g6qa5v678/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "professional-services",
+      "slug": "zejify-arden-and-vale-u0pnsm5i5",
+      "title": "Arden and Vale · v2",
+      "desc": "Arden and Vale is a family law firm in Dhaka handling divorce, custody, maintenance and property settlements. Book a free case review.",
+      "tags": [
+        "zejify",
+        "professional services"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/professional-services/arden-and-vale-u0pnsm5i5/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "professional-services",
+      "slug": "zejify-leaf-and-loam-bj8vb6al34",
+      "title": "Leaf & Loam",
+      "desc": "Leaf & Loam is an indoor plant shop in Gulshan, Dhaka. Healthy plants, care plans, workshops and delivery across the city.",
+      "tags": [
+        "zejify",
+        "professional services"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/professional-services/leaf-and-loam-bj8vb6al34/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "professional-services",
+      "slug": "zejify-ledgerly-7h4bhrsb15",
+      "title": "Ledgerly",
+      "desc": "Ledgerly is a Dhaka accounting firm for small businesses: bookkeeping, VAT and tax filing, payroll and CFO advice, with clear monthly packages.",
+      "tags": [
+        "zejify",
+        "professional services"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/professional-services/ledgerly-7h4bhrsb15/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "real-estate-and-construction",
+      "slug": "zejify-atelier-noor-6uzyttkz20",
+      "title": "Atelier Noor · v1",
+      "desc": "Atelier Noor designs considered homes and boutique hotels: architecture, interiors, planning and project management, from first sketch to final room.",
+      "tags": [
+        "zejify",
+        "real estate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/real-estate-and-construction/atelier-noor-6uzyttkz20/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "real-estate-and-construction",
+      "slug": "zejify-atelier-noor-8pqrun1r2p",
+      "title": "Atelier Noor · v2",
+      "desc": "Atelier Noor designs considered homes and boutique hotels: architecture, interiors, planning and project management, shaped with care from first sketch to final detail.",
+      "tags": [
+        "zejify",
+        "real estate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/real-estate-and-construction/atelier-noor-8pqrun1r2p/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "real-estate-and-construction",
+      "slug": "zejify-forma-build-7vgozu242y",
+      "title": "Forma Build",
+      "desc": "Forma Build designs and builds homes, extensions and commercial buildings across Europe. Completed projects, clear pricing and a free quote within 48 hours.",
+      "tags": [
+        "zejify",
+        "real estate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/real-estate-and-construction/forma-build-7vgozu242y/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "real-estate-and-construction",
+      "slug": "zejify-freshnest-renovations-ghh4bjs76m",
+      "title": "FreshNest Renovations",
+      "desc": "FreshNest Renovations transforms kitchens, bathrooms and full flats across Dhaka. See our before and after projects, follow our clear process and request a free quote.",
+      "tags": [
+        "zejify",
+        "real estate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/real-estate-and-construction/freshnest-renovations-ghh4bjs76m/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "real-estate-and-construction",
+      "slug": "zejify-keystone-homes-1frmkdn497",
+      "title": "Keystone Homes · v1",
+      "desc": "Keystone Homes sells and rents flats in Gulshan, Dhaka. Search verified listings with clear prices, meet our agents and talk to us today.",
+      "tags": [
+        "zejify",
+        "real estate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/real-estate-and-construction/keystone-homes-1frmkdn497/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "real-estate-and-construction",
+      "slug": "zejify-keystone-homes-posz3mig4l",
+      "title": "Keystone Homes · v2",
+      "desc": "Keystone Homes sells and rents flats in Gulshan, Dhaka. Search verified listings, see clear prices and talk to a local agent.",
+      "tags": [
+        "zejify",
+        "real estate"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/real-estate-and-construction/keystone-homes-posz3mig4l/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "religion-and-community",
+      "slug": "zejify-clean-water-bangladesh-8bxtxqwj5c",
+      "title": "Clean Water Bangladesh · v1",
+      "desc": "Clean Water Bangladesh builds tube wells in coastal villages since 2009. See where your donation goes, the impact so far, and how to give.",
+      "tags": [
+        "zejify",
+        "religion"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/religion-and-community/clean-water-bangladesh-8bxtxqwj5c/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "religion-and-community",
+      "slug": "zejify-clean-water-bangladesh-hmu36d6j3k",
+      "title": "Clean Water Bangladesh · v2",
+      "desc": "Clean Water Bangladesh builds tube wells in coastal villages since 2009. See where every donation goes, the impact by year, and how to give once, monthly or by sponsoring a well.",
+      "tags": [
+        "zejify",
+        "religion"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/religion-and-community/clean-water-bangladesh-hmu36d6j3k/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "religion-and-community",
+      "slug": "zejify-clean-water-bangladesh-lk49bze63d",
+      "title": "Clean Water Bangladesh · v3",
+      "desc": "Clean Water Bangladesh builds tube wells in coastal villages since 2009. See our impact, where every donation goes, village stories and how to donate.",
+      "tags": [
+        "zejify",
+        "religion"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/religion-and-community/clean-water-bangladesh-lk49bze63d/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "religion-and-community",
+      "slug": "zejify-riverside-live-two-nights-of-music-by-hatirjheel-1r9c1sw21r",
+      "title": "Riverside Live Two Nights of Music by Hatirjheel Lake, 12–13",
+      "desc": "Riverside Live is a two-night music festival by Hatirjheel Lake on 12 and 13 February. Get your passes, see the lineup and find out how to get there.",
+      "tags": [
+        "zejify",
+        "religion"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/religion-and-community/riverside-live-two-nights-of-music-by-hatirjheel-1r9c1sw21r/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "religion-and-community",
+      "slug": "zejify-riverside-live-two-night-music-festival-by-hatir-3mojie7g2t",
+      "title": "Riverside Live · Two-Night Music Festival by Hatirjheel Lake",
+      "desc": "Riverside Live is a two-night music festival by Hatirjheel Lake, 12–13 February. See the line-up, schedule, ticket options and venue map.",
+      "tags": [
+        "zejify",
+        "religion"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/religion-and-community/riverside-live-two-night-music-festival-by-hatir-3mojie7g2t/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "religion-and-community",
+      "slug": "zejify-sundarbans-tiger-trust-ukbcrk8x4d",
+      "title": "Sundarbans Tiger Trust",
+      "desc": "Sundarbans Tiger Trust protects Bengal tigers and the mangrove forests they depend on. See our work, our impact and how you can give today.",
+      "tags": [
+        "zejify",
+        "religion"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/religion-and-community/sundarbans-tiger-trust-ukbcrk8x4d/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-hearth-and-home-anzxjmnc7",
+      "title": "Hearth & Home · v1",
+      "desc": "Handmade home decor from our local workshop: cushions, vases, lamps and wall art, with fast delivery, cash on delivery and easy returns.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/hearth-and-home-anzxjmnc7/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-hearth-and-home-dthxzv3g10",
+      "title": "Hearth & Home · v2",
+      "desc": "Handmade home decor from our local studio: cushions, vases, throws and lamps. Fast delivery, cash on delivery and 30-day returns.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/hearth-and-home-dthxzv3g10/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-jute-and-jewel-vfc6fur244",
+      "title": "Jute & Jewel",
+      "desc": "Jute & Jewel makes colourful jute rugs, embroidered cushions and hand-painted wall art with Bangladeshi artisans. Shop handmade home decor, get interior styling help, or visit our Gulshan showroom.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/jute-and-jewel-vfc6fur244/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-kantha-house-j1hpy06h8k",
+      "title": "Kantha House",
+      "desc": "Kantha House is a home decor shop in Gulshan, Dhaka, selling handmade kantha quilts, cushions, brass lamps and jute rugs. Shop online or visit our showroom.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/kantha-house-j1hpy06h8k/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-maison-amber-jf5p2w793n",
+      "title": "Maison Amber",
+      "desc": "Maison Amber is a premium home decor and interior styling studio in Dhaka. Designer lamps, mirrors, rugs and accent furniture, plus full room makeovers and consultations.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/maison-amber-jf5p2w793n/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-mati-studio-8dl2at4021",
+      "title": "Mati Studio · v1",
+      "desc": "Mati Studio in Dhanmondi, Dhaka makes handmade ceramics and runs wheel-throwing classes. Shop cards, jewellery, home pieces and gift wrap, or book a class.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/mati-studio-8dl2at4021/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-mati-studio-fvvgkap62f",
+      "title": "Mati Studio · v2",
+      "desc": "Mati Studio in Dhanmondi, Dhaka: handmade cups, bowls and vases, plus beginner wheel-throwing classes. Visit the studio or order online.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/mati-studio-fvvgkap62f/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-nest-and-loom-8z9w9xxfz",
+      "title": "Nest & Loom · v1",
+      "desc": "Nest & Loom is a home decor studio in Dhaka making handmade cushions, lamps, rugs and wall art. Shop featured collections, get free styling advice and order by WhatsApp.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/nest-and-loom-8z9w9xxfz/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-nest-and-loom-kxq5m6um37",
+      "title": "Nest & Loom · v2",
+      "desc": "Handmade cushions, lamps, rugs and wall art from Nest & Loom, a home decor studio in Dhaka. Styling advice and fast delivery across the city.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/nest-and-loom-kxq5m6um37/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-nest-and-loom-op4xtm5j4x",
+      "title": "Nest & Loom · v3",
+      "desc": "Nest & Loom is a home decor studio in Dhaka making handmade cushions, lamps, rugs and wall art. Shop the pieces, meet the makers, or get free styling advice.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/nest-and-loom-op4xtm5j4x/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-nest-and-loom-qxyx28zb6c",
+      "title": "Nest & Loom · v4",
+      "desc": "Nest & Loom is a home decor studio in Dhaka. Shop handmade cushions, lamps, rugs and wall art, get free styling advice, and meet the makers behind every piece.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/nest-and-loom-qxyx28zb6c/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-petal-and-vow-1xxw1hyw27",
+      "title": "Petal & Vow",
+      "desc": "Petal & Vow designs romantic wedding flowers in Sylhet: bridal bouquets, ceremony arches and table styling, with clear packages and recent weddings to see.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/petal-and-vow-1xxw1hyw27/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-pulse-studio-4i06egg54i",
+      "title": "Pulse Studio · v1",
+      "desc": "Pulse Studio is a boutique indoor cycling and strength studio in Gulshan, Dhaka, open 6am to 10pm every day. Try your first class free.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/pulse-studio-4i06egg54i/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-pulse-studio-lwij6m3m1v",
+      "title": "Pulse Studio · v2",
+      "desc": "Boutique indoor cycling, strength and mobility classes in Gulshan, Dhaka. Open 6am–10pm daily. Your first class is free.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/pulse-studio-lwij6m3m1v/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "shop-and-e-commerce",
+      "slug": "zejify-pulse-studio-zjkeip9u33",
+      "title": "Pulse Studio · v3",
+      "desc": "Pulse Studio is a boutique indoor cycling and strength studio in Gulshan, Dhaka. Open 6am to 10pm every day. Your first class is free.",
+      "tags": [
+        "zejify",
+        "shop"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/shop-and-e-commerce/pulse-studio-zjkeip9u33/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-hope-for-haor-ojv014xw4k",
+      "title": "Hope for Haor",
+      "desc": "Hope for Haor supports flood-hit families in Sunamganj with food, shelter and recovery. See our work, this year's goal and how to donate by bKash.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/hope-for-haor-ojv014xw4k/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-northfold-studio-9gt1dv6k57",
+      "title": "Northfold Studio · v1",
+      "desc": "Northfold Studio designs branding, websites, SEO, ads and content for startups that need to look credible and get found. Start a project with a free first call.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/northfold-studio-9gt1dv6k57/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-northfold-studio-wol0h02g6h",
+      "title": "Northfold Studio · v2",
+      "desc": "Northfold Studio designs brands and websites for startups, from first call to launch and growth. Sample pricing and contact details shown on this page.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/northfold-studio-wol0h02g6h/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-pixel-and-pine-753ejjgs1p",
+      "title": "Pixel & Pine · v1",
+      "desc": "Pixel & Pine is a web design and branding studio for small businesses. Websites, logos and monthly care plans, with clear prices and a free first call.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/pixel-and-pine-753ejjgs1p/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-pixel-and-pine-ydju2vf5z",
+      "title": "Pixel & Pine · v2",
+      "desc": "Pixel & Pine designs websites and brands for small businesses. Clear process, fixed prices, and care plans so your site keeps working after launch.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/pixel-and-pine-ydju2vf5z/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-pixel-north-bfa913so2w",
+      "title": "Pixel North",
+      "desc": "Pixel North is a creative digital agency in Dhaka. We build brand identities, websites, apps and social campaigns that get noticed and get results.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/pixel-north-bfa913so2w/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-pixelhaat-8ecs9bv61a",
+      "title": "Pixelhaat",
+      "desc": "Pixelhaat is a creative digital agency in Gulshan, Dhaka, doing brand identity, websites, social campaigns and motion design for startups and local brands since 2017.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/pixelhaat-8ecs9bv61a/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-replyhub-one-shared-inbox-for-your-shop-s-custom-qyta3tqi52",
+      "title": "Replyhub one shared inbox for your shop's customer support",
+      "desc": "Replyhub gathers your shop's email, chat and order questions in one shared inbox. Start a free 14-day trial. No card needed.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/replyhub-one-shared-inbox-for-your-shop-s-custom-qyta3tqi52/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-replywise-kpjjnbag6",
+      "title": "Replywise",
+      "desc": "Replywise is an AI chatbot that answers customer messages for small online shops in Bangladesh, 24 hours a day. Start free and reply faster.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/replywise-kpjjnbag6/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-replywise-ai-replies-for-your-shop-s-customer-me-e64j93dk1a",
+      "title": "Replywise AI replies for your shop's customer messages",
+      "desc": "Replywise is an AI chatbot that answers customer messages for small online shops in Bangladesh, 24 hours a day. Start free.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/replywise-ai-replies-for-your-shop-s-customer-me-e64j93dk1a/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-shipfast-code-review-ci-and-deploy-previews-for-4i7lxz829",
+      "title": "Shipfast Code review, CI and deploy previews for small teams · v1",
+      "desc": "Shipfast gives small software teams code review, CI and a deploy preview for every pull request, so code ships faster. Start free.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/shipfast-code-review-ci-and-deploy-previews-for-4i7lxz829/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-shipfast-code-review-ci-and-deploy-previews-for-ufmi7b3b1h",
+      "title": "Shipfast code review, CI and deploy previews for small teams · v2",
+      "desc": "Shipfast helps small software teams ship code faster with code review, CI and deploy previews. Start free and merge your first pull request today.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/shipfast-code-review-ci-and-deploy-previews-for-ufmi7b3b1h/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-tanvir-ahmed-bp6fj41r1f",
+      "title": "Tanvir Ahmed",
+      "desc": "Tanvir Ahmed is a product designer in Dhaka working with startups on apps, websites and product systems. See selected work, services and what clients say.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/tanvir-ahmed-bp6fj41r1f/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "tech-and-digital",
+      "slug": "zejify-tanvir-islam-riot98l825",
+      "title": "Tanvir Islam",
+      "desc": "Tanvir Islam is a freelance full-stack web developer in Dhaka building fast websites and web apps with React and Node.",
+      "tags": [
+        "zejify",
+        "tech"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/tech-and-digital/tanvir-islam-riot98l825/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "travel-and-hospitality",
+      "slug": "zejify-canopy-eco-lodge-55qsp3ezh",
+      "title": "Canopy Eco Lodge · v1",
+      "desc": "A small eco-lodge in the hills of Bandarban, with treehouse rooms, guided forest walks and simple local dining. Book a quiet, natural stay.",
+      "tags": [
+        "zejify",
+        "travel"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/travel-and-hospitality/canopy-eco-lodge-55qsp3ezh/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "travel-and-hospitality",
+      "slug": "zejify-canopy-eco-lodge-dcr4qoro2s",
+      "title": "Canopy Eco Lodge · v2",
+      "desc": "A small eco-lodge in the hills of Bandarban, with treehouse rooms, guided forest walks and quiet evenings under the canopy. Check availability and plan your stay.",
+      "tags": [
+        "zejify",
+        "travel"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/travel-and-hospitality/canopy-eco-lodge-dcr4qoro2s/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "travel-and-hospitality",
+      "slug": "zejify-canopy-eco-lodge-tjeugc8e3r",
+      "title": "Canopy Eco Lodge · v3",
+      "desc": "A quiet eco-lodge in the hills of Bandarban with treehouse rooms, guided forest walks and home-grown meals. Book your stay.",
+      "tags": [
+        "zejify",
+        "travel"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/travel-and-hospitality/canopy-eco-lodge-tjeugc8e3r/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "travel-and-hospitality",
+      "slug": "zejify-roam-bengal-e3usnx9o1a",
+      "title": "Roam Bengal · v1",
+      "desc": "Small-group tours from Dhaka to the Sylhet tea hills, the Sundarbans, Cox's Bazar and Bandarban, led by local guides. See packages and plan your trip.",
+      "tags": [
+        "zejify",
+        "travel"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/travel-and-hospitality/roam-bengal-e3usnx9o1a/index.html"
+        }
+      ]
+    },
+    {
+      "cat": "zejify-sites",
+      "group": "travel-and-hospitality",
+      "slug": "zejify-roam-bengal-mzkfs3465",
+      "title": "Roam Bengal · v2",
+      "desc": "Roam Bengal runs guided tours from Dhaka to the Sundarbans, Sylhet, Cox's Bazar and Bandarban. Choose a package, meet your local guide and book your trip.",
+      "tags": [
+        "zejify",
+        "travel"
+      ],
+      "date": "2026-12-08",
+      "pages": [
+        {
+          "label": "Home",
+          "href": "zejify-sites/travel-and-hospitality/roam-bengal-mzkfs3465/index.html"
+        }
+      ]
+    },
     {
       "cat": "niche-sites",
       "slug": "niche-gallery",
@@ -8396,6 +10671,72 @@ window.DESIGNS = {
       {
         "id": "kits",
         "name": "Full section kits"
+      }
+    ],
+    "zejify-sites": [
+      {
+        "id": "index",
+        "name": "Overview"
+      },
+      {
+        "id": "beauty-and-wellness",
+        "name": "Beauty & Wellness"
+      },
+      {
+        "id": "corporate-and-industry",
+        "name": "Corporate & Industry"
+      },
+      {
+        "id": "creative-and-media",
+        "name": "Creative & Media"
+      },
+      {
+        "id": "education",
+        "name": "Education"
+      },
+      {
+        "id": "fitness-and-sports",
+        "name": "Fitness & Sports"
+      },
+      {
+        "id": "food-and-drink",
+        "name": "Food & Drink"
+      },
+      {
+        "id": "health-and-medical",
+        "name": "Health & Medical"
+      },
+      {
+        "id": "home-and-local-services",
+        "name": "Home & Local Services"
+      },
+      {
+        "id": "personal-and-publishing",
+        "name": "Personal & Publishing"
+      },
+      {
+        "id": "professional-services",
+        "name": "Professional Services"
+      },
+      {
+        "id": "real-estate-and-construction",
+        "name": "Real Estate & Construction"
+      },
+      {
+        "id": "religion-and-community",
+        "name": "Religion & Community"
+      },
+      {
+        "id": "shop-and-e-commerce",
+        "name": "Shop & E-commerce"
+      },
+      {
+        "id": "tech-and-digital",
+        "name": "Tech & Digital"
+      },
+      {
+        "id": "travel-and-hospitality",
+        "name": "Travel & Hospitality"
       }
     ]
   }

@@ -137,7 +137,7 @@ section { margin-top: 44px; }
 <script src="designs.js"></script>
 <script>
 const { cats: CATS, items: ITEMS, groups: GROUPS = {} } = window.DESIGNS;
-const COLORS = { 'site-builder': '#6d5dfc', 'site-dashboard': '#111113', 'woocommerce': '#4f5a3a', 'checkout-account': '#0e7490', 'admin-support': '#b45309', 'landing-pages': '#be185d', 'mobile': '#475569', 'docs': '#0f766e', 'local-business': '#c2410c', 'personal-creative': '#7c3aed', 'community': '#0369a1', 'small-shops': '#be123c' };
+const COLORS = { 'zejify-sites': '#5b4bf5', 'site-builder': '#6d5dfc', 'site-dashboard': '#111113', 'woocommerce': '#4f5a3a', 'checkout-account': '#0e7490', 'admin-support': '#b45309', 'landing-pages': '#be185d', 'mobile': '#475569', 'docs': '#0f766e', 'local-business': '#c2410c', 'personal-creative': '#7c3aed', 'community': '#0369a1', 'small-shops': '#be123c' };
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const state = { cat: 'all', q: '', sort: 'cat' };
@@ -180,7 +180,7 @@ function render() {
     const part = (l, label) => l.length ? `<div class="kind">${label}</div><div class="grid">${l.map(card).join('')}</div>` : '';
     html = `<nav class="types" aria-label="Section types">${gs.map(g => `<a href="#t-${g.id}">${esc(g.name)}<span>${g.l.length}</span></a>`).join('')}</nav>`
       + gs.map(g => `<section class="sub" id="t-${g.id}"><div class="sh"><h2>${esc(g.name)}</h2><span class="n">${g.l.length}</span></div>`
-        + (g.id === 'index' ? `<div class="grid">${g.l.map(card).join('')}</div>` : part(g.l.filter(i => i.kind === 'set'), 'Studios & overviews (many sections on one page)') + part(g.l.filter(i => i.kind !== 'set'), 'Single sections'))
+        + (g.id === 'index' || c.id !== 'section-layouts' ? `<div class="grid">${g.l.map(card).join('')}</div>` : part(g.l.filter(i => i.kind === 'set'), 'Studios & overviews (many sections on one page)') + part(g.l.filter(i => i.kind !== 'set'), 'Single sections'))
         + `</section>`).join('');
   }
   else if (state.sort === 'cat') {

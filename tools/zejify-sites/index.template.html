@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zejify Sites — by category</title>
+<meta name="description" content="{{TOTAL}} websites built with Zejify, grouped into {{NCATS}} business categories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#141414;--ink2:#5d5d58;--line:#e3e2dc;--acc:#5b4bf5;--acc-soft:#ecebfe}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1360px,100% - 48px);margin-inline:auto}
+.top{padding:44px 0 26px;display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
+.back{display:inline-flex;gap:6px;align-items:center;font-size:14px;color:var(--ink2);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.top p{margin:10px 0 0;color:var(--ink2);max-width:60ch}
+.search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 14px;width:min(340px,100%)}
+.search svg{width:18px;height:18px;stroke:var(--ink2);fill:none;stroke-width:2;flex:none}
+.search input{border:0;outline:0;padding:12px 0;font:inherit;width:100%;background:none}
+.bar{position:sticky;top:0;z-index:5;background:rgba(246,246,244,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-size:14px;font-weight:500;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;white-space:nowrap}
+.chips a span{color:var(--ink2);margin-left:6px;font-weight:400}
+.chips a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips a.on span{color:#bbb}
+section{padding:40px 0 8px;scroll-margin-top:64px}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sh h2{margin:0;font-size:24px;letter-spacing:-.01em}
+.sh .n{font-size:14px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 10px 30px rgba(0,0,0,.08);transform:translateY(-2px)}
+.shot{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:#ecebe6;border-bottom:1px solid var(--line)}
+.shot iframe{position:absolute;top:0;left:0;width:1440px;height:900px;border:0;transform-origin:0 0;pointer-events:none}
+.ph{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;color:var(--ink2)}
+.body{padding:14px 16px 16px;display:grid;gap:6px}
+.body h3{margin:0;font-size:16px;line-height:1.3}
+.body h3 a{text-decoration:none}
+.body h3 a:hover{text-decoration:underline}
+.body p{margin:0;color:var(--ink2);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:14px;color:var(--ink2)}
+.meta b{color:var(--acc);font-weight:600}
+.empty{padding:60px 0;text-align:center;color:var(--ink2)}
+footer{padding:48px 0;color:var(--ink2);font-size:14px}
+@media (max-width:640px){.wrap{width:calc(100% - 32px)}.grid{grid-template-columns:minmax(0,1fr)}.top{padding-top:28px}}
+</style>
+</head>
+<body>
+<div class="wrap top">
+  <div>
+    <a class="back" href="../index.html#zejify-sites">← Design Library</a>
+    <h1>Zejify sites</h1>
+    <p>{{TOTAL}} websites built with Zejify, grouped into {{NCATS}} business categories. Each opens in a new tab with all its pages.</p>
+  </div>
+  <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search sites" aria-label="Search sites"></label>
+</div>
+<div class="bar"><nav class="wrap chips" id="chips" aria-label="Categories"></nav></div>
+<main class="wrap" id="out"></main>
+<footer class="wrap">Built with Zejify · part of the Design Library</footer>
+<script>
+const CATS=/*CATS*/[];
+const SITES=/*SITES*/[];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+let q='';
+const ro=new ResizeObserver(es=>es.forEach(e=>{const f=e.target.querySelector('iframe');if(f)f.style.transform=`scale(${e.contentRect.width/1440})`}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const f=e.target.querySelector('iframe');f.onload=()=>{const p=e.target.querySelector('.ph');if(p)p.remove()};f.src=f.dataset.src}),{rootMargin:'300px'});
+function render(){
+  const l=SITES.filter(s=>!q||(s.t+' '+s.d+' '+s.cat).toLowerCase().includes(q));
+  const cs=CATS.filter(c=>l.some(s=>s.cat===c.id));
+  $('#chips').innerHTML=cs.map(c=>`<a href="#${c.id}">${esc(c.name)}<span>${l.filter(s=>s.cat===c.id).length}</span></a>`).join('');
+  $('#out').innerHTML=cs.length?cs.map(c=>{const ss=l.filter(s=>s.cat===c.id);return `<section id="${c.id}"><div class="sh"><h2>${esc(c.name)}</h2><span class="n">${ss.length} site${ss.length>1?'s':''}</span></div><div class="grid">${ss.map(s=>`<article class="card"><a class="shot" href="${s.h}" target="_blank" rel="noopener" aria-label="Open ${esc(s.t)}"><span class="ph">Loading preview…</span><iframe data-src="${s.h}" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></a><div class="body"><h3><a href="${s.h}" target="_blank" rel="noopener">${esc(s.t)}</a></h3><p>${esc(s.d)}</p><div class="meta"><b>${s.p}</b> page${s.p>1?'s':''}</div></div></article>`).join('')}</div></section>`}).join(''):`<p class="empty">No sites match “${esc(q)}”.</p>`;
+  document.querySelectorAll('.shot').forEach(s=>{ro.observe(s);io.observe(s)});
+  spy();
+}
+const chipIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('#chips a').forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on)a.scrollIntoView({block:'nearest',inline:'nearest'})})}}),{rootMargin:'-80px 0px -70% 0px'});
+function spy(){chipIO.disconnect();document.querySelectorAll('main section').forEach(s=>chipIO.observe(s))}
+$('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
+render();
+</script>
+</body>
+</html>

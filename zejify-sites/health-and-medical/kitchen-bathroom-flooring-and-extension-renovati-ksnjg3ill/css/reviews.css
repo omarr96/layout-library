@@ -1,0 +1,131 @@
+/* Breadcrumbs (made by code, fast.ts crumbsFor) */
+.zj-crumbs { padding: var(--space-4) 0 0; font-size: var(--text-sm); }
+.zj-crumbs ol { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.zj-crumbs li { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-muted); }
+.zj-crumbs li + li::before { content: '›'; opacity: 0.6; }
+.zj-crumbs a { color: inherit; text-decoration: none; }
+.zj-crumbs a:hover, .zj-crumbs a:focus-visible { color: var(--color-text); text-decoration: underline; }
+.zj-crumbs [aria-current] { color: var(--color-text); }
+/* Page heading */
+.s-reviews-hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;background:var(--color-overlay);color:var(--color-on-overlay);overflow:hidden}
+.s-reviews-hero__photo,.s-reviews-hero__shade{position:absolute;inset:0}
+.s-reviews-hero__photo img{width:100%;height:100%;object-fit:cover;display:block}
+.s-reviews-hero__shade{background:linear-gradient(to top,color-mix(in srgb,var(--color-overlay) 88%,transparent),color-mix(in srgb,var(--color-overlay) 55%,transparent) 60%,color-mix(in srgb,var(--color-overlay) 45%,transparent))}
+.s-reviews-hero__inner{position:relative;padding-top:140px;padding-bottom:var(--space-8);display:flex;flex-direction:column;gap:var(--space-6)}
+.s-reviews-hero__words{max-width:46rem}
+.s-reviews-hero h1{color:var(--color-on-overlay);margin:0 0 var(--space-4)}
+.s-reviews-hero__line{font-size:var(--text-lg);color:var(--color-on-overlay);margin:0 0 var(--space-5);max-width:36rem}
+.s-reviews-hero__actions{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+.s-reviews-hero__proof{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin:0;padding-top:var(--space-4);border-top:1px solid color-mix(in srgb,var(--color-on-overlay) 40%,transparent);max-width:34rem;font-size:var(--text-base)}
+.s-reviews-hero__stars{color:var(--color-primary);letter-spacing:0.15em;font-size:var(--text-lg)}
+@media (max-width:760px){.s-reviews-hero__actions .btn{width:100%;justify-content:center}}
+
+/* Customer reviews */
+.s-reviews-reviews{padding-block:var(--space-9);background:var(--color-background)}
+.s-reviews-reviews__head{margin-bottom:var(--space-7)}.s-reviews-reviews__head h2{max-width:20ch}
+.s-reviews-reviews__head em{color:var(--color-primary-ink)}
+.s-reviews-reviews__layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:var(--space-7);align-items:start}
+.s-reviews-reviews__summary{position:sticky;top:var(--space-5);padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-4);background:var(--color-accent);color:var(--color-on-accent)}
+.s-reviews-reviews__summary .eyebrow{color:var(--color-on-accent)}
+.s-reviews-reviews__score span{font-family:var(--font-heading);font-size:var(--text-6xl);line-height:1}
+.s-reviews-reviews__score small{margin-left:var(--space-2);font-size:var(--text-base)}
+.s-reviews-reviews__summary .s-reviews-reviews__stars{color:var(--color-primary)}
+.s-reviews-reviews__filters{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.s-reviews-reviews__filters .btn[aria-pressed=false]{color:var(--color-on-accent);border-color:var(--color-on-accent)}
+.s-reviews-reviews__list{display:grid;gap:var(--space-5)}
+.s-reviews-reviews__item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:var(--space-5);align-items:center;border-bottom:1px solid var(--color-border);padding-bottom:var(--space-5);transition:opacity .3s ease}
+.s-reviews-reviews__item[hidden]{display:none}
+.s-reviews-reviews__item img{width:100%;aspect-ratio:4/3;object-fit:cover; border-radius: var(--img-radius, var(--img-radius))}
+.s-reviews-reviews__item div{display:grid;gap:var(--space-3)}
+.s-reviews-reviews__item .s-reviews-reviews__stars{color:var(--color-primary-ink);letter-spacing:.1em}
+.s-reviews-reviews__item blockquote{margin:0;font-family:var(--font-heading);font-size:var(--text-xl)}
+@media (max-width:1024px){.s-reviews-reviews__layout{grid-template-columns:1fr}.s-reviews-reviews__summary{position:static}}
+@media (max-width:760px){.s-reviews-reviews__item{grid-template-columns:1fr}}
+
+/* Featured project story */
+.s-reviews-featured{background:var(--color-overlay);color:var(--color-on-overlay);padding:var(--space-9) 0}
+.s-reviews-featured__grid{display:grid;grid-template-columns:1.15fr 1fr;gap:var(--space-8);align-items:center}
+.s-reviews-featured__slider{margin:0;width:100%;aspect-ratio:3/2;border-radius:var(--img-radius);overflow:hidden}
+.s-reviews-featured__note{margin:var(--space-3) 0 0;font-size:var(--text-sm);color:var(--color-border)}
+.s-reviews-featured .eyebrow{color:var(--color-primary)}
+.s-reviews-featured h2{color:var(--color-on-overlay);margin:var(--space-2) 0 var(--space-4)}
+.s-reviews-featured__para{max-width:52ch;color:var(--color-border);margin:0 0 var(--space-5)}
+.s-reviews-featured__quote{margin:0 0 var(--space-6);padding-left:var(--space-5);border-left:3px solid var(--color-primary)}
+.s-reviews-featured__quote p{font-family:var(--font-heading);font-size:var(--text-xl);margin:0 0 var(--space-2);color:var(--color-on-overlay)}
+.s-reviews-featured__quote cite{font-style:normal;font-size:var(--text-sm);color:var(--color-border)}
+.s-reviews-featured__stats{list-style:none;margin:0;padding:var(--space-5) 0 0;border-top:1px solid var(--color-accent);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4)}
+.s-reviews-featured__stats strong{display:block;font-family:var(--font-heading);font-size:var(--text-3xl);font-weight:400;color:var(--color-primary)}
+.s-reviews-featured__stats span{font-size:var(--text-sm);color:var(--color-border)}
+@media (max-width:1024px){.s-reviews-featured__grid{grid-template-columns:1fr;gap:var(--space-6)}}
+@media (max-width:760px){.s-reviews-featured{padding:var(--space-7) 0}}
+
+/* Consultation call to action */
+.s-reviews-cta {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  padding-block: var(--space-9); border-radius: var(--btn-radius); text-transform: var(--btn-case); letter-spacing: var(--btn-tracking)}
+.s-reviews-cta .s-reviews-cta__inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--space-7);
+  align-items: center;
+}
+.s-reviews-cta h2 {
+  line-height: 1.05;
+  color: var(--color-on-primary);
+  margin: 0;
+}
+.s-reviews-cta mark {
+  --kit-accent: var(--color-on-primary);
+  color: var(--color-on-overlay);
+}
+.s-reviews-cta .s-reviews-cta__action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+.s-reviews-cta .s-reviews-cta__btn {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+.s-reviews-cta .s-reviews-cta__btn:hover,
+.s-reviews-cta .s-reviews-cta__btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.s-reviews-cta .s-reviews-cta__contact {
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--color-on-primary);
+}
+@media (max-width: 1024px) {
+  .s-reviews-cta .s-reviews-cta__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+@media (max-width: 760px) {
+  .s-reviews-cta { padding-block: var(--space-8); text-transform: var(--btn-case); letter-spacing: var(--btn-tracking)}
+}
+/* Component kit (componentKit.ts): elements made by code, switched on with data-kit. */
+/* kit:before-after */
+:where([data-kit="before-after"]) { margin: 0; border-radius: var(--img-radius, var(--radius-lg)); }
+[data-kit="before-after"] { --pos: 50%; position: relative; display: block; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
+[data-kit="before-after"] > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-kit="before-after"] > img[data-after] { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--pos)); }
+[data-kit="before-after"] > [data-label] { position: absolute; top: var(--space-4); z-index: 2; padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--color-overlay, var(--color-text)); color: var(--color-background); font-size: var(--text-xs); letter-spacing: 0.08em; text-transform: uppercase; pointer-events: none; }
+[data-kit="before-after"] > [data-label="before"] { left: var(--space-4); }
+[data-kit="before-after"] > [data-label="after"] { right: var(--space-4); }
+[data-kit="before-after"] .zj-ba-range { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; -webkit-appearance: none; appearance: none; }
+[data-kit="before-after"] .zj-ba-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); z-index: 2; width: 2px; transform: translateX(-50%); background: var(--color-background); pointer-events: none; }
+[data-kit="before-after"] .zj-ba-handle > span { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--color-background); color: var(--color-text); box-shadow: var(--shadow-md); transition: transform 200ms ease; }
+[data-kit="before-after"] .zj-ba-handle svg { width: 22px; height: 22px; }
+[data-kit="before-after"]:hover .zj-ba-handle > span { transform: translate(-50%, -50%) scale(1.06); }
+[data-kit="before-after"] .zj-ba-range:focus-visible + .zj-ba-handle > span { outline: 2px solid var(--color-primary); outline-offset: 3px; }
+/* kit:highlight */
+mark[data-kit="highlight"], [data-kit="highlight"] { padding: 0 0.12em; margin: 0 -0.04em; color: inherit; background-color: transparent; background-image: linear-gradient(color-mix(in srgb, var(--kit-accent, var(--color-accent)) 45%, transparent), color-mix(in srgb, var(--kit-accent, var(--color-accent)) 45%, transparent)); background-repeat: no-repeat; background-position: 0 88%; background-size: 100% 42%; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-kit="highlight"].zj-kit-ready { transition: background-size 900ms cubic-bezier(0.2, 0.7, 0.2, 1) 150ms; }
+  [data-kit="highlight"].zj-kit-ready:not(.zj-on) { background-size: 0% 42%; }
+}
