@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Site settings · Feature docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 9h9l4 4v10H10z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--soft:#f7f7fb;--line:#e7e7ef;--ink:#17171f;--body:#3b3b4a;--mute:#6b6b7b;--acc:#4f46e5;--acc-soft:#eef0ff;--code:#f2f2f7;--top:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 20px)}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+code{font:500 max(14px,.86em)/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--code);color:#2b2b8f;padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;white-space:nowrap;flex:none;align-items:center;gap:10px;font-weight:700;color:var(--ink);font-size:16px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--mute);width:280px;cursor:text}
+.search:focus-within{border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.search input{border:0;background:none;outline:0;font:inherit;font-size:15px;color:var(--ink);flex:1;min-width:0}
+kbd{font:500 12px/1 "JetBrains Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:3px 6px;background:#fff;color:var(--mute)}
+.menu{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;flex:none}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);border-radius:2px;content:"";transition:.2s}
+.menu span{top:18px}.menu span::before{left:0;right:0;top:-6px}.menu span::after{left:0;right:0;top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr) 240px;max-width:1440px;margin:0 auto}
+.side,.toc{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow:auto;padding:32px 20px}
+.side{border-right:1px solid var(--line)}
+.side-h,.toc-h{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.side ul,.toc ul{list-style:none;margin:0;padding:0}
+.side>ul>li>a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-weight:500;font-size:15px}
+.side>ul>li>a:hover{background:var(--soft);text-decoration:none}
+.side li.cur>a{background:var(--acc-soft);color:var(--acc);font-weight:600}
+.side .sub{margin:6px 0 10px 12px;border-left:1px solid var(--line)}
+.side .sub a{display:block;padding:5px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.side .sub a:hover,.toc a:hover{color:var(--ink);text-decoration:none}
+.side .sub a.on{color:var(--acc);font-weight:600;border-left:2px solid var(--acc);margin-left:-1px}
+.side-foot{margin:24px 0 0;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mute)}
+.toc{padding-left:8px}
+.toc li a{display:block;padding:4px 0 4px 12px;font-size:14px;line-height:1.45;color:var(--mute);border-left:2px solid transparent}
+.toc li.l3 a{padding-left:24px}
+.toc a.on{color:var(--acc);border-left-color:var(--acc);font-weight:500}
+
+.doc{padding:40px 56px 120px;min-width:0;max-width:900px}
+.doc h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 12px}
+.meta{display:inline-block;margin:0 0 28px;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.5}
+.meta em{font-style:normal}
+.doc h2{font-size:26px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:56px 0 14px}
+.doc h3{font-size:19px;color:var(--ink);margin:36px 0 10px}
+.doc h4{font-size:16px;color:var(--ink);margin:26px 0 8px}
+.doc h2,.doc h3,.doc h4{position:relative}
+.anchor{position:absolute;left:-1.1em;opacity:0;color:var(--mute);font-weight:400;padding-right:.3em}
+h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:1}
+.anchor:hover{text-decoration:none;color:var(--acc)}
+.doc p{margin:0 0 16px}
+.doc strong{color:var(--ink);font-weight:600}
+.doc hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+.doc ul,.doc ol{margin:0 0 18px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--acc)}
+.doc li ul,.doc li ol{margin:6px 0 4px}
+.arr{color:var(--mute)}
+
+.tbl{overflow-x:auto;margin:8px 0 24px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+th{text-align:left;background:var(--soft);color:var(--ink);font-weight:600;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:500;width:26%;min-width:150px}
+table.num td:first-child{width:44px;min-width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+table.num td:nth-child(2){color:var(--ink);font-weight:500;width:36%}
+table.num td:nth-child(2)~td{font-weight:400}
+tr.hl td{background:#fafaff}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+
+/* callout for the "one rule" paragraph */
+.doc p.rule{background:var(--acc-soft);border:1px solid #dcdffd;border-radius:12px;padding:16px 20px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:28px 0}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--body);transition:.2s}
+.card:hover{text-decoration:none;border-color:var(--acc);box-shadow:0 10px 30px -18px rgba(79,70,229,.5);transform:translateY(-2px)}
+.card b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.card span{font-size:15px;line-height:1.55;color:var(--mute);display:block}
+.card i{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+
+mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
+.dim{opacity:.25}
+.nohit{color:var(--mute);font-style:italic}
+
+@media (max-width:1180px){.wrap{grid-template-columns:240px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  :root{--top:56px}
+  .top{padding:0 14px;gap:10px}
+  .menu{display:block}
+  .crumb{display:none}
+  .search{width:auto;flex:1;min-width:0;max-width:none}
+  .search input{font-size:16px}
+  .search kbd{display:none}
+  .wrap{display:block}
+  .side{position:fixed;inset:var(--top) 0 0 0;max-height:none;align-self:stretch;background:#fff;z-index:15;border-right:0;padding:24px 20px;transform:translateX(-100%);transition:transform .25s;visibility:hidden}
+  .side.open{transform:none;visibility:visible}
+  .doc{padding:28px 18px 80px}
+  .doc h1{font-size:30px}
+  .doc h2{font-size:22px;margin-top:44px}
+  .anchor{display:none}
+  td:first-child{min-width:120px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Feature docs</a>
+  <span class="crumb">/ Site settings</span>
+  <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><kbd>/</kbd></label>
+</header>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Docs"><p class="side-h">Features</p><ul><li><a href="index.html">Overview</a></li><li class="cur"><a href="site-settings.html" aria-current="page">Site settings</a><ul class="sub"><li><a href="#1-site-name-and-tagline">1. Site name and tagline</a></li><li><a href="#2-favicon-site-icon">2. Favicon (site icon)</a></li><li><a href="#3-logo">3. Logo</a></li><li><a href="#4-maintenance-mode">4. Maintenance mode</a></li><li><a href="#5-cookie-notice">5. Cookie notice</a></li><li><a href="#6-custom-code">6. Custom code</a></li><li><a href="#7-delete-this-site">7. Delete this site</a></li><li><a href="#test-cases-covered">Test cases covered</a></li><li><a href="#still-open-owner-s-decisions">Still open (owner's decisions)</a></li></ul></li></ul><p class="side-foot">Built from <code>docs/features</code><br>Source updated 2026-12-19</p></nav>
+  <main class="doc" id="doc">
+    <h1>Site settings</h1>
+    <p class="meta"><em>Last updated: 2026-12-19. Commit <code>e0ba1455</code> (on <code>references-generic</code>), <code>28f3cb17</code> (on <code>lean-build</code>, PR 40).</em></p>
+    <p>Site settings is one page per site (Dashboard <span class="arr">→</span> a site <span class="arr">→</span> <strong>Site settings</strong>). It holds the things that belong to the whole site rather than to one page: who the site is (name, tagline, icon, logo, language), whether visitors can see it (maintenance mode), privacy (the cookie notice), code for outside tools (custom code), and deleting the site.</p>
+<p><strong>The one rule behind all of it:</strong> a site's files are its source of truth. A setting and the pages must never disagree, whichever way the site was made or changed. There are four ways:</p>
+<div class="tbl"><table><thead><tr><th>Way</th><th>What it means</th></tr></thead><tbody><tr><td><strong>AI builder</strong></td><td>The main chatbot that creates a site from a prompt.</td></tr><tr><td><strong>MCP / import</strong></td><td>The person's own AI (Claude, ChatGPT…) publishes or changes the site through our MCP tools. Importing a site from its address goes through the same path.</td></tr><tr><td><strong>By hand</strong></td><td>The person edits pages in the editor, adds pages, uploads files.</td></tr><tr><td><strong>Editor chat</strong></td><td>The chat inside the editor: small edits, rebuilt sections, parts added to every page, changes across the whole site.</td></tr></tbody></table></div>
+<p>Every section below says what the setting is, why a site needs it, how it stays in step on each of those four ways, and what is tested.</p>
+<p>Language is documented separately (it is a label only, and translation is still an open decision).</p>
+<hr>
+<h2 id="1-site-name-and-tagline"><a class="anchor" href="#1-site-name-and-tagline" aria-label="Link to this section">#</a>1. Site name and tagline</h2>
+<p><strong>What:</strong> the site's name ("Evermore Weddings") and a short line about it ("Wedding planning &amp; event management").</p>
+<p><strong>Why:</strong> the name appears in the dashboard, in browser tabs, in Google results, in the logo, the footer and the copyright line. The tagline goes into the home page's title ("Evermore Weddings | Wedding planning…"), which is what Google shows. If settings and pages disagree, the person changes the name in one place and the old name stays everywhere else.</p>
+<p><strong>How it works:</strong></p>
+<div class="tbl"><table><thead><tr><th>Way</th><th>What happens</th></tr></thead><tbody><tr><td>AI builder</td><td>The plan writes a tagline (3–8 words) with the site. Both are saved when the site is created.</td></tr><tr><td>MCP / import</td><td>The name the pages declare (<code>og:site_name</code> or <code>data-site-name</code>) renames the site. The tagline is read from a <code>data-tagline</code> element, or from the home title beside the name. The MCP guide tells AI clients to write both.</td></tr><tr><td>By hand</td><td>Saving a page that carries a tagline updates the saved tagline. Editing the header text does not rename the site (on purpose).</td></tr><tr><td>Editor chat</td><td>"Change our name to X everywhere" changes the pages and renames the site. A rebuilt banner's tagline is read.</td></tr><tr class="hl"><td><strong>Changing it in settings</strong></td><td>The new name or tagline is written on every page at once: the words, page titles, descriptions, logo alt text, social tags and structured data. Links, class names and scripts are never touched. The home title becomes "Name | Tagline" only if it named the site before. A logo that spells the name in its own style (split into pieces) is left alone and the save says so.</td></tr></tbody></table></div>
+<p><strong>Code:</strong> <code>packages/site/src/siteName.ts</code>, <code>apps/web/src/server/siteNameSync.ts</code>.</p>
+<hr>
+<h2 id="2-favicon-site-icon"><a class="anchor" href="#2-favicon-site-icon" aria-label="Link to this section">#</a>2. Favicon (site icon)</h2>
+<p><strong>What:</strong> the small picture in the browser tab and in bookmarks.</p>
+<p><strong>Why:</strong> every real site has one; without it the tab shows a blank page icon.</p>
+<p><strong>How it works:</strong></p>
+<div class="tbl"><table><thead><tr><th>Way</th><th>What happens</th></tr></thead><tbody><tr><td>AI builder / MCP / by hand</td><td>If the pages carry their own icon link, Site settings shows it, so the person can see, change or remove it.</td></tr><tr><td>Editor chat</td><td>Same as above.</td></tr><tr class="hl"><td><strong>Chosen in settings</strong></td><td>It replaces every icon link the pages carry, on publish. On a live site it goes live at once. The editor's preview tab shows it too.</td></tr><tr><td>System pages</td><td>The default 404 and maintenance pages show it. If none is chosen, the default maintenance page uses the icon the pages carry.</td></tr></tbody></table></div>
+<p><strong>Code:</strong> <code>apps/web/src/server/pageIcon.ts</code>, <code>packages/db/src/publish.ts</code> (<code>withoutIconLinks</code>, <code>applySiteIcon</code>), <code>apps/web/src/change/preview.ts</code>.</p>
+<hr>
+<h2 id="3-logo"><a class="anchor" href="#3-logo" aria-label="Link to this section">#</a>3. Logo</h2>
+<p><strong>What:</strong> the logo image in the header and footer.</p>
+<p><strong>Why:</strong> one logo for the whole site. Changing it once must change it on every page, not just the one open in the editor.</p>
+<p><strong>How it works:</strong> code marks the header's and footer's brand link with <code>data-logo</code>, so it knows which element is the logo on every page.</p>
+<div class="tbl"><table><thead><tr><th>Way</th><th>What happens</th></tr></thead><tbody><tr><td>AI builder</td><td>A logo the person gave (uploaded, or a link in the prompt) goes on every page and is saved.</td></tr><tr><td>MCP / import</td><td>The logo the pages' header shows becomes the saved logo, and every page gets it.</td></tr><tr><td>By hand</td><td>Changing the logo image on one page in the editor makes it the saved logo, and every other page follows.</td></tr><tr><td>Editor chat</td><td>A header or footer the chat rebuilds or adds keeps the saved logo (inside the same save, so Undo is one step).</td></tr><tr class="hl"><td><strong>Changed in settings</strong></td><td>Every page gets it. Removing it brings back the site name as text. Drawn marks next to a name are kept.</td></tr></tbody></table></div>
+<p><strong>Code:</strong> <code>packages/site/src/siteLogo.ts</code>, <code>apps/web/src/server/siteLogoSync.ts</code>, <code>apps/web/src/mcp/publish/autofix.ts</code>, <code>packages/pipeline/src/stickyHeader.ts</code>.</p>
+<hr>
+<h2 id="4-maintenance-mode"><a class="anchor" href="#4-maintenance-mode" aria-label="Link to this section">#</a>4. Maintenance mode</h2>
+<p><strong>What:</strong> a switch that shows every visitor a "We'll be back soon" page instead of the site. Live sites only.</p>
+<p><strong>Why:</strong> while the owner fixes or redesigns something, visitors should not see a half-finished site. Done properly it also protects the site's place in Google.</p>
+<p><strong>How it works:</strong></p>
+<ul><li>It takes effect <strong>at once</strong>, with no publish. Turning it off brings the site back just as fast.</li><li>Every page answers <strong>503</strong> (temporarily unavailable) with <code>Retry-After</code> and <code>noindex</code>, so Google keeps the listing and comes back later.</li><li>Images, fonts, styles and files still load, so the maintenance page can use them.</li><li><strong>Which page visitors see:</strong><ol><li>The site's own <code>maintenance.html</code>, if it has one (designed with "Design one with AI" in settings, or sent by an MCP client). An empty element with <code>data-expected-back</code> is filled with "Expected back in about 2 hours".</li><li>Otherwise the <strong>default page in the site's own look</strong>: its colours, fonts (copied from the home page's font links), corners, icon and name.</li><li>A site with no design system file gets a plain light/dark page.</li></ol></li><li><strong>Expected back</strong> (optional): shown on the page, sent to search engines, and maintenance <strong>turns off by itself</strong> at that time.</li><li><strong>Team link</strong> (Copy link): whoever opens it sees the real site while maintenance is on, in that browser, for a week. Those pages are never cached, so no visitor can be handed one.</li></ul>
+<div class="tbl"><table><thead><tr><th>Way</th><th>What happens</th></tr></thead><tbody><tr><td>AI builder</td><td>No maintenance page is made: the default page is used.</td></tr><tr><td>MCP / import</td><td>Its own <code>maintenance.html</code> is used when sent.</td></tr><tr><td>By hand / Editor chat</td><td>"Design one with AI" or "Open in editor" from settings.</td></tr></tbody></table></div>
+<p><strong>Code:</strong> <code>apps/web/src/server/maintenancePage.ts</code>, <code>apps/web/src/server/serveSite.ts</code>, <code>packages/db/src/workspace.ts</code> (<code>maintenanceActive</code>, the team key).</p>
+<hr>
+<h2 id="5-cookie-notice"><a class="anchor" href="#5-cookie-notice" aria-label="Link to this section">#</a>5. Cookie notice</h2>
+<p><strong>What:</strong> the banner that asks visitors before tracking, custom code, maps and videos load.</p>
+<p><strong>Why:</strong> privacy law (GDPR and similar) requires asking before setting cookies that are not strictly needed.</p>
+<p><strong>How it works:</strong></p>
+<ul><li><strong>One switch, for any banner.</strong> It means "a cookie banner is active", whichever kind:<ul><li>the <strong>standard banner</strong> (Edit changes its words, buttons, position, how long the choice is remembered, a privacy link);</li><li>a banner <strong>made in the editor chat</strong>;</li><li>a banner <strong>brought over MCP</strong> (the MCP guide says how to mark it: <code>data-consent-notice</code>, <code>data-consent="accept"</code> / <code>"reject"</code>).</li></ul></li><li><strong>On:</strong> the site's own banner is connected, with an "Only necessary" button added if it had none. With no banner at all, the standard banner goes on every page.</li><li><strong>Off:</strong> whatever banner the site has is left out of the live pages (kept in the files), and nothing waits for consent.</li><li><strong>Pages added later</strong> get the site's banner at publish.</li><li><strong>On the live site:</strong> a new visitor sees the banner. Tracking, custom code, maps and videos wait.<ul><li>Accept: everything loads.</li><li>Only necessary: nothing tracks. Each map or video shows a card ("This map comes from Google Maps, which may set cookies. [Show map]"). The button loads only that one, without changing the visitor's choice.</li><li>The choice is remembered (6 months by default). "Cookie settings" in the footer lets the visitor change it.</li></ul></li></ul>
+<div class="tbl"><table><thead><tr><th>Way</th><th>What happens</th></tr></thead><tbody><tr><td>AI builder / by hand</td><td>The switch adds the standard banner.</td></tr><tr><td>MCP / import</td><td>A banner in the pages turns the switch on by itself.</td></tr><tr><td>Editor chat</td><td>A banner made by the chat (or a small chat edit) turns the switch on by itself.</td></tr></tbody></table></div>
+<p><strong>Code:</strong> <code>packages/site/src/cookieConnect.ts</code>, <code>packages/site/src/siteScripts.ts</code> (<code>CONSENT_JS</code>), <code>apps/web/src/server/cookieAdopt.ts</code>, <code>apps/web/src/dashboard/siteSettingsActions.ts</code> (<code>setCookieBannerAction</code>).</p>
+<hr>
+<h2 id="6-custom-code"><a class="anchor" href="#6-custom-code" aria-label="Link to this section">#</a>6. Custom code</h2>
+<p><strong>What:</strong> two boxes: code for the <code>&lt;head&gt;</code> of every page, and code before <code>&lt;/body&gt;</code>.</p>
+<p><strong>Why:</strong> people need to add outside tools: Google Analytics, Tag Manager, Meta Pixel, Search Console verification, chat widgets, booking widgets. Example: a bakery pastes its Google Analytics tag into the head box to see how many visitors it gets.</p>
+<p><strong>How it works:</strong></p>
+<ul><li>On publish, the code goes into every page. Inline scripts and styles become small files of the site (the live site's security rules block inline code), and inline <code>style="…"</code> attributes become classes.</li><li>The live site's security rules are opened for exactly the addresses the code names, plus the addresses those tools need behind the scenes (Tag Manager <span class="arr">→</span> Google Analytics, Pixel <span class="arr">→</span> facebook.com, Tawk.to <span class="arr">→</span> tawk.link…).</li><li>With the cookie notice on, the scripts wait for a visitor's yes, in the right category (analytics, marketing, functional).</li><li><strong>Code already in the pages:</strong> tracking, pixels, chat widgets and verification tags an AI client or an import wrote straight into the pages are listed under "Already in your pages" with their ids. If the boxes repeat one, a warning says it would load twice and count visitors twice.</li></ul>
+<p><strong>Code:</strong> <code>packages/site/src/customCode.ts</code>, <code>packages/contracts/src/customCode.ts</code>, <code>apps/web/src/server/siteCsp.ts</code>, <code>packages/site/src/trackers.ts</code>.</p>
+<hr>
+<h2 id="7-delete-this-site"><a class="anchor" href="#7-delete-this-site" aria-label="Link to this section">#</a>7. Delete this site</h2>
+<p><strong>What:</strong> removes the site, its pages, media and messages. The person types the site name to confirm.</p>
+<p><strong>Why:</strong> people need to remove test sites and sites they no longer want.</p>
+<p>No change in this round.</p>
+<hr>
+<h2 id="test-cases-covered"><a class="anchor" href="#test-cases-covered" aria-label="Link to this section">#</a>Test cases covered</h2>
+<h3 id="automated-tests"><a class="anchor" href="#automated-tests" aria-label="Link to this section">#</a>Automated tests</h3>
+<p>Run with <code>npx vitest run &lt;file&gt;</code> from the package folder.</p>
+<p><strong>Name and tagline:</strong> <code>packages/site/test/siteName.test.ts</code> (13)</p>
+<ul><li>Reads the name from <code>og:site_name</code> first, then a text logo, then a logo's alt text only when it says "logo".</li><li>Splits a title at its separator. Reads the tagline from a marked element, else the title part beside the name.</li><li>A rename changes the words, title, naming meta, alt text and JSON-LD, never links or classes.</li><li>A logo spelled in pieces is reported, not changed. A plain text logo is renamed.</li><li>A new tagline replaces the old words, the marked element and the home title.</li><li>A first tagline goes into a home title that is only the name.</li><li>A removed tagline leaves the words and only drops it from the title.</li><li>A home title that doesn't name the site stays the person's own.</li><li>Only changed pages are written; the home title changes on the home page only.</li></ul>
+<p><strong>Logo:</strong> <code>packages/site/test/siteLogo.test.ts</code> (17)</p>
+<ul><li>Marks the builder logo, a text logo, and an MCP brand element; never the menu's Home link, a section header or a footer link list. Does nothing twice.</li><li>Swaps an image logo keeping its class. A text logo comes back after the logo is removed.</li><li>Removing keeps a name written beside a drawn mark. A rename keeps drawn marks and images.</li><li>Reads the logo a page shows. Syncs every page and returns only the changed ones.</li></ul>
+<p><strong>Favicon:</strong> <code>apps/web/test/pageIcon.test.ts</code> and <code>packages/db/test/publish.test.ts</code></p>
+<ul><li>Finds <code>rel="icon"</code>, else <code>apple-touch-icon</code>. Names the Media item an icon links to.</li><li>Removes every icon link from a page and nothing else.</li><li>Publishing links the icon and ships its file, replaces the pages' own icon with the chosen one, and adds no icon link when none is set.</li><li>A new icon goes live at once on a live site, and waits for the first publish on a draft.</li></ul>
+<p><strong>Maintenance:</strong> <code>apps/web/test/maintenanceDefault.test.ts</code> (5)</p>
+<ul><li>The default page uses the site's design system when the build has one.</li><li>It copies only the home page's font links.</li><li>Maintenance ends by itself at the expected time (and not without one).</li><li>A site's own page gets its expected-back line filled, or removed when no time is set.</li><li>The team link sets a cookie, the cookie lets that browser through, and visitors without it get the maintenance page.</li></ul>
+<p><strong>Cookie notice:</strong> <code>packages/site/test/siteNotice.test.ts</code> (4), <code>apps/web/test/cookieAdopt.test.ts</code> (3), <code>packages/db/test/popupStats.test.ts</code></p>
+<ul><li>A page without a banner gets the standard banner, its stylesheet and the footer link.</li><li>A page without a banner gets an AI-made notice, with the page styles that name it.</li><li>A page that already has a notice is left alone.</li><li>The consent script shows a card over held maps and videos.</li><li>A working banner from an AI client is found; not when the owner switched it off; not without a yes button.</li><li>A page added later is counted with the banner's popup id.</li></ul>
+<p><strong>Custom code:</strong> <code>packages/site/test/customCode.test.ts</code> (8), <code>apps/web/test/siteCspCustomCode.test.ts</code> (2), <code>packages/site/test/trackers.test.ts</code> (2)</p>
+<ul><li>Finds the https addresses in tags and script text, and opens their domains (https and wss), nothing without code.</li><li>Reads stored code leniently and keeps each box to its limit.</li><li>Inline scripts and styles become files in their place and order. Event handlers are removed.</li><li>With the cookie notice on, scripts wait for a yes in the right category.</li><li>Data scripts are left alone. Empty boxes add nothing.</li><li><code>style="…"</code> attributes become classes, as strong as the attribute.</li><li>Tools reach their sister domains.</li><li>The live site's security rules don't change without custom code, and open only the addresses named.</li><li>Trackers in the pages are named with their ids; page counts; warns when Custom code repeats one, not for another id.</li></ul>
+<h3 id="checked-live-in-the-app"><a class="anchor" href="#checked-live-in-the-app" aria-label="Link to this section">#</a>Checked live in the app</h3>
+<p>Each on a copy of a real site (Evermore Weddings), deleted afterwards.</p>
+<div class="tbl"><table class="num"><thead><tr><th>#</th><th>Scenario</th><th>Result</th></tr></thead><tbody><tr><td>1</td><td>Rename to "Everafter Events" with a new tagline in settings</td><td>Title, description, aria-label, logo alt, footer and copyright changed. Restored exactly.</td></tr><tr><td>2</td><td>Language: pick Bangla on an English site</td><td>Warning shown. Saving fr, en, bn rewrote <code>&lt;html lang&gt;</code>.</td></tr><tr><td>3</td><td>Custom code: Meta Pixel, Search Console meta, Tag Manager, a WhatsApp button, Tawk.to</td><td>All load. The WhatsApp button is styled. Google Analytics and facebook.com allowed. With the cookie notice on, 3 scripts waited and loaded after Accept.</td></tr><tr><td>4</td><td>Cookie notice on, then a new "Visit us" page with a Google map added and published</td><td>Banner and footer link on the new page. The map card covers the map. "Only necessary" then "Show map" loads only that map; the choice stays "necessary".</td></tr><tr><td>5</td><td>A site arrives with its own banner, setting off</td><td>Switch shows on. Off + publish: no banner, no consent script. On + publish: the same banner back, connected, with "Only necessary" added.</td></tr><tr><td>6</td><td>Maintenance on, site with no page of its own</td><td>503 page in the site's background, brand colour, Josefin Sans and Lato fonts and icon.</td></tr><tr><td>7</td><td>Team link opened</td><td>Real site, key removed from the address, never cached. A visitor without it still gets the 503 page.</td></tr><tr><td>8</td><td>Site's own <code>maintenance.html</code> with a <code>data-expected-back</code> line, Expected back in 2 hours</td><td>Own page used, "Expected back in about 2 hours", search engines told about 2 hours.</td></tr><tr><td>9</td><td>Expected back set to a time already passed</td><td>Visitors see the real site. The switch and the Overview chip show off.</td></tr><tr><td>10</td><td>Google Analytics and a Meta Pixel written into the home page</td><td>"Already in your pages" lists both with their ids.</td></tr><tr><td>11</td><td>The same Google Analytics tag pasted into Custom code</td><td>Its chip turns orange and the warning about counting twice shows.</td></tr></tbody></table></div>
+<h3 id="not-tested-live-yet"><a class="anchor" href="#not-tested-live-yet" aria-label="Link to this section">#</a>Not tested live yet</h3>
+<ul><li>The chat's "change our name everywhere" renaming the site, and a chat-rebuilt header keeping the saved logo. Both need AI chat runs (credit).</li><li>The site's icon on the default maintenance page when the icon is only in the pages.</li><li>The automatic switch-on after a real MCP upload (tested with a banner added by hand instead).</li></ul>
+<hr>
+<h2 id="still-open-owner-s-decisions"><a class="anchor" href="#still-open-owner-s-decisions" aria-label="Link to this section">#</a>Still open (owner's decisions)</h2>
+<ul><li><strong>Language and translation:</strong> paused.</li><li><strong>The cookie banner's default words and the default maintenance page's words</strong> in the site's language: with the translation work.</li><li><strong>A privacy policy page:</strong> leave it to the owner, or add a "Create privacy page" button.</li></ul>
+    
+    <p class="nohit" id="nohit" hidden>Nothing on this page matches your search.</p>
+  </main>
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li class="l2"><a href="#1-site-name-and-tagline">1. Site name and tagline</a></li><li class="l2"><a href="#2-favicon-site-icon">2. Favicon (site icon)</a></li><li class="l2"><a href="#3-logo">3. Logo</a></li><li class="l2"><a href="#4-maintenance-mode">4. Maintenance mode</a></li><li class="l2"><a href="#5-cookie-notice">5. Cookie notice</a></li><li class="l2"><a href="#6-custom-code">6. Custom code</a></li><li class="l2"><a href="#7-delete-this-site">7. Delete this site</a></li><li class="l2"><a href="#test-cases-covered">Test cases covered</a></li><li class="l3"><a href="#automated-tests">Automated tests</a></li><li class="l3"><a href="#checked-live-in-the-app">Checked live in the app</a></li><li class="l3"><a href="#not-tested-live-yet">Not tested live yet</a></li><li class="l2"><a href="#still-open-owner-s-decisions">Still open (owner's decisions)</a></li></ul></aside>
+</div>
+<script>(function(){
+  var menu=document.getElementById('menu'),side=document.getElementById('side');
+  function setMenu(o){menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');side.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+  menu.addEventListener('click',function(){setMenu(!side.classList.contains('open'))});
+  side.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // highlight the paragraph that states "the one rule"
+  document.querySelectorAll('.doc p').forEach(function(p){if(/^the one rule/i.test(p.textContent.trim()))p.classList.add('rule')});
+
+  // scroll spy for both the right-hand list and the sidebar sub-list
+  var heads=[].slice.call(document.querySelectorAll('.doc h2[id],.doc h3[id]'));
+  var links=[].slice.call(document.querySelectorAll('.toc a,.side .sub a'));
+  function spy(){
+    var cur=null,y=innerHeight*0.25;
+    heads.forEach(function(h){if(h.getBoundingClientRect().top<y)cur=h.id});
+    var h2=cur;if(cur){var el=document.getElementById(cur);while(el&&el.tagName!=='H2'){el=el.previousElementSibling}if(el)h2=el.id}
+    links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.classList.toggle('on',a.closest('.side')?id===h2:id===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  // search: highlight matches, dim blocks without one, jump to the first
+  var q=document.getElementById('q'),doc=document.getElementById('doc'),nohit=document.getElementById('nohit');
+  var blocks=[].slice.call(doc.querySelectorAll(':scope > p, :scope > ul, :scope > ol, :scope > .tbl, :scope > h2, :scope > h3, :scope > h4'));
+  function clear(){doc.querySelectorAll('mark').forEach(function(m){m.replaceWith(document.createTextNode(m.textContent))});doc.normalize();blocks.forEach(function(b){b.classList.remove('dim')})}
+  function run(){
+    clear();var t=q.value.trim().toLowerCase();nohit.hidden=true;if(t.length<2)return;
+    var first=null,any=false;
+    blocks.forEach(function(b){
+      if(b.textContent.toLowerCase().indexOf(t)<0){b.classList.add('dim');return}
+      any=true;var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),n,list=[];
+      while(n=w.nextNode())list.push(n);
+      list.forEach(function(n){var s=n.nodeValue,i=s.toLowerCase().indexOf(t);if(i<0)return;var f=document.createDocumentFragment(),p=0;
+        while(i>=0){f.appendChild(document.createTextNode(s.slice(p,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.appendChild(m);if(!first)first=m;p=i+t.length;i=s.toLowerCase().indexOf(t,p)}
+        f.appendChild(document.createTextNode(s.slice(p)));n.parentNode.replaceChild(f,n)});
+    });
+    nohit.hidden=any;if(first)first.scrollIntoView({block:'center'});
+  }
+  var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,180)});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();q.blur()}});
+  addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>

@@ -10592,6 +10592,26 @@ window.DESIGNS = {
           "href": "docs/changelog/index.html"
         }
       ]
+    },
+    {
+      "cat": "docs",
+      "slug": "feature-docs",
+      "title": "Feature docs · AI Builder",
+      "desc": "Site settings and other feature docs: what each feature is, how it works for each way a site is made, and what is tested. Sidebar, on-page contents, search. Built from the Markdown in docs/features.",
+      "tags": [
+        "Docs"
+      ],
+      "date": "2026-12-19",
+      "pages": [
+        {
+          "label": "Overview",
+          "href": "docs/features/index.html"
+        },
+        {
+          "label": "Site settings",
+          "href": "docs/features/site-settings.html"
+        }
+      ]
     }
   ],
   "groups": {
