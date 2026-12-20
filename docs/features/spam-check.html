@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spam check (a "Verify you are human" box on forms) · Feature docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 9h9l4 4v10H10z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--soft:#f7f7fb;--line:#e7e7ef;--ink:#17171f;--body:#3b3b4a;--mute:#6b6b7b;--acc:#4f46e5;--acc-soft:#eef0ff;--code:#f2f2f7;--top:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 20px)}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+code{font:500 max(14px,.86em)/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--code);color:#2b2b8f;padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;white-space:nowrap;flex:none;align-items:center;gap:10px;font-weight:700;color:var(--ink);font-size:16px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--mute);width:280px;cursor:text}
+.search:focus-within{border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.search input{border:0;background:none;outline:0;font:inherit;font-size:15px;color:var(--ink);flex:1;min-width:0}
+kbd{font:500 12px/1 "JetBrains Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:3px 6px;background:#fff;color:var(--mute)}
+.menu{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;flex:none}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);border-radius:2px;content:"";transition:.2s}
+.menu span{top:18px}.menu span::before{left:0;right:0;top:-6px}.menu span::after{left:0;right:0;top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr) 240px;max-width:1440px;margin:0 auto}
+.side,.toc{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow:auto;padding:32px 20px}
+.side{border-right:1px solid var(--line)}
+.side-h,.toc-h{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.side ul,.toc ul{list-style:none;margin:0;padding:0}
+.side>ul>li>a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-weight:500;font-size:15px}
+.side>ul>li>a:hover{background:var(--soft);text-decoration:none}
+.side li.cur>a{background:var(--acc-soft);color:var(--acc);font-weight:600}
+.side .sub{margin:6px 0 10px 12px;border-left:1px solid var(--line)}
+.side .sub a{display:block;padding:5px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.side .sub a:hover,.toc a:hover{color:var(--ink);text-decoration:none}
+.side .sub a.on{color:var(--acc);font-weight:600;border-left:2px solid var(--acc);margin-left:-1px}
+.side-foot{margin:24px 0 0;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mute)}
+.toc{padding-left:8px}
+.toc li a{display:block;padding:4px 0 4px 12px;font-size:14px;line-height:1.45;color:var(--mute);border-left:2px solid transparent}
+.toc li.l3 a{padding-left:24px}
+.toc a.on{color:var(--acc);border-left-color:var(--acc);font-weight:500}
+
+.doc{padding:40px 56px 120px;min-width:0;max-width:900px}
+.doc h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 12px}
+.meta{display:inline-block;margin:0 0 28px;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.5}
+.meta em{font-style:normal}
+.doc h2{font-size:26px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:56px 0 14px}
+.doc h3{font-size:19px;color:var(--ink);margin:36px 0 10px}
+.doc h4{font-size:16px;color:var(--ink);margin:26px 0 8px}
+.doc h2,.doc h3,.doc h4{position:relative}
+.anchor{position:absolute;left:-1.1em;opacity:0;color:var(--mute);font-weight:400;padding-right:.3em}
+h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:1}
+.anchor:hover{text-decoration:none;color:var(--acc)}
+.doc p{margin:0 0 16px}
+.doc strong{color:var(--ink);font-weight:600}
+.doc hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+.doc ul,.doc ol{margin:0 0 18px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--acc)}
+.doc li ul,.doc li ol{margin:6px 0 4px}
+.arr{color:var(--mute)}
+
+.tbl{overflow-x:auto;margin:8px 0 24px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+th{text-align:left;background:var(--soft);color:var(--ink);font-weight:600;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:500;width:26%;min-width:150px}
+table.num td:first-child{width:44px;min-width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+table.num td:nth-child(2){color:var(--ink);font-weight:500;width:36%}
+table.num td:nth-child(2)~td{font-weight:400}
+tr.hl td{background:#fafaff}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+
+/* callout for the "one rule" paragraph */
+.doc p.rule{background:var(--acc-soft);border:1px solid #dcdffd;border-radius:12px;padding:16px 20px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:28px 0}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--body);transition:.2s}
+.card:hover{text-decoration:none;border-color:var(--acc);box-shadow:0 10px 30px -18px rgba(79,70,229,.5);transform:translateY(-2px)}
+.card b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.card span{font-size:15px;line-height:1.55;color:var(--mute);display:block}
+.card i{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+
+mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
+.dim{opacity:.25}
+.nohit{color:var(--mute);font-style:italic}
+
+@media (max-width:1180px){.wrap{grid-template-columns:240px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  :root{--top:56px}
+  .top{padding:0 14px;gap:10px}
+  .menu{display:block}
+  .crumb{display:none}
+  .search{width:auto;flex:1;min-width:0;max-width:none}
+  .search input{font-size:16px}
+  .search kbd{display:none}
+  .wrap{display:block}
+  .side{position:fixed;inset:var(--top) 0 0 0;max-height:none;align-self:stretch;background:#fff;z-index:15;border-right:0;padding:24px 20px;transform:translateX(-100%);transition:transform .25s;visibility:hidden}
+  .side.open{transform:none;visibility:visible}
+  .doc{padding:28px 18px 80px}
+  .doc h1{font-size:30px}
+  .doc h2{font-size:22px;margin-top:44px}
+  .anchor{display:none}
+  td:first-child{min-width:120px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Feature docs</a>
+  <span class="crumb">/ Spam check (a "Verify you are human" box on forms)</span>
+  <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><kbd>/</kbd></label>
+</header>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Docs"><p class="side-h">Features</p><ul><li><a href="index.html">Overview</a></li><li><a href="inbox.html">Inbox (form messages)</a></li><li><a href="site-settings.html">Site settings</a></li><li class="cur"><a href="spam-check.html" aria-current="page">Spam check (a "Verify you are human" box on forms)</a><ul class="sub"><li><a href="#what">What</a></li><li><a href="#why">Why</a></li><li><a href="#how">How</a></li><li><a href="#limits">Limits</a></li><li><a href="#test-cases-covered">Test cases covered</a></li></ul></li></ul><p class="side-foot">Built from <code>docs/features</code><br>Source updated 2026-12-20</p></nav>
+  <main class="doc" id="doc">
+    <h1>Spam check (a "Verify you are human" box on forms)</h1>
+    
+    <p>&gt; <strong>Status: PENDING (owner, 2026-12-20).</strong> Built, committed (<code>0f010ffa</code>) and tested live with the test keys, but not ready &gt; to use. Before it is: &gt; 1. <strong>Keys</strong> on staging and production: <code>TURNSTILE_API_TOKEN</code> (Cloudflare, Turnstile edit), <code>CF_ACCOUNT_ID</code>, &gt;    <code>SECRETS_KEY</code> (see <code>apps/web/.env.example</code>). The owner adds them later. &gt; 2. <strong>Share Cloudflare keys between sites.</strong> The free plan allows 20 keys (widgets) per account and 10 addresses per key &gt;    (<a href="https://developers.cloudflare.com/turnstile/plans/" target="_blank" rel="noopener">Cloudflare plans</a>). Today the code makes one key per site, so it &gt;    would stop at the 21st site. Plan: one shared key for the sites domain (it covers every free address), custom domains &gt;    packed about 10 to a key, and Google reCAPTCHA or Enterprise once all are full. &gt; 3. Test a real Cloudflare key made through the API, its addresses following a domain change, the Worker path, and Google v3. &gt; &gt; Google reCAPTCHA with the owner's own keys already works without any of this.</p>
+<h2 id="what"><a class="anchor" href="#what" aria-label="Link to this section">#</a>What</h2>
+<p>A box a site's forms can show just above their send button. It proves a person sent the message, not a bot. The owner turns it on for each form in <strong>Inbox <span class="arr">→</span> Settings</strong>:</p>
+<ul><li><strong>Zejify spam check</strong> (the default, recommended): Cloudflare Turnstile with a key Zejify makes for the site. Nothing to set up, free, and usually no puzzle for real people. Two looks: <strong>A small box above the button</strong> or <strong>Only when needed</strong> (shown only when Cloudflare is unsure).</li><li><strong>My own Google reCAPTCHA</strong>: the owner brings their own keys from Google: v2 (the "I'm not a robot" box) or v3 (invisible). Site key, secret key, <strong>Check keys</strong>, a link to Google's key page, and the site's addresses to add there.</li></ul>
+<p>Each form card in the panel has its own <strong>Spam check</strong> switch. The service is chosen once for the site.</p>
+<h2 id="why"><a class="anchor" href="#why" aria-label="Link to this section">#</a>Why</h2>
+<p>The hidden trap, the too-fast check, the limits and the link rule (docs/security-review-forms.md) stop simple bots. A bot that loads the page, waits and fills only the visible fields still gets through. The box stops that. Cloudflare is the default because it needs no account, sets no tracking cookies and is usually invisible. Google is for owners who already use it.</p>
+<h2 id="how"><a class="anchor" href="#how" aria-label="Link to this section">#</a>How</h2>
+<p><strong>Added when the page is served, not written into the files</strong> (<code>apps/web/src/forms/spamCheckPage.ts</code>, run inside <code>withFormStamps</code> in <code>src/forms/guard.ts</code>, from <code>src/server/serveSite.ts</code> in the app and in the sites Worker). So it works however the site was made:</p>
+<ul><li>built by the AI builder,</li><li>sent by an AI client over MCP (<code>zejify_publish_site</code>, the change tools),</li><li>imported or uploaded,</li><li>edited by hand in Files.</li></ul>
+<p>Every form that posts to <code>/_forms/&lt;name&gt;</code> and has the switch on gets the box before its last send button (or at the end of the form). The page gets the service's script once, before <code>&lt;/body&gt;</code>, plus <code>/_ab/check.css</code> for a little room around the box. Google v3 gets a hidden field and <code>/_ab/check.js</code>, which asks Google for a pass when the form is sent. Turning the check on or off, or changing the service, shows on the next visit, with <strong>no publish</strong>. The site's security policy always allows the services' frames (<code>challenges.cloudflare.com</code>, <code>www.google.com</code>, <code>recaptcha.google.com</code>, <code>www.recaptcha.net</code>), so a check a site brought itself also works.</p>
+<p><strong>A form that already has its own check</strong> (a <code>cf-turnstile</code> or <code>g-recaptcha</code> element in its code, common in imported and MCP sites) is left alone; no second box is added. The panel says so, and fills in a Google site key it found on the page.</p>
+<p><strong>Settings</strong> (<code>SiteSettings.spamCheck</code> and <code>forms.&lt;name&gt;.check</code> in <code>packages/db/src/workspace.ts</code>, cleaned by <code>cleanSpamCheck</code>). Secret keys are stored <strong>sealed</strong> (AES-256-GCM, <code>src/server/secretBox.ts</code>, key from <code>SECRETS_KEY</code> or <code>INTERNAL_KEY</code>). The panel shows only the last 4 characters. The Worker only ever sees the public part: service, site key, look, forms (<code>publicSpamCheck</code>, <code>Publisher.spamCheckFor</code>, kept on the site card in R2). The card is rewritten by the existing <code>sites</code> trigger when a setting changes.</p>
+<p><strong>Checking a message</strong> (<code>src/forms/spamCheck.ts</code>, called from <code>receive.ts</code>, both direct saves and the form Queue):</p>
+<ul><li>The pass (<code>cf-turnstile-response</code> / <code>g-recaptcha-response</code>) is taken out of the fields (<code>intake.ts</code>). It is never saved as part of the message. The Worker carries it to the app in the Queue envelope; only the app holds the secret.</li><li>No pass, or the service says no: saved as <strong>Spam</strong>. The sender still sees Thank you.</li><li>Service unreachable, or the keys are wrong: <strong>kept as a real message</strong>, and the problem shows in Inbox settings (never the visitor's fault).</li><li>From the Queue, a pass that went stale while the app was down (more than 4 minutes) is let through.</li><li>Google v3: a score under 0.5 is Spam.</li><li><strong>Google keys are proven by the first real message.</strong> Google answers a made-up pass the same way whether the secret is right or wrong (tested 2026-12-20), so <strong>Check keys</strong> can only catch a badly formed secret and confirm Google answers. Until Google passes one real message with the keys, a refused pass is kept, with a note in settings. After that (<code>google.passed</code>), refusals are Spam. Changing the keys starts over.</li></ul>
+<p><strong>Zejify's Cloudflare key</strong> (<code>ensureTurnstile</code>): made through Cloudflare's API the first time a form turns the check on. One widget per site, allowing the sites domain (which covers every free address under it) and each custom domain.</p>
+<ul><li><strong>Kept in step:</strong> the domain add and remove API routes call <code>syncTurnstileDomains</code>, and a daily job (<code>resyncTurnstileDaily</code>, next to the message clean-up) repairs any change it missed. Renaming the free address needs nothing, since the sites domain covers it.</li><li><strong>Server needs</strong> <code>TURNSTILE_API_TOKEN</code> (Account <span class="arr">→</span> Turnstile <span class="arr">→</span> Edit) and <code>CF_ACCOUNT_ID</code>, plus <code>SECRETS_KEY</code> (or <code>INTERNAL_KEY</code>) to seal secrets.</li><li><strong>Without the API token:</strong> on this computer Cloudflare's published test key is used (the box always passes, and the panel says so). In production the Zejify choice says "not available yet".</li></ul>
+<h2 id="limits"><a class="anchor" href="#limits" aria-label="Link to this section">#</a>Limits</h2>
+<ul><li>Only forms that post to Zejify (<code>/_forms/&lt;name&gt;</code>). A form that posts to Formspree, Mailchimp and others is that service's business.</li><li>A form renamed in the code loses its switch (the setting is by form name).</li><li>A site's own script that sends the form as JSON without the hidden pass field gets its messages saved as Spam once the check is on. Turn the check off for that form.</li><li>With Google, every new custom domain must also be added to the key at Google (the panel lists the addresses).</li></ul>
+<h2 id="test-cases-covered"><a class="anchor" href="#test-cases-covered" aria-label="Link to this section">#</a>Test cases covered</h2>
+<h3 id="automated-apps-web-test-spamcheck-test-ts"><a class="anchor" href="#automated-apps-web-test-spamcheck-test-ts" aria-label="Link to this section">#</a>Automated (<code>apps/web/test/spamCheck.test.ts</code>)</h3>
+<ul><li>The box goes before the send button of only the forms switched on, the script is added once before <code>&lt;/body&gt;</code>, and nothing is added with the switch off or no setting.</li><li>A form with its own Google box is left alone, and its site key is found for the panel.</li><li><code>type="button"</code> is skipped, <code>&lt;input type="submit"&gt;</code> is found, and with no button the box goes at the end of the form.</li><li>Google v2 box, v3 hidden field, the "only when needed" look, and an unsafe site key can't break out of the attribute.</li><li>The site policy lets Cloudflare and Google frame their box (<code>siteCspCustomCode.test.ts</code> updated to match).</li><li>The pass is taken out of the message fields.</li><li>Verdicts: pass <span class="arr">→</span> ok, refusal <span class="arr">→</span> spam, wrong keys <span class="arr">→</span> kept, v3 under 0.5 <span class="arr">→</span> spam, a stale pass from the Queue <span class="arr">→</span> ok.</li><li>Sealed secrets open only with the same key, are refused in production with no key, and show only their last 4 characters.</li><li>The public part has no secret, only the forms switched on, and is null with no form on or no key.</li></ul>
+<h3 id="checked-live-smash-point-2026-12-20"><a class="anchor" href="#checked-live-smash-point-2026-12-20" aria-label="Link to this section">#</a>Checked live (Smash Point, 2026-12-20)</h3>
+<ul><li>Inbox <span class="arr">→</span> Settings shows the Spam check card and a switch per form. Switching Contact on and saving puts the Cloudflare box before "Book a free trial" on the live site <strong>with no publish</strong>. The newsletter form stays without one.</li><li>In Chrome, Cloudflare's test box showed "Success!" with room around it. A visitor's message sent through it went to the Inbox. A bot posting with no pass (curl) went to Spam.</li><li>Google with its test keys: the panel kept the secret as ••••fJWe after saving, and the live page showed the "I'm not a robot" box. With a pass: Inbox. Without one: Spam.</li><li>"Check keys" with a wrong secret said it worked. That's how the doc's "proven by the first real message" rule came about.</li><li>Switched back to Zejify spam check. Contact keeps its check on.</li></ul>
+<h3 id="not-tested-live-yet"><a class="anchor" href="#not-tested-live-yet" aria-label="Link to this section">#</a>Not tested live yet</h3>
+<ul><li>A real Cloudflare widget made through the API, and its address list following a domain add or remove (no <code>TURNSTILE_API_TOKEN</code> on this computer).</li><li>The sites Worker path at Cloudflare (the Queue envelope carrying the pass), and Google v3. Both covered by types and unit tests only.</li><li>The built-in browser pane in this session can't load outside scripts (Swiper doesn't load there either), so the visitor test was done in Chrome.</li></ul>
+    
+    <p class="nohit" id="nohit" hidden>Nothing on this page matches your search.</p>
+  </main>
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li class="l2"><a href="#what">What</a></li><li class="l2"><a href="#why">Why</a></li><li class="l2"><a href="#how">How</a></li><li class="l2"><a href="#limits">Limits</a></li><li class="l2"><a href="#test-cases-covered">Test cases covered</a></li><li class="l3"><a href="#automated-apps-web-test-spamcheck-test-ts">Automated (<code>apps/web/test/spamCheck.test.ts</code>)</a></li><li class="l3"><a href="#checked-live-smash-point-2026-12-20">Checked live (Smash Point, 2026-12-20)</a></li><li class="l3"><a href="#not-tested-live-yet">Not tested live yet</a></li></ul></aside>
+</div>
+<script>(function(){
+  var menu=document.getElementById('menu'),side=document.getElementById('side');
+  function setMenu(o){menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');side.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+  menu.addEventListener('click',function(){setMenu(!side.classList.contains('open'))});
+  side.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // highlight the paragraph that states "the one rule"
+  document.querySelectorAll('.doc p').forEach(function(p){if(/^the one rule/i.test(p.textContent.trim()))p.classList.add('rule')});
+
+  // scroll spy for both the right-hand list and the sidebar sub-list
+  var heads=[].slice.call(document.querySelectorAll('.doc h2[id],.doc h3[id]'));
+  var links=[].slice.call(document.querySelectorAll('.toc a,.side .sub a'));
+  function spy(){
+    var cur=null,y=innerHeight*0.25;
+    heads.forEach(function(h){if(h.getBoundingClientRect().top<y)cur=h.id});
+    var h2=cur;if(cur){var el=document.getElementById(cur);while(el&&el.tagName!=='H2'){el=el.previousElementSibling}if(el)h2=el.id}
+    links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.classList.toggle('on',a.closest('.side')?id===h2:id===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  // search: highlight matches, dim blocks without one, jump to the first
+  var q=document.getElementById('q'),doc=document.getElementById('doc'),nohit=document.getElementById('nohit');
+  var blocks=[].slice.call(doc.querySelectorAll(':scope > p, :scope > ul, :scope > ol, :scope > .tbl, :scope > h2, :scope > h3, :scope > h4'));
+  function clear(){doc.querySelectorAll('mark').forEach(function(m){m.replaceWith(document.createTextNode(m.textContent))});doc.normalize();blocks.forEach(function(b){b.classList.remove('dim')})}
+  function run(){
+    clear();var t=q.value.trim().toLowerCase();nohit.hidden=true;if(t.length<2)return;
+    var first=null,any=false;
+    blocks.forEach(function(b){
+      if(b.textContent.toLowerCase().indexOf(t)<0){b.classList.add('dim');return}
+      any=true;var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),n,list=[];
+      while(n=w.nextNode())list.push(n);
+      list.forEach(function(n){var s=n.nodeValue,i=s.toLowerCase().indexOf(t);if(i<0)return;var f=document.createDocumentFragment(),p=0;
+        while(i>=0){f.appendChild(document.createTextNode(s.slice(p,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.appendChild(m);if(!first)first=m;p=i+t.length;i=s.toLowerCase().indexOf(t,p)}
+        f.appendChild(document.createTextNode(s.slice(p)));n.parentNode.replaceChild(f,n)});
+    });
+    nohit.hidden=any;if(first)first.scrollIntoView({block:'center'});
+  }
+  var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,180)});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();q.blur()}});
+  addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>

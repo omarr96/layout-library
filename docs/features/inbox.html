@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inbox (form messages) · Feature docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 9h9l4 4v10H10z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--soft:#f7f7fb;--line:#e7e7ef;--ink:#17171f;--body:#3b3b4a;--mute:#6b6b7b;--acc:#4f46e5;--acc-soft:#eef0ff;--code:#f2f2f7;--top:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 20px)}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+code{font:500 max(14px,.86em)/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--code);color:#2b2b8f;padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;white-space:nowrap;flex:none;align-items:center;gap:10px;font-weight:700;color:var(--ink);font-size:16px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--mute);width:280px;cursor:text}
+.search:focus-within{border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.search input{border:0;background:none;outline:0;font:inherit;font-size:15px;color:var(--ink);flex:1;min-width:0}
+kbd{font:500 12px/1 "JetBrains Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:3px 6px;background:#fff;color:var(--mute)}
+.menu{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;flex:none}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);border-radius:2px;content:"";transition:.2s}
+.menu span{top:18px}.menu span::before{left:0;right:0;top:-6px}.menu span::after{left:0;right:0;top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr) 240px;max-width:1440px;margin:0 auto}
+.side,.toc{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow:auto;padding:32px 20px}
+.side{border-right:1px solid var(--line)}
+.side-h,.toc-h{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.side ul,.toc ul{list-style:none;margin:0;padding:0}
+.side>ul>li>a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-weight:500;font-size:15px}
+.side>ul>li>a:hover{background:var(--soft);text-decoration:none}
+.side li.cur>a{background:var(--acc-soft);color:var(--acc);font-weight:600}
+.side .sub{margin:6px 0 10px 12px;border-left:1px solid var(--line)}
+.side .sub a{display:block;padding:5px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.side .sub a:hover,.toc a:hover{color:var(--ink);text-decoration:none}
+.side .sub a.on{color:var(--acc);font-weight:600;border-left:2px solid var(--acc);margin-left:-1px}
+.side-foot{margin:24px 0 0;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mute)}
+.toc{padding-left:8px}
+.toc li a{display:block;padding:4px 0 4px 12px;font-size:14px;line-height:1.45;color:var(--mute);border-left:2px solid transparent}
+.toc li.l3 a{padding-left:24px}
+.toc a.on{color:var(--acc);border-left-color:var(--acc);font-weight:500}
+
+.doc{padding:40px 56px 120px;min-width:0;max-width:900px}
+.doc h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 12px}
+.meta{display:inline-block;margin:0 0 28px;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.5}
+.meta em{font-style:normal}
+.doc h2{font-size:26px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:56px 0 14px}
+.doc h3{font-size:19px;color:var(--ink);margin:36px 0 10px}
+.doc h4{font-size:16px;color:var(--ink);margin:26px 0 8px}
+.doc h2,.doc h3,.doc h4{position:relative}
+.anchor{position:absolute;left:-1.1em;opacity:0;color:var(--mute);font-weight:400;padding-right:.3em}
+h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:1}
+.anchor:hover{text-decoration:none;color:var(--acc)}
+.doc p{margin:0 0 16px}
+.doc strong{color:var(--ink);font-weight:600}
+.doc hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+.doc ul,.doc ol{margin:0 0 18px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--acc)}
+.doc li ul,.doc li ol{margin:6px 0 4px}
+.arr{color:var(--mute)}
+
+.tbl{overflow-x:auto;margin:8px 0 24px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+th{text-align:left;background:var(--soft);color:var(--ink);font-weight:600;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:500;width:26%;min-width:150px}
+table.num td:first-child{width:44px;min-width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+table.num td:nth-child(2){color:var(--ink);font-weight:500;width:36%}
+table.num td:nth-child(2)~td{font-weight:400}
+tr.hl td{background:#fafaff}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+
+/* callout for the "one rule" paragraph */
+.doc p.rule{background:var(--acc-soft);border:1px solid #dcdffd;border-radius:12px;padding:16px 20px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:28px 0}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--body);transition:.2s}
+.card:hover{text-decoration:none;border-color:var(--acc);box-shadow:0 10px 30px -18px rgba(79,70,229,.5);transform:translateY(-2px)}
+.card b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.card span{font-size:15px;line-height:1.55;color:var(--mute);display:block}
+.card i{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+
+mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
+.dim{opacity:.25}
+.nohit{color:var(--mute);font-style:italic}
+
+@media (max-width:1180px){.wrap{grid-template-columns:240px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  :root{--top:56px}
+  .top{padding:0 14px;gap:10px}
+  .menu{display:block}
+  .crumb{display:none}
+  .search{width:auto;flex:1;min-width:0;max-width:none}
+  .search input{font-size:16px}
+  .search kbd{display:none}
+  .wrap{display:block}
+  .side{position:fixed;inset:var(--top) 0 0 0;max-height:none;align-self:stretch;background:#fff;z-index:15;border-right:0;padding:24px 20px;transform:translateX(-100%);transition:transform .25s;visibility:hidden}
+  .side.open{transform:none;visibility:visible}
+  .doc{padding:28px 18px 80px}
+  .doc h1{font-size:30px}
+  .doc h2{font-size:22px;margin-top:44px}
+  .anchor{display:none}
+  td:first-child{min-width:120px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Feature docs</a>
+  <span class="crumb">/ Inbox (form messages)</span>
+  <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><kbd>/</kbd></label>
+</header>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Docs"><p class="side-h">Features</p><ul><li><a href="index.html">Overview</a></li><li class="cur"><a href="inbox.html" aria-current="page">Inbox (form messages)</a><ul class="sub"><li><a href="#status-and-what-is-left-2026-12-20">Status and what is left (2026-12-20)</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#test-cases-covered">Test cases covered</a></li><li><a href="#still-open">Still open</a></li></ul></li><li><a href="site-settings.html">Site settings</a></li><li><a href="spam-check.html">Spam check (a "Verify you are human" box on forms)</a></li></ul><p class="side-foot">Built from <code>docs/features</code><br>Source updated 2026-12-20</p></nav>
+  <main class="doc" id="doc">
+    <h1>Inbox (form messages)</h1>
+    
+    <p><strong>What:</strong> the screen where the owner reads what visitors sent through the site's forms. It used to be called Messages.</p>
+<p><strong>Why:</strong> the old screen showed a table, and each message opened on its own page. The owner wanted the Inbox from the Dashboard-settings design board, exactly (2026-12-20): the list and the open message side by side, as in an email app.</p>
+<p><strong>Where:</strong> sidebar <span class="arr">→</span> <strong>Inbox</strong> (with the count of unread messages), <code>/sites/&lt;id&gt;/messages</code>.</p>
+<h2 id="status-and-what-is-left-2026-12-20"><a class="anchor" href="#status-and-what-is-left-2026-12-20" aria-label="Link to this section">#</a>Status and what is left (2026-12-20)</h2>
+<p><strong>Done today:</strong> the Inbox redesign (list and message side by side, ticks, Subscribers table, Settings panel with email setup and per-form alerts), the security review (<code>docs/security-review-forms.md</code>) and the spam fixes (address limit, same text, links, trap on every form, sign-up confirm email). Commits <code>6c502b8f</code> and <code>0f010ffa</code>, on <code>lean-build</code> in PR 40.</p>
+<p><strong>Pending:</strong> spam protection with Cloudflare and Google reCAPTCHA (the spam check box). See <a href="spam-check.html">spam-check.md</a>.</p>
+<p><strong>Keys the servers need:</strong> <code>FORM_IP_SALT</code> (same value in the app and the sites Worker). Without it the too-fast check and the confirm emails are off. The spam check's keys are listed in spam-check.md.</p>
+<p><strong>Built but not tested live:</strong></p>
+<ul><li>Confirm emails and the <code>/_confirm</code> page (no verified email domain or salt on this computer).</li><li>Email steps 2–4 (turn on an address, DNS records, Check now, test email, Change address, Turn off), and alerts and the From address reaching a real inbox.</li><li>Clear from Zejify and Clear all subscribers (the delete itself), downloading only ticked rows, and the bulk Read / Spam / Delete buttons.</li><li>The 30-an-hour address limit (unit-tested only).</li><li>A narrow window, many messages (paging), and messages with files.</li></ul>
+<p><strong>Not built yet (design board):</strong> a "Replied" mark, a Download CSV dialog (form, dates, include spam), an undo toast after Spam or Delete, loading more as you scroll, and thank-you emails to visitors (paused).</p>
+<p><strong>Limits:</strong> forms that post to other services (Formspree and others) are not covered. Renaming a form in the code loses its settings.</p>
+<p><strong>Test data on Smash Point to clean up:</strong> the footer newsletter form, the sample subscribers, and the messages from Max, Rex, BotNoPass, Visitor With Pass, GoogleNoPass and GoogleWithPass.</p>
+<h2 id="how-it-works"><a class="anchor" href="#how-it-works" aria-label="Link to this section">#</a>How it works</h2>
+<p>The same for every site, however it was made (AI builder, MCP / import, by hand, editor chat): what counts is a form on the live site that sends to <code>/_forms/&lt;name&gt;</code> (docs/contact.md).</p>
+<p><strong>Top bar:</strong> breadcrumb <code>Sites / &lt;site&gt; / Inbox</code>, then:</p>
+<ul><li><strong>Settings:</strong> opens the forms and email setup (<code>?tab=forms</code>, <code>?tab=email</code>, titled "Inbox settings", with "Back to Inbox"). The board's settings panel (a side panel with each form's alerts) is <strong>not built yet</strong>: that is the next piece of work.</li><li><strong>⋯:</strong> <strong>Mark all as read</strong> (off when nothing is unread, or for someone who may only read) and <strong>Download CSV</strong> (the list as filtered).</li></ul>
+<p><strong>One box, two panes (380px | the rest), filling the screen; each pane scrolls on its own.</strong></p>
+<p>Left, the list:</p>
+<ul><li><strong>Search, without reloading the page</strong> (owner, 2026-12-20: "search in message should be ajax"): the list follows as you type, after a 0.3 s pause; a small spinner shows while it looks. Only the list and the open message are fetched again, and the cursor stays in the box. A new search starts on page 1 with no message open. <strong>Esc</strong> clears it; <code>/</code> anywhere jumps to it. The <strong>form</strong> select changes the list the same way, at once. Both still live in the address, so a filtered view can be shared and survives a refresh.</li><li><strong>Tabs:</strong> All (new and read), Unread, Spam, each with its count. The box in front ticks every row.</li><li><strong>Rows,</strong> newest first, under <strong>Today / Yesterday / Earlier</strong>:<ul><li>an avatar with the sender's initials, in one of the board's six tints (always the same for the same sender);</li><li>the name (or the email when no name was sent) and the time ("9:41 AM", "Yesterday", "Dec 9");</li><li>"Form · " and the first two lines of the message;</li><li>unread: name in bold with an orange dot.</li></ul></li><li><strong>Ticks:</strong> a row's tick shows on hover (always on touch screens). Shift-, ⌘- or Ctrl-click also ticks. Once something is ticked, the tabs give way to the <strong>dark bulk bar:</strong> "N selected", Download CSV, Mark as read, Spam (Not spam in the Spam tab), Delete (asks "Delete for good?" first) and ✕ to clear.</li><li>↑ / ↓ move through the list. 25 per page; Newer / Older at the bottom when there are more.</li></ul>
+<p>Right, the open message:</p>
+<ul><li><strong>Header</strong> (stays at the top while the message scrolls): a large avatar and the name. <strong>No buttons</strong> (owner, 2026-12-20: Reply, Mark as read, Spam and Delete removed from here). To act on a message, tick it in the list and use the bulk bar; the email address opens the email app to reply.</li><li>The email (a copy button shows on hover) and the phone (a <code>tel:</code> link), then "Form · from /page · Today, 9:41 AM".</li><li>The <strong>message</strong> in large text, then the <strong>other answers</strong> in two columns (labels as set in the form's settings; hidden fields left out). Files sent with the form show as before (photo preview, player, PDF, download).</li><li><strong>Opening a message marks it read</strong> (only when clicked, never on page load). With no message chosen, the newest is shown without marking it read.</li><li>Someone who may only read sees the list without ticks.</li></ul>
+<h3 id="subscribers-tab-sign-up-forms"><a class="anchor" href="#subscribers-tab-sign-up-forms" aria-label="Link to this section">#</a>Subscribers tab (sign-up forms)</h3>
+<p>The tabs are <strong>All · Unread · Spam · Subscribers</strong>, always in the same places (owner, 2026-12-20: "keep subscriber list tab… if others had no work we can disable them but keep them in their place").</p>
+<ul><li><strong>A sign-up form</strong> is one named like newsletter, subscribe, sign up, waitlist, notify or updates, or one whose only fields are an email (and a name) (<code>formKind</code> in <code>siteForms.ts</code>, <code>subscriptionForms</code> in <code>view.ts</code>).</li><li><strong>All forms:</strong> every tab works; Subscribers lists the sign-ups of every sign-up form (greyed out when the site has none). Sign-ups still show under All as messages too.</li><li><strong>A sign-up form chosen</strong> in the form select: its Inbox shows like any form's (list and reader; All / Unread / Spam work). Clicking <strong>Subscribers</strong> shows the same sign-ups as a table; All goes back (owner, 2026-12-20: "if user select newsletter form then inbox should be like that forms inbox but if click on subscriptions list then display as table"). <strong>Another form chosen:</strong> Subscribers is greyed out. A greyed tab says why on hover.</li><li><strong>The list</strong> spans the whole box: Email, Name, Signed up, Page, newest first, 25 a page, with the Inbox's search box.</li><li><strong>Download list</strong> (also in ⋯) downloads every subscriber of the view as <code>subscribers-&lt;date&gt;.csv</code> (cells made safe for spreadsheets). Then a dialog: "Downloaded 31 subscribers", <strong>Keep</strong> (default) or <strong>Clear from Zejify</strong>.</li><li><strong>Confirmed (2026-12-20):</strong> with a verified email domain, each new sign-up gets one "Confirm your subscription" email; the table shows <strong>Confirmed</strong> or <strong>Waiting</strong>, and both downloads add a Confirmed column. Without a verified domain the column does not show. Rules: <code>docs/security-review-forms.md</code> point 6, code <code>src/forms/confirm.ts</code>.</li><li><strong>Ticks:</strong> the dark bar gives <strong>Download</strong> (only the ticked ones, a file made in the browser) and <strong>Delete</strong> ("Delete for good?").</li><li><strong>⋯ <span class="arr">→</span> Clear all subscribers…</strong> asks once, then deletes every sign-up of the view for good (spam is left alone).</li><li><code>?show=subs</code> on a site with no sign-up form falls back to All.</li></ul>
+<p>Code: <code>SubscriberList</code> and <code>InboxTabs</code> in <code>Inbox.tsx</code>, <code>clearSubscribersAction</code> in <code>actions.ts</code>, the <code>forms</code> list in <code>SubmissionQuery</code> (<code>packages/db/src/formSubmissions.ts</code>), the CSV route's <code>show=subs</code>.</p>
+<h3 id="settings-panel-top-bar-settings"><a class="anchor" href="#settings-panel-top-bar-settings" aria-label="Link to this section">#</a>Settings panel (top bar <span class="arr">→</span> Settings)</h3>
+<p>Between Email and Forms: <strong>Spam check</strong> (which service shows the "Verify you are human" box), and each form card has a <strong>Spam check</strong> switch. See <a href="spam-check.html">spam-check.md</a>.</p>
+<p>Opens on the right over the Inbox, as the board draws it (Esc or a click outside closes it; with unsaved changes it shakes "Unsaved changes" instead). Settings and ⋯ are never open together: opening one closes the other (a panel with unsaved changes stays open and shakes instead). <strong>Everything about email is set here, on one spot</strong> (owner, 2026-12-20: "we have to do mail setup in the same spot. no other pages"). Two sections:</p>
+<p><strong>Email</strong> (one card, four steps; its buttons act at once):</p>
+<ol><li><strong>No domain on the site:</strong> "New messages are saved here" and <strong>Connect a domain</strong> (opens Domains).</li><li><strong>A domain:</strong> the owner types the first part (<code>hello</code> @something.com, a select when the site has several domains) and presses <strong>Turn on</strong>. No mailbox is needed for it.</li><li><strong>Waiting for the domain's records</strong> ("Almost ready"): <strong>Connect with GoDaddy in one click</strong> where the domain's company supports it (Domain Connect); else the records, each with Copy, and <strong>Copy all settings</strong> to send to whoever looks after the domain. "2 of 3 found", <strong>Check now</strong>, <strong>Cancel</strong>. We also check by ourselves when the Inbox opens (at most every 2 minutes). Back from the one-click page (<code>?connected=1</code>), the panel opens by itself.</li><li><strong>Sending:</strong> the address with a green "Sending", the <strong>From name</strong> (saved with Save), <strong>Send a test email</strong> (to the signed-in person only), <strong>Change address</strong> (another first part at the same domain, no new records) and <strong>Turn off</strong> (asks first; messages then stay in the Inbox only).</li></ol>
+<p>The setup is for the <strong>domain</strong>: once its records are in, every address at it works, so there is one setup per site.</p>
+<p><strong>Forms</strong> (one card each, always at full strength: Edit in editor and the counts work without email; owner, 2026-12-20): name, <strong>Edit in editor</strong>, where it is, its message count and last message, then:</p>
+<ul><li><strong>Edit in editor</strong> opens the page with <strong>only the form's section unlocked</strong>, like Cookie notice <span class="arr">→</span> Edit with AI (owner, 2026-12-20: "edit form should behave like edit cookie"): <code>/build/site/&lt;id&gt;/&lt;page&gt;?form=&lt;name&gt;&amp;back=/sites/&lt;id&gt;/messages</code>. The editor finds the form that sends to <code>/_forms/&lt;name&gt;</code> (reading its address from the page's source, since the canvas takes <code>action</code> off forms) and opens its section in locked focus: the rest of the page is faded and cannot be picked, the top bar says "Contact form" and <strong>Back to Inbox</strong>, and the chat changes only the form (refusing anything else). Code: <code>formPart</code> in <code>apps/web/src/fileEditor/v2/globalParts.ts</code>, the <code>?form=</code> effect in <code>FileBuilder.tsx</code>.</li><li><strong>Alerts:</strong> who also gets each message by email. Different forms can go to different people.</li><li><strong>From:</strong> the address this form's emails come from, e.g. <code>bookings@something.com</code> for Book a trial. Empty: the main address. Any address at the domain works without more setup.</li></ul>
+<p><strong>Who gets the email (owner, 2026-12-20):</strong></p>
+<ul><li>Every message is <strong>saved in the Inbox, always</strong>.</li><li><strong>Nothing is emailed until the site's email domain is verified</strong> (decided 2026-11-22).</li><li>Then each message is also emailed to the <strong>form's own list</strong>, or to the <strong>workspace owners</strong> (their sign-in address, Gmail or not) when the list is empty.</li><li>A list holds <strong>only addresses at the site's verified domain</strong>: <code>info@</code>, <code>contact@</code>, <code>sales@something.com</code>. Gmail, Yahoo, another domain or a sub-domain are refused: "Only addresses at something.com can be added." Up to 10 per form; "Use for all forms" copies one form's list to the others. Verifying the domain proves the owner controls it, so no one can use our sending to email strangers (that was why lists used to be limited to workspace members).</li><li>The same rule is checked when saving and again before each email is sent, so an address left from before, or a domain changed since, is skipped and the owners get the email instead.</li><li><strong>Thank-you emails to visitors are paused</strong> (owner, 2026-12-20: "no thank you mail needed for now"; <code>THANK_YOU_EMAILS = false</code> in <code>alerts.ts</code>). The switch is gone from the form screen; stored words are kept for later.</li></ul>
+<p>The old Email setup screen (<code>?tab=email</code>) and each form's screen (subject, fields) still exist; the Inbox no longer links to Email setup.</p>
+<p><strong>Every value is a stranger's text:</strong> only shown as React text (escaped), never as HTML.</p>
+<p><strong>Code:</strong> <code>apps/web/app/(dashboard)/sites/[siteId]/messages/page.tsx</code> (the Inbox branch), <code>apps/web/src/dashboard/Inbox.tsx</code> (the parts that react), <code>apps/web/src/styles/inbox-design.css</code> (the board's values, scoped under <code>.ibx</code>), <code>apps/web/src/forms/view.ts</code> (initials, tints, groups, times, phone and message fields), <code>apps/web/src/dashboard/actions.ts</code> (<code>markAllMessagesReadAction</code>, plus the existing bulk action), <code>apps/web/src/dashboard/InboxSettings.tsx</code> (the panel), <code>apps/web/src/dashboard/formsActions.ts</code> (<code>saveInboxSettingsAction</code>, <code>changeAddressAction</code>, and the existing domain set-up, check, remove and test-email actions), <code>apps/web/src/forms/alertText.ts</code> (<code>alertDomainOf</code>, <code>alertAddressProblem</code>, <code>cleanAlertList</code>: the domain rule; <code>formFromAddress</code>: a form's sending address) and <code>apps/web/src/forms/alerts.ts</code> (<code>alertRecipients</code>, used before every send).</p>
+<h2 id="test-cases-covered"><a class="anchor" href="#test-cases-covered" aria-label="Link to this section">#</a>Test cases covered</h2>
+<h3 id="automated-apps-web-test-inboxview-test-ts-apps-web-test-forms-test-ts-apps-web-test-formalerts-test-ts"><a class="anchor" href="#automated-apps-web-test-inboxview-test-ts-apps-web-test-forms-test-ts-apps-web-test-formalerts-test-ts" aria-label="Link to this section">#</a>Automated (<code>apps/web/test/inboxView.test.ts</code>, <code>apps/web/test/forms.test.ts</code>, <code>apps/web/test/formAlerts.test.ts</code>)</h3>
+<div class="tbl"><table><thead><tr><th>Case</th><th>Expected</th></tr></thead><tbody><tr><td>Initials</td><td>"Elena Ruiz" <span class="arr">→</span> ER, "Cher" <span class="arr">→</span> C, "james.oduya@outlook.com" <span class="arr">→</span> J, empty <span class="arr">→</span> ?</td></tr><tr><td>Tints</td><td>The same sender always gets the same tint, one of the board's six.</td></tr><tr><td>Groups</td><td>Just after midnight today <span class="arr">→</span> Today; late yesterday <span class="arr">→</span> Yesterday; Dec 9 <span class="arr">→</span> Earlier.</td></tr><tr><td>Times</td><td>Today "9:41 AM"; "Yesterday"; "Dec 9"; another year "Nov 30, 2025"; header "Today, 9:41 AM", "Dec 9, 11:20 AM".</td></tr><tr><td>Fields</td><td><code>phone</code> and <code>message</code> found; an empty phone or no message field gives none.</td></tr><tr><td>Alert addresses</td><td>With something.com verified: info@ and Contact@Something.com kept (lower case), me@gmail.com skipped; only Gmail left <span class="arr">→</span> the owners; domain not verified <span class="arr">→</span> the owners.</td></tr><tr><td>Why an address is refused</td><td>gmail.com and mail.something.com: "Only addresses at something.com can be added."; not an address; no domain: "Connect your domain mail first."; repeats removed.</td></tr><tr><td>A form's sending address</td><td><code>bookings</code> <span class="arr">→</span> bookings@something.com; none or a bad one <span class="arr">→</span> the main address; domain not verified <span class="arr">→</span> none. Stored only when plain (<code> Bookings </code> <span class="arr">→</span> bookings; one with @ or a line break dropped).</td></tr><tr><td>Thank-you emails</td><td>Off.</td></tr><tr><td>Sign-up forms</td><td>newsletter, waitlist and an email-only <code>footer</code> form are; contact and a booking with an email are not.</td></tr><tr><td>Subscribers query</td><td>All sign-up forms, or the chosen one (with search and page 2); another form finds none; <code>show=subs</code> is kept. Several forms at once in the database: 2 of booking + contact, 1 of booking, none for an empty list.</td></tr><tr><td>Existing message tests</td><td>Receiving, spam, files, filters, paging, CSV (33 tests) still pass.</td></tr></tbody></table></div>
+<h3 id="checked-live-smash-point-4-sample-messages-sent-through-its-own-contact-form-2026-12-20"><a class="anchor" href="#checked-live-smash-point-4-sample-messages-sent-through-its-own-contact-form-2026-12-20" aria-label="Link to this section">#</a>Checked live (Smash Point, 4 sample messages sent through its own contact form, 2026-12-20)</h3>
+<div class="tbl"><table class="num"><thead><tr><th>#</th><th>Case</th><th>Result</th></tr></thead><tbody><tr><td>1</td><td>Open the Inbox</td><td>Two panes as on the board; the newest shown; sidebar says Inbox with the unread count.</td></tr><tr><td>2</td><td>Click Tom Becker, then David Kim</td><td>Each opened and became read: dots gone, Unread and the sidebar went 4 <span class="arr">→</span> 2.</td></tr><tr><td>3</td><td>Hover a row, click its tick</td><td>The dark bulk bar replaced the tabs ("1 selected"); ✕ brought the tabs back.</td></tr><tr><td>4</td><td>⋯</td><td>Mark all as read and Download CSV.</td></tr><tr><td>5</td><td>Settings, <code>?tab=email</code>, Spam tab, search "parking", Unread tab</td><td>"Inbox settings" screens open; "No spam"; 1 row; 2 rows.</td></tr><tr><td>6</td><td>Console</td><td>No errors.</td></tr><tr><td>7</td><td>Type "junior" in the search</td><td>The list went from 4 to the 3 that mention it while typing; same page (no reload), address <code>?q=junior</code>, cursor still in the box.</td></tr><tr><td>8</td><td>Esc in the search</td><td>Cleared; all 4 back, no reload.</td></tr><tr><td>9</td><td>Open message after the buttons were removed</td><td>Name, email, phone and the message; no Reply or icon buttons; no console errors.</td></tr><tr><td>10</td><td>Settings (Smash Point, no email domain)</td><td>The panel slides in on the right: orange note with the Email setup link, the Contact card "On Home · 4 messages · last today", Alerts "Inbox only", no Add button.</td></tr><tr><td>11</td><td>Esc, then a click outside</td><td>Each closed the panel; no console errors.</td></tr><tr><td>15</td><td>Subscribers on Smash Point (no sign-up form)</td><td>The tab is in its place, greyed, "Subscribers 0"; with Contact chosen it stays greyed; <code>?show=subs</code> shows All; no console errors.</td></tr><tr><td>16</td><td>Subscribers with a real sign-up form (Smash Point footer, <code>/_forms/newsletter</code>, 3 sample sign-ups sent from the live page)</td><td>"Subscribers 3" active under All forms; picking Newsletter shows its normal Inbox (2 sign-ups, list and reader, <code>?form=newsletter</code>), Subscribers opens the table (<code>&amp;show=subs</code>) and All goes back; table Email / Name / Signed up / Page; tick one <span class="arr">→</span> dark bar <span class="arr">→</span> Delete <span class="arr">→</span> "Delete for good?" <span class="arr">→</span> "1 subscriber deleted."; Download list <span class="arr">→</span> <code>subscribers-2026-12-20.csv</code> with the 2 left, then "Downloaded 2 subscribers" Keep / Clear from Zejify, Keep closes it; ⋯ shows Mark all as read, Download list, Clear all subscribers… in red.</td></tr><tr><td>14</td><td>Settings, then ⋯, then Settings</td><td>⋯ closed the panel and opened the menu; Settings closed the menu and opened the panel; no console errors.</td></tr><tr><td>13</td><td>Edit in editor on the Contact card</td><td>Editor opened on Home with "Contact form" in focus and Back to Inbox; the section above faded; a click on the heading selected it and kept focus; a click on the faded section above did nothing; Back returned to the Inbox; no console errors.</td></tr><tr><td>12</td><td>Settings after the Email card was added (no domain)</td><td>Email: "Send messages to your email · Off", Connect a domain; Forms at full strength, "Alerts turn on once your email is sending."; no console errors.</td></tr></tbody></table></div>
+<h3 id="not-tested-live-yet"><a class="anchor" href="#not-tested-live-yet" aria-label="Link to this section">#</a>Not tested live yet</h3>
+<ul><li><strong>Clear from Zejify</strong> and <strong>⋯ <span class="arr">→</span> Clear all subscribers…</strong> (the delete itself; the dialogs and the menu entry were seen).</li><li>Downloading only ticked rows (made in the browser).</li></ul>
+<ul><li>A chat request in the locked form editor (the AI key here is refused), and a form on a page with no <code>&lt;section&gt;</code> around it (then only the form itself is unlocked).</li></ul>
+<ul><li>Bulk Mark as read, Spam and Delete, and Mark all as read (the actions are the same as before and covered by tests; the new buttons were not pressed).</li><li><strong>Email steps 2 to 4 and the Forms editing</strong>: turning on an address, the records and one click, Check now, Cancel, the From name, test email, Change address, Turn off; adding, removing and saving addresses, "Use for all forms", a refused Gmail address, a form's From address, and an email actually reaching an added address (no site here has a domain connected, and this computer saves emails as files in <code>.data/mail</code> instead of sending them).</li><li>A narrow window (the panes stack under 900px).</li><li>Many messages (paging) and files in a message, in the new layout.</li></ul>
+<h2 id="still-open"><a class="anchor" href="#still-open" aria-label="Link to this section">#</a>Still open</h2>
+<ul><li><strong>"Replied"</strong> mark (board: a reply arrow on the row and a "Replied" chip): needs the app to record a reply first.</li><li><strong>Download CSV dialog</strong> (board: form, date range, include spam). Today it downloads the list as filtered; the bulk bar's Download CSV does the same, not only the ticked rows.</li><li><strong>Undo toast</strong> after spam or delete (board), and loading older messages as you scroll (today Newer / Older).</li><li>The sidebar's unread badge stays the app's dark one (the board's is orange), as on every other screen.</li></ul>
+    
+    <p class="nohit" id="nohit" hidden>Nothing on this page matches your search.</p>
+  </main>
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li class="l2"><a href="#status-and-what-is-left-2026-12-20">Status and what is left (2026-12-20)</a></li><li class="l2"><a href="#how-it-works">How it works</a></li><li class="l3"><a href="#subscribers-tab-sign-up-forms">Subscribers tab (sign-up forms)</a></li><li class="l3"><a href="#settings-panel-top-bar-settings">Settings panel (top bar <span class="arr">→</span> Settings)</a></li><li class="l2"><a href="#test-cases-covered">Test cases covered</a></li><li class="l3"><a href="#automated-apps-web-test-inboxview-test-ts-apps-web-test-forms-test-ts-apps-web-test-formalerts-test-ts">Automated (<code>apps/web/test/inboxView.test.ts</code>, <code>apps/web/test/forms.test.ts</code>, <code>apps/web/test/formAlerts.test.ts</code>)</a></li><li class="l3"><a href="#checked-live-smash-point-4-sample-messages-sent-through-its-own-contact-form-2026-12-20">Checked live (Smash Point, 4 sample messages sent through its own contact form, 2026-12-20)</a></li><li class="l3"><a href="#not-tested-live-yet">Not tested live yet</a></li><li class="l2"><a href="#still-open">Still open</a></li></ul></aside>
+</div>
+<script>(function(){
+  var menu=document.getElementById('menu'),side=document.getElementById('side');
+  function setMenu(o){menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');side.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+  menu.addEventListener('click',function(){setMenu(!side.classList.contains('open'))});
+  side.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // highlight the paragraph that states "the one rule"
+  document.querySelectorAll('.doc p').forEach(function(p){if(/^the one rule/i.test(p.textContent.trim()))p.classList.add('rule')});
+
+  // scroll spy for both the right-hand list and the sidebar sub-list
+  var heads=[].slice.call(document.querySelectorAll('.doc h2[id],.doc h3[id]'));
+  var links=[].slice.call(document.querySelectorAll('.toc a,.side .sub a'));
+  function spy(){
+    var cur=null,y=innerHeight*0.25;
+    heads.forEach(function(h){if(h.getBoundingClientRect().top<y)cur=h.id});
+    var h2=cur;if(cur){var el=document.getElementById(cur);while(el&&el.tagName!=='H2'){el=el.previousElementSibling}if(el)h2=el.id}
+    links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.classList.toggle('on',a.closest('.side')?id===h2:id===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  // search: highlight matches, dim blocks without one, jump to the first
+  var q=document.getElementById('q'),doc=document.getElementById('doc'),nohit=document.getElementById('nohit');
+  var blocks=[].slice.call(doc.querySelectorAll(':scope > p, :scope > ul, :scope > ol, :scope > .tbl, :scope > h2, :scope > h3, :scope > h4'));
+  function clear(){doc.querySelectorAll('mark').forEach(function(m){m.replaceWith(document.createTextNode(m.textContent))});doc.normalize();blocks.forEach(function(b){b.classList.remove('dim')})}
+  function run(){
+    clear();var t=q.value.trim().toLowerCase();nohit.hidden=true;if(t.length<2)return;
+    var first=null,any=false;
+    blocks.forEach(function(b){
+      if(b.textContent.toLowerCase().indexOf(t)<0){b.classList.add('dim');return}
+      any=true;var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),n,list=[];
+      while(n=w.nextNode())list.push(n);
+      list.forEach(function(n){var s=n.nodeValue,i=s.toLowerCase().indexOf(t);if(i<0)return;var f=document.createDocumentFragment(),p=0;
+        while(i>=0){f.appendChild(document.createTextNode(s.slice(p,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.appendChild(m);if(!first)first=m;p=i+t.length;i=s.toLowerCase().indexOf(t,p)}
+        f.appendChild(document.createTextNode(s.slice(p)));n.parentNode.replaceChild(f,n)});
+    });
+    nohit.hidden=any;if(first)first.scrollIntoView({block:'center'});
+  }
+  var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,180)});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();q.blur()}});
+  addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>
