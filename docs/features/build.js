@@ -62,6 +62,15 @@ function md(text) {
       out.push(`<h${lvl} id="${id}"><a class="anchor" href="#${id}" aria-label="Link to this section">#</a>${html}</h${lvl}>`);
       i++; continue;
     }
+    if (/^\s*>/.test(line)) {
+      flush();
+      const q = [];
+      while (i < lines.length && /^\s*>/.test(lines[i])) q.push(lines[i++].replace(/^\s*>\s?/, ''));
+      const inner = md(q.join('\n'));
+      const warn = /pending|warning|not ready|todo/i.test(q[0]) ? ' warn' : '';
+      out.push(`<div class="callout${warn}">${inner.html}</div>`);
+      continue;
+    }
     if (/^---+$/.test(line.trim())) { flush(); out.push('<hr>'); i++; continue; }
     if (line.trim().startsWith('|') && lines[i + 1] && /^\s*\|?\s*:?-{2,}/.test(lines[i + 1])) {
       flush();

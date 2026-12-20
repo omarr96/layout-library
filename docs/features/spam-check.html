@@ -114,6 +114,12 @@ mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
   .anchor{display:none}
   td:first-child{min-width:120px}
 }
+.callout{border:1px solid #dcdffd;background:var(--acc-soft);border-radius:12px;padding:16px 20px;margin:0 0 24px}
+.callout.warn{border-color:#f5d48a;background:#fff8e6}
+.callout.warn strong:first-child{color:#8a5a00}
+.callout>*:last-child{margin-bottom:0}
+.callout ol,.callout ul{margin-bottom:12px}
+.toc code,.side code{background:none;padding:0;font:inherit;color:inherit}
 </style>
 </head>
 <body>
@@ -128,7 +134,9 @@ mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
   <main class="doc" id="doc">
     <h1>Spam check (a "Verify you are human" box on forms)</h1>
     
-    <p>&gt; <strong>Status: PENDING (owner, 2026-12-20).</strong> Built, committed (<code>0f010ffa</code>) and tested live with the test keys, but not ready &gt; to use. Before it is: &gt; 1. <strong>Keys</strong> on staging and production: <code>TURNSTILE_API_TOKEN</code> (Cloudflare, Turnstile edit), <code>CF_ACCOUNT_ID</code>, &gt;    <code>SECRETS_KEY</code> (see <code>apps/web/.env.example</code>). The owner adds them later. &gt; 2. <strong>Share Cloudflare keys between sites.</strong> The free plan allows 20 keys (widgets) per account and 10 addresses per key &gt;    (<a href="https://developers.cloudflare.com/turnstile/plans/" target="_blank" rel="noopener">Cloudflare plans</a>). Today the code makes one key per site, so it &gt;    would stop at the 21st site. Plan: one shared key for the sites domain (it covers every free address), custom domains &gt;    packed about 10 to a key, and Google reCAPTCHA or Enterprise once all are full. &gt; 3. Test a real Cloudflare key made through the API, its addresses following a domain change, the Worker path, and Google v3. &gt; &gt; Google reCAPTCHA with the owner's own keys already works without any of this.</p>
+    <div class="callout warn"><p><strong>Status: PENDING (owner, 2026-12-20).</strong> Built, committed (<code>0f010ffa</code>) and tested live with the test keys, but not ready to use. Before it is:</p>
+<ol><li><strong>Keys</strong> on staging and production: <code>TURNSTILE_API_TOKEN</code> (Cloudflare, Turnstile edit), <code>CF_ACCOUNT_ID</code>, <code>SECRETS_KEY</code> (see <code>apps/web/.env.example</code>). The owner adds them later.</li><li><strong>Share Cloudflare keys between sites.</strong> The free plan allows 20 keys (widgets) per account and 10 addresses per key (<a href="https://developers.cloudflare.com/turnstile/plans/" target="_blank" rel="noopener">Cloudflare plans</a>). Today the code makes one key per site, so it would stop at the 21st site. Plan: one shared key for the sites domain (it covers every free address), custom domains packed about 10 to a key, and Google reCAPTCHA or Enterprise once all are full.</li><li>Test a real Cloudflare key made through the API, its addresses following a domain change, the Worker path, and Google v3.</li></ol>
+<p>Google reCAPTCHA with the owner's own keys already works without any of this.</p></div>
 <h2 id="what"><a class="anchor" href="#what" aria-label="Link to this section">#</a>What</h2>
 <p>A box a site's forms can show just above their send button. It proves a person sent the message, not a bot. The owner turns it on for each form in <strong>Inbox <span class="arr">→</span> Settings</strong>:</p>
 <ul><li><strong>Zejify spam check</strong> (the default, recommended): Cloudflare Turnstile with a key Zejify makes for the site. Nothing to set up, free, and usually no puzzle for real people. Two looks: <strong>A small box above the button</strong> or <strong>Only when needed</strong> (shown only when Cloudflare is unsure).</li><li><strong>My own Google reCAPTCHA</strong>: the owner brings their own keys from Google: v2 (the "I'm not a robot" box) or v3 (invisible). Site key, secret key, <strong>Check keys</strong>, a link to Google's key page, and the site's addresses to add there.</li></ul>
