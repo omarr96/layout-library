@@ -10597,7 +10597,7 @@ window.DESIGNS = {
       "cat": "docs",
       "slug": "feature-docs",
       "title": "Feature docs · AI Builder",
-      "desc": "Feature docs for the AI Builder (Site settings, Inbox, Spam check): what each feature is, how it works for each way a site is made, and what is tested. Sidebar, on-page contents, search. Built from the Markdown in docs/features.",
+      "desc": "Feature docs for the AI Builder (Site settings, Inbox, Spam check, SEO, Analytics): what each feature is, how it works for each way a site is made, and what is tested. Sidebar, on-page contents, search. Built from the Markdown in docs/features.",
       "tags": [
         "Docs"
       ],
@@ -10610,6 +10610,14 @@ window.DESIGNS = {
         {
           "label": "Inbox",
           "href": "docs/features/inbox.html"
+        },
+        {
+          "label": "SEO",
+          "href": "docs/features/seo.html"
+        },
+        {
+          "label": "Analytics",
+          "href": "docs/features/analytics.html"
         },
         {
           "label": "Site settings",
