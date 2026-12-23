@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pages · Feature docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 9h9l4 4v10H10z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--soft:#f7f7fb;--line:#e7e7ef;--ink:#17171f;--body:#3b3b4a;--mute:#6b6b7b;--acc:#4f46e5;--acc-soft:#eef0ff;--code:#f2f2f7;--top:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 20px)}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+code{font:500 max(14px,.86em)/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--code);color:#2b2b8f;padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;white-space:nowrap;flex:none;align-items:center;gap:10px;font-weight:700;color:var(--ink);font-size:16px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--mute);width:280px;cursor:text}
+.search:focus-within{border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.search input{border:0;background:none;outline:0;font:inherit;font-size:15px;color:var(--ink);flex:1;min-width:0}
+kbd{font:500 12px/1 "JetBrains Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:3px 6px;background:#fff;color:var(--mute)}
+.menu{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;flex:none}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);border-radius:2px;content:"";transition:.2s}
+.menu span{top:18px}.menu span::before{left:0;right:0;top:-6px}.menu span::after{left:0;right:0;top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr) 240px;max-width:1440px;margin:0 auto}
+.side,.toc{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow:auto;padding:32px 20px}
+.side{border-right:1px solid var(--line)}
+.side-h,.toc-h{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.side ul,.toc ul{list-style:none;margin:0;padding:0}
+.side>ul>li>a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-weight:500;font-size:15px}
+.side>ul>li>a:hover{background:var(--soft);text-decoration:none}
+.side li.cur>a{background:var(--acc-soft);color:var(--acc);font-weight:600}
+.side .sub{margin:6px 0 10px 12px;border-left:1px solid var(--line)}
+.side .sub a{display:block;padding:5px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.side .sub a:hover,.toc a:hover{color:var(--ink);text-decoration:none}
+.side .sub a.on{color:var(--acc);font-weight:600;border-left:2px solid var(--acc);margin-left:-1px}
+.side-foot{margin:24px 0 0;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mute)}
+.toc{padding-left:8px}
+.toc li a{display:block;padding:4px 0 4px 12px;font-size:14px;line-height:1.45;color:var(--mute);border-left:2px solid transparent}
+.toc li.l3 a{padding-left:24px}
+.toc a.on{color:var(--acc);border-left-color:var(--acc);font-weight:500}
+
+.doc{padding:40px 56px 120px;min-width:0;max-width:900px}
+.doc h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 12px}
+.meta{display:inline-block;margin:0 0 28px;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.5}
+.meta em{font-style:normal}
+.doc h2{font-size:26px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:56px 0 14px}
+.doc h3{font-size:19px;color:var(--ink);margin:36px 0 10px}
+.doc h4{font-size:16px;color:var(--ink);margin:26px 0 8px}
+.doc h2,.doc h3,.doc h4{position:relative}
+.anchor{position:absolute;left:-1.1em;opacity:0;color:var(--mute);font-weight:400;padding-right:.3em}
+h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:1}
+.anchor:hover{text-decoration:none;color:var(--acc)}
+.doc p{margin:0 0 16px}
+.doc strong{color:var(--ink);font-weight:600}
+.doc hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+.doc ul,.doc ol{margin:0 0 18px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--acc)}
+.doc li ul,.doc li ol{margin:6px 0 4px}
+.arr{color:var(--mute)}
+
+.tbl{overflow-x:auto;margin:8px 0 24px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+th{text-align:left;background:var(--soft);color:var(--ink);font-weight:600;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:500;width:26%;min-width:150px}
+table.num td:first-child{width:44px;min-width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+table.num td:nth-child(2){color:var(--ink);font-weight:500;width:36%}
+table.num td:nth-child(2)~td{font-weight:400}
+tr.hl td{background:#fafaff}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+
+/* callout for the "one rule" paragraph */
+.doc p.rule{background:var(--acc-soft);border:1px solid #dcdffd;border-radius:12px;padding:16px 20px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:28px 0}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--body);transition:.2s}
+.card:hover{text-decoration:none;border-color:var(--acc);box-shadow:0 10px 30px -18px rgba(79,70,229,.5);transform:translateY(-2px)}
+.card b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.card span{font-size:15px;line-height:1.55;color:var(--mute);display:block}
+.card i{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+
+mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
+.dim{opacity:.25}
+.nohit{color:var(--mute);font-style:italic}
+
+@media (max-width:1180px){.wrap{grid-template-columns:240px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  :root{--top:56px}
+  .top{padding:0 14px;gap:10px}
+  .menu{display:block}
+  .crumb{display:none}
+  .search{width:auto;flex:1;min-width:0;max-width:none}
+  .search input{font-size:16px}
+  .search kbd{display:none}
+  .wrap{display:block}
+  .side{position:fixed;inset:var(--top) 0 0 0;max-height:none;align-self:stretch;background:#fff;z-index:15;border-right:0;padding:24px 20px;transform:translateX(-100%);transition:transform .25s;visibility:hidden}
+  .side.open{transform:none;visibility:visible}
+  .doc{padding:28px 18px 80px}
+  .doc h1{font-size:30px}
+  .doc h2{font-size:22px;margin-top:44px}
+  .anchor{display:none}
+  td:first-child{min-width:120px}
+}
+.callout{border:1px solid #dcdffd;background:var(--acc-soft);border-radius:12px;padding:16px 20px;margin:0 0 24px}
+.callout.warn{border-color:#f5d48a;background:#fff8e6}
+.callout.warn strong:first-child{color:#8a5a00}
+.callout>*:last-child{margin-bottom:0}
+.callout ol,.callout ul{margin-bottom:12px}
+.toc code,.side code{background:none;padding:0;font:inherit;color:inherit}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Feature docs</a>
+  <span class="crumb">/ Pages</span>
+  <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><kbd>/</kbd></label>
+</header>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Docs"><p class="side-h">Features</p><ul><li><a href="index.html">Overview</a></li><li><a href="analytics.html">Analytics</a></li><li><a href="editor-and-publishing.html">Editor saving and publishing</a></li><li><a href="inbox.html">Inbox (form messages)</a></li><li><a href="mcp.html">Zejify MCP (your own AI app)</a></li><li class="cur"><a href="pages.html" aria-current="page">Pages</a><ul class="sub"><li><a href="#page-status">Page status</a></li><li><a href="#protected-pages">Protected pages</a></li><li><a href="#child-pages-parent">Child pages (Parent)</a></li><li><a href="#the-list">The list</a></li><li><a href="#page-actions">Page actions</a></li><li><a href="#fix-with-ai-seo-panel">Fix with AI (SEO panel)</a></li><li><a href="#what-has-been-checked">What has been checked</a></li><li><a href="#where-the-app-differs-from-the-agreed-rules">Where the app differs from the agreed rules</a></li></ul></li><li><a href="seo.html">SEO page (dashboard) and the Pages › Search view</a></li><li><a href="site-settings.html">Site settings</a></li><li><a href="spam-check.html">Spam check (a "Verify you are human" box on forms)</a></li></ul><p class="side-foot">Built from <code>docs/features</code><br>Source updated 2026-12-23</p></nav>
+  <main class="doc" id="doc">
+    <h1>Pages</h1>
+    
+    <p>The Pages screen (Dashboard <span class="arr">→</span> a site <span class="arr">→</span> <strong>Pages</strong>) lists every page of a site. From here a page can be made, put live or taken off, protected with a password, copied, made the home page, moved or deleted.</p>
+<p><strong>The one rule behind all of it:</strong> a page's status is its own choice, saved with the page. Publishing the site only creates the live address; a page shows there only if its status lets it. Nothing goes live by surprise.</p>
+<hr>
+<h2 id="page-status"><a class="anchor" href="#page-status" aria-label="Link to this section">#</a>Page status</h2>
+<p>Every page is one of three:</p>
+<div class="tbl"><table><thead><tr><th>Status</th><th>What visitors see</th></tr></thead><tbody><tr><td><strong>Published</strong></td><td>The page, on the live site.</td></tr><tr><td><strong>Draft</strong></td><td>Nothing: the page is not on the live site. The person can still open and edit it.</td></tr><tr><td><strong>Protected</strong></td><td>The page, after signing in with a user name and password.</td></tr></tbody></table></div>
+<p><strong>Where it is set:</strong></p>
+<ul><li>The status menu in the Pages list.</li><li>The arrow next to <strong>Save</strong> in the editor (Published, Draft, Protected).</li><li>The person's own AI app, over MCP.</li></ul>
+<p><strong>The rules:</strong></p>
+<ul><li>The status is saved with the page. It is never guessed from what is on the live site, so a Draft stays a Draft whatever happens to the site.</li><li><strong>The home page is always Published.</strong> It can't be made a Draft or Protected, deleted, or ticked in the list. The server refuses it too, not only the screen. The same goes for the "page not found" and maintenance pages.</li><li><strong>A new page starts as a Draft</strong>, before and after the site is live. It hasn't been checked yet, so putting it live is the person's choice. After the editor chat makes a page, it says the page is a draft and offers <strong>Publish this page</strong>.</li><li><strong>Making a live page a Draft takes it off the live site straight away.</strong></li></ul>
+<hr>
+<h2 id="protected-pages"><a class="anchor" href="#protected-pages" aria-label="Link to this section">#</a>Protected pages</h2>
+<p>Visitors sign in with a user name and a password in the browser's own box.</p>
+<ul><li>The browser draws the box, so there is nothing to design or maintain.</li><li>The password is stored scrambled (hashed) and is never shown again.</li></ul>
+<hr>
+<h2 id="child-pages-parent"><a class="anchor" href="#child-pages-parent" aria-label="Link to this section">#</a>Child pages (Parent)</h2>
+<p>The <strong>New page</strong> window has a <strong>Parent</strong> field (None by default). A child page lives under its parent's address: <code>/services/surgery</code>.</p>
+<ul><li>If the parent is in the menu, the new page is added under it as a dropdown item.</li><li>A parent with children can't be made the home page.</li></ul>
+<p><strong>Why it matters:</strong> sites with sections (Services, then Surgery) get clean addresses and a menu that matches.</p>
+<hr>
+<h2 id="the-list"><a class="anchor" href="#the-list" aria-label="Link to this section">#</a>The list</h2>
+<ul><li><strong>Tick and save several at once:</strong> tick pages, then <strong>Save as Published</strong> or <strong>Save as Draft</strong>. <strong>Undo</strong> in the message that follows puts everything back as it was.</li><li><strong>View (↗):</strong> opens the live page when the site is live and the page isn't a Draft; otherwise the preview. The link always opens something real.</li><li><strong>Preview:</strong> always works, whether the page is live or a Draft. It shows the saved page and needs the person to be signed in.</li><li><strong>Search column:</strong> the number of search problems to fix on each page, Drafts included, so a page can be fixed before it goes live. Pages hidden from search show no count. Only the first 60 pages are counted.</li><li><strong>Names:</strong> a page is shown by its title. A page without a title shows its file name.</li></ul>
+<hr>
+<h2 id="page-actions"><a class="anchor" href="#page-actions" aria-label="Link to this section">#</a>Page actions</h2>
+<div class="tbl"><table><thead><tr><th>Action</th><th>What happens</th><th>Why</th></tr></thead><tbody><tr><td><strong>Duplicate</strong></td><td>A copy at a free address (<code>about-copy</code>), titled "(copy)", saved as a Draft.</td><td>A copy is never public by accident, even a copy of a Protected page.</td></tr><tr><td><strong>Set as home page</strong></td><td>The chosen page becomes the home page. The old home page moves to an address the person types, and menu links follow. Not possible for a Draft, a Protected page or a parent with children.</td><td>The home page is always Published, so the live home page and the list never disagree.</td></tr><tr><td><strong>Delete</strong></td><td>Asks where visitors should go instead (a redirect), but only for a page that was live. A live page comes off the live site at once. The window says how many child pages it has; they stay where they are.</td><td>A redirect only makes sense for an address visitors could reach. No leftover redirects catch a later page.</td></tr><tr><td><strong>Move or rename</strong></td><td>The page's Draft or Protected status moves with it.</td><td>A moved Draft stays a Draft. A new page at an old address starts clean, because a deleted page's status is erased.</td></tr><tr><td><strong>Name checks</strong></td><td>A name whose address is taken is refused, and so is one whose stylesheet would share a file with another page (<code>services/pricing</code> and <code>services-pricing</code>).</td><td>Every page has its own stylesheet named from its address. The person gets a clear message instead of a failed page.</td></tr></tbody></table></div>
+<hr>
+<h2 id="fix-with-ai-seo-panel"><a class="anchor" href="#fix-with-ai-seo-panel" aria-label="Link to this section">#</a>Fix with AI (SEO panel)</h2>
+<p>One button in the editor's SEO panel. It writes the title, description and image descriptions (alt text) a page lacks.</p>
+<ul><li>It only fills what is missing and never changes facts the person gave.</li><li>Every change is shown first; nothing is written until <strong>Apply selected</strong>.</li><li>In one test, a page with 17 SEO problems went from 61 to 92 in one review.</li></ul>
+<hr>
+<h2 id="what-has-been-checked"><a class="anchor" href="#what-has-been-checked" aria-label="Link to this section">#</a>What has been checked</h2>
+<p><strong>Checked against the app's code:</strong></p>
+<ul><li>Status saved per page; the home, "page not found" and maintenance pages refused as Draft or Protected by the server.</li><li>New pages start as Drafts; a live page made a Draft is taken off at once.</li><li>Protected pages use the browser's sign-in box; passwords stored hashed.</li><li>Tick-and-save with Undo, View and Preview links, the Search column.</li><li>Duplicate, Set as home page, Delete with or without a redirect, status moving with a renamed page, name checks.</li><li>Fix with AI writes nothing before Apply selected.</li></ul>
+<p><strong>Not yet checked on a real site:</strong> all of the above was checked in the code, not clicked through on a live site.</p>
+<hr>
+<h2 id="where-the-app-differs-from-the-agreed-rules"><a class="anchor" href="#where-the-app-differs-from-the-agreed-rules" aria-label="Link to this section">#</a>Where the app differs from the agreed rules</h2>
+<p>The owner's rules (2026-12-17) say a few things the app doesn't do yet:</p>
+<ul><li><strong>Names:</strong> the rules say a page is always shown by its title, and "Untitled page" when it has none. The Pages list shows the file name instead, and some screens (Popups) show names made from the file name.</li><li><strong>Moving a parent:</strong> the rules say a parent with children can't be moved. Nothing stops it yet.</li><li><strong>Publishing once:</strong> see <a href="editor-and-publishing.html">editor-and-publishing.md</a>: the Overview's Publish button can still be pressed on a live site.</li></ul>
+    
+    <p class="nohit" id="nohit" hidden>Nothing on this page matches your search.</p>
+  </main>
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li class="l2"><a href="#page-status">Page status</a></li><li class="l2"><a href="#protected-pages">Protected pages</a></li><li class="l2"><a href="#child-pages-parent">Child pages (Parent)</a></li><li class="l2"><a href="#the-list">The list</a></li><li class="l2"><a href="#page-actions">Page actions</a></li><li class="l2"><a href="#fix-with-ai-seo-panel">Fix with AI (SEO panel)</a></li><li class="l2"><a href="#what-has-been-checked">What has been checked</a></li><li class="l2"><a href="#where-the-app-differs-from-the-agreed-rules">Where the app differs from the agreed rules</a></li></ul></aside>
+</div>
+<script>(function(){
+  var menu=document.getElementById('menu'),side=document.getElementById('side');
+  function setMenu(o){menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');side.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+  menu.addEventListener('click',function(){setMenu(!side.classList.contains('open'))});
+  side.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // highlight the paragraph that states "the one rule"
+  document.querySelectorAll('.doc p').forEach(function(p){if(/^the one rule/i.test(p.textContent.trim()))p.classList.add('rule')});
+
+  // scroll spy for both the right-hand list and the sidebar sub-list
+  var heads=[].slice.call(document.querySelectorAll('.doc h2[id],.doc h3[id]'));
+  var links=[].slice.call(document.querySelectorAll('.toc a,.side .sub a'));
+  function spy(){
+    var cur=null,y=innerHeight*0.25;
+    heads.forEach(function(h){if(h.getBoundingClientRect().top<y)cur=h.id});
+    var h2=cur;if(cur){var el=document.getElementById(cur);while(el&&el.tagName!=='H2'){el=el.previousElementSibling}if(el)h2=el.id}
+    links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.classList.toggle('on',a.closest('.side')?id===h2:id===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  // search: highlight matches, dim blocks without one, jump to the first
+  var q=document.getElementById('q'),doc=document.getElementById('doc'),nohit=document.getElementById('nohit');
+  var blocks=[].slice.call(doc.querySelectorAll(':scope > p, :scope > ul, :scope > ol, :scope > .tbl, :scope > h2, :scope > h3, :scope > h4'));
+  function clear(){doc.querySelectorAll('mark').forEach(function(m){m.replaceWith(document.createTextNode(m.textContent))});doc.normalize();blocks.forEach(function(b){b.classList.remove('dim')})}
+  function run(){
+    clear();var t=q.value.trim().toLowerCase();nohit.hidden=true;if(t.length<2)return;
+    var first=null,any=false;
+    blocks.forEach(function(b){
+      if(b.textContent.toLowerCase().indexOf(t)<0){b.classList.add('dim');return}
+      any=true;var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),n,list=[];
+      while(n=w.nextNode())list.push(n);
+      list.forEach(function(n){var s=n.nodeValue,i=s.toLowerCase().indexOf(t);if(i<0)return;var f=document.createDocumentFragment(),p=0;
+        while(i>=0){f.appendChild(document.createTextNode(s.slice(p,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.appendChild(m);if(!first)first=m;p=i+t.length;i=s.toLowerCase().indexOf(t,p)}
+        f.appendChild(document.createTextNode(s.slice(p)));n.parentNode.replaceChild(f,n)});
+    });
+    nohit.hidden=any;if(first)first.scrollIntoView({block:'center'});
+  }
+  var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,180)});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();q.blur()}});
+  addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>
