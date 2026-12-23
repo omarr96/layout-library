@@ -9,6 +9,8 @@ const os = require('os');
 
 const SRC = process.argv[2] || path.join(os.homedir(), 'Desktop/zejify/AI-Builder-SAAS-references-generic/docs/features');
 const OUT = __dirname;
+// Docs kept out of the hosted site for now (still in the source folder).
+const SKIP = ['analytics.md'];
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const slugify = s => s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -18,6 +20,7 @@ function inline(src) {
   let s = src.replace(/`([^`]+)`/g, (_, c) => { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
   s = esc(s).replace(/\\\|/g, '|');
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, h) => {
+    if (SKIP.includes(h.split('#')[0])) return t;
     if (/^[\w-]+\.md(#.*)?$/.test(h)) h = h.replace(/^README\.md/, 'index.html').replace(/\.md/, '.html');
     const ext = /^https?:/.test(h) ? ' target="_blank" rel="noopener"' : '';
     return `<a href="${h}"${ext}>${t}</a>`;
@@ -121,7 +124,7 @@ function renderList(items, a, b) {
   return html + `</${tag}>`;
 }
 
-const files = fs.readdirSync(SRC).filter(f => f.endsWith('.md')).sort((x, y) => (x === 'README.md' ? -1 : y === 'README.md' ? 1 : x.localeCompare(y)));
+const files = fs.readdirSync(SRC).filter(f => f.endsWith('.md') && !SKIP.includes(f)).sort((x, y) => (x === 'README.md' ? -1 : y === 'README.md' ? 1 : x.localeCompare(y)));
 const docs = files.map(f => {
   const parsed = md(fs.readFileSync(path.join(SRC, f), 'utf8'));
   const stat = fs.statSync(path.join(SRC, f));
