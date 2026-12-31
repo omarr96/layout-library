@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media · Feature docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 9h9l4 4v10H10z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--soft:#f7f7fb;--line:#e7e7ef;--ink:#17171f;--body:#3b3b4a;--mute:#6b6b7b;--acc:#4f46e5;--acc-soft:#eef0ff;--code:#f2f2f7;--top:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 20px)}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+code{font:500 max(14px,.86em)/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--code);color:#2b2b8f;padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;white-space:nowrap;flex:none;align-items:center;gap:10px;font-weight:700;color:var(--ink);font-size:16px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--mute);width:280px;cursor:text}
+.search:focus-within{border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.search input{border:0;background:none;outline:0;font:inherit;font-size:15px;color:var(--ink);flex:1;min-width:0}
+kbd{font:500 12px/1 "JetBrains Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:3px 6px;background:#fff;color:var(--mute)}
+.menu{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;flex:none}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);border-radius:2px;content:"";transition:.2s}
+.menu span{top:18px}.menu span::before{left:0;right:0;top:-6px}.menu span::after{left:0;right:0;top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr) 240px;max-width:1440px;margin:0 auto}
+.side,.toc{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow:auto;padding:32px 20px}
+.side{border-right:1px solid var(--line)}
+.side-h,.toc-h{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.side ul,.toc ul{list-style:none;margin:0;padding:0}
+.side>ul>li>a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-weight:500;font-size:15px}
+.side>ul>li>a:hover{background:var(--soft);text-decoration:none}
+.side li.cur>a{background:var(--acc-soft);color:var(--acc);font-weight:600}
+.side .sub{margin:6px 0 10px 12px;border-left:1px solid var(--line)}
+.side .sub a{display:block;padding:5px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.side .sub a:hover,.toc a:hover{color:var(--ink);text-decoration:none}
+.side .sub a.on{color:var(--acc);font-weight:600;border-left:2px solid var(--acc);margin-left:-1px}
+.side-foot{margin:24px 0 0;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mute)}
+.toc{padding-left:8px}
+.toc li a{display:block;padding:4px 0 4px 12px;font-size:14px;line-height:1.45;color:var(--mute);border-left:2px solid transparent}
+.toc li.l3 a{padding-left:24px}
+.toc a.on{color:var(--acc);border-left-color:var(--acc);font-weight:500}
+
+.doc{padding:40px 56px 120px;min-width:0;max-width:900px}
+.doc h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 12px}
+.meta{display:inline-block;margin:0 0 28px;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.5}
+.meta em{font-style:normal}
+.doc h2{font-size:26px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:56px 0 14px}
+.doc h3{font-size:19px;color:var(--ink);margin:36px 0 10px}
+.doc h4{font-size:16px;color:var(--ink);margin:26px 0 8px}
+.doc h2,.doc h3,.doc h4{position:relative}
+.anchor{position:absolute;left:-1.1em;opacity:0;color:var(--mute);font-weight:400;padding-right:.3em}
+h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:1}
+.anchor:hover{text-decoration:none;color:var(--acc)}
+.doc p{margin:0 0 16px}
+.doc strong{color:var(--ink);font-weight:600}
+.doc hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+.doc ul,.doc ol{margin:0 0 18px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--acc)}
+.doc li ul,.doc li ol{margin:6px 0 4px}
+.arr{color:var(--mute)}
+
+.tbl{overflow-x:auto;margin:8px 0 24px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+th{text-align:left;background:var(--soft);color:var(--ink);font-weight:600;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:500;width:26%;min-width:150px}
+table.num td:first-child{width:44px;min-width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+table.num td:nth-child(2){color:var(--ink);font-weight:500;width:36%}
+table.num td:nth-child(2)~td{font-weight:400}
+tr.hl td{background:#fafaff}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+
+/* callout for the "one rule" paragraph */
+.doc p.rule{background:var(--acc-soft);border:1px solid #dcdffd;border-radius:12px;padding:16px 20px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:28px 0}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--body);transition:.2s}
+.card:hover{text-decoration:none;border-color:var(--acc);box-shadow:0 10px 30px -18px rgba(79,70,229,.5);transform:translateY(-2px)}
+.card b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.card span{font-size:15px;line-height:1.55;color:var(--mute);display:block}
+.card i{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+
+mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
+.dim{opacity:.25}
+.nohit{color:var(--mute);font-style:italic}
+
+@media (max-width:1180px){.wrap{grid-template-columns:240px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  :root{--top:56px}
+  .top{padding:0 14px;gap:10px}
+  .menu{display:block}
+  .crumb{display:none}
+  .search{width:auto;flex:1;min-width:0;max-width:none}
+  .search input{font-size:16px}
+  .search kbd{display:none}
+  .wrap{display:block}
+  .side{position:fixed;inset:var(--top) 0 0 0;max-height:none;align-self:stretch;background:#fff;z-index:15;border-right:0;padding:24px 20px;transform:translateX(-100%);transition:transform .25s;visibility:hidden}
+  .side.open{transform:none;visibility:visible}
+  .doc{padding:28px 18px 80px}
+  .doc h1{font-size:30px}
+  .doc h2{font-size:22px;margin-top:44px}
+  .anchor{display:none}
+  td:first-child{min-width:120px}
+}
+.callout{border:1px solid #dcdffd;background:var(--acc-soft);border-radius:12px;padding:16px 20px;margin:0 0 24px}
+.callout.warn{border-color:#f5d48a;background:#fff8e6}
+.callout.warn strong:first-child{color:#8a5a00}
+.callout>*:last-child{margin-bottom:0}
+.callout ol,.callout ul{margin-bottom:12px}
+.toc code,.side code{background:none;padding:0;font:inherit;color:inherit}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Feature docs</a>
+  <span class="crumb">/ Media</span>
+  <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><kbd>/</kbd></label>
+</header>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Docs"><p class="side-h">Features</p><ul><li><a href="index.html">Overview</a></li><li><a href="editor-and-publishing.html">Editor saving and publishing</a></li><li><a href="files.html">Files</a></li><li><a href="inbox.html">Inbox (form messages)</a></li><li><a href="instant-pages.html">Pages that open at once</a></li><li><a href="mcp.html">Zejify MCP (your own AI app)</a></li><li class="cur"><a href="media.html" aria-current="page">Media</a><ul class="sub"><li><a href="#status">Status</a></li><li><a href="#what-it-is-and-why">What it is, and why</a></li><li><a href="#the-screen">The screen</a></li><li><a href="#alt-text-is-the-same-in-media-and-on-the-pages">Alt text is the same in Media and on the pages</a></li><li><a href="#when-a-site-is-deleted">When a site is deleted</a></li><li><a href="#videos-sounds-and-pictures-from-other-websites">Videos, sounds and pictures from other websites</a></li><li><a href="#photos-are-made-light-by-themselves">Photos are made light by themselves</a></li><li><a href="#test-cases-covered">Test cases covered</a></li><li><a href="#different-from-the-design-and-why">Different from the design, and why</a></li><li><a href="#still-open">Still open</a></li></ul></li><li><a href="pages.html">Pages</a></li><li><a href="prompt-parts.html">What you name in the prompt is on the page</a></li><li><a href="seo.html">SEO page (dashboard)</a></li><li><a href="site-settings.html">Site settings</a></li><li><a href="spam-check.html">Spam check (a "Verify you are human" box on forms)</a></li></ul><p class="side-foot">Built from <code>docs/features</code><br>Source updated 2026-12-31</p></nav>
+  <main class="doc" id="doc">
+    <h1>Media</h1>
+    
+    <h2 id="status"><a class="anchor" href="#status" aria-label="Link to this section">#</a>Status</h2>
+<p><strong>Done (2026-12-26).</strong> The Media screen follows the design (<code>docs/editor-dashboard-design/Dashboard-seo.dc.html</code>, "Media"). How files are stored, published and picked in the editor is in <a href="../media.md">../media.md</a>.</p>
+<h2 id="what-it-is-and-why"><a class="anchor" href="#what-it-is-and-why" aria-label="Link to this section">#</a>What it is, and why</h2>
+<p>Every picture, video, sound and document of a site, in one place: to see what is there, give it a clear name and alt text, see where it is used, swap it everywhere at once, and clear out what nothing uses.</p>
+<p><strong>What it does not show:</strong> photos from Unsplash. Pages link to those at Unsplash, so they are not files of the site.</p>
+<p>It works the same however the site was made: AI builder, imported or MCP, by hand, or editor chat.</p>
+<h2 id="the-screen"><a class="anchor" href="#the-screen" aria-label="Link to this section">#</a>The screen</h2>
+<p><strong>Top bar:</strong> Open editor and <strong>Upload</strong>. Anyone who can only look sees no Upload, ticks, or editing.</p>
+<p><strong>Finding things</strong></p>
+<ul><li><strong>Search</strong> by file name or alt text. Press <strong>/</strong> to jump to it.</li><li><strong>Filter</strong>, each with its count: All media, In use, Not in use, Images, Video, Audio (only when there is some), Files, No alt text.</li><li><strong>Order:</strong> newest, name or largest.</li><li><strong>Not in use</strong> shows how many files no page uses, how much space they take, and "Select all".</li></ul>
+<p><strong>A tile</strong> shows the picture (a video its first frame and length, a document its type), the name, and labels only when there is something to say: <strong>Not in use</strong>, <strong>No alt text</strong>.</p>
+<p><strong>Click a tile</strong> and its details slide in from the right:</p>
+<ul><li>Previous and next arrows (also the up and down keys), and the preview.</li><li><strong>Replace:</strong> pick a new file, and every page using the old one gets it. The old file stays in Media.</li><li><strong>File name:</strong> kept tidy as you type (small letters, dashes for spaces). The ending, such as .jpg, cannot be changed.</li><li><strong>Alt text</strong> (pictures only), with a counter up to 125. The star button lets the AI write it from the picture: 1 credit, and nothing is saved until you press Save. Saving also updates every page that shows the picture. A page where someone wrote different words for it keeps them, and the message says so. Publish to put it live.</li><li><strong>Decorative, skip it:</strong> for a picture that says nothing, such as a pattern. It needs no alt text, screen readers pass over it, and neither Media nor SEO counts it as missing.</li><li><strong>Used on:</strong> each page, SEO or the site icon, with a link to it.</li><li>Type, size, dimensions, and the day it was added.</li><li><strong>Delete, Copy link, Download.</strong> While something is changed, Discard and Save take their place, and the panel will not close or move on until one is pressed.</li></ul>
+<p><strong>Several at once:</strong> tick the circle on a tile. Shift-click ticks everything between, Cmd-click (Ctrl on Windows) adds one, Cmd+A ticks all shown, Esc unticks. A dark bar shows how many and their size, with Download and Delete.</p>
+<p><strong>Deleting</strong> always asks first and says which pages use the file. After that, <strong>Undo</strong> shows for 5 seconds; the file is really deleted only when those are over, or at once when you leave the page. After that it cannot be brought back. The live site keeps its copy until the next publish.</p>
+<p><strong>Uploading:</strong> choose one or many. A box in the corner shows each file's progress. A file that fails is listed first and says why, with <strong>Retry</strong>, or <strong>Remove</strong> when trying again would not help (a video or document over 32 MB). The box closes by itself when all went well.</p>
+<p><strong>Uploading from another screen (2026-12-30).</strong> The window that picks a picture (in the editor, and for the logo and favicon in Site settings) shows each file on its way as a tile in its place: the picture, pale, with how much is sent, then "Optimizing…". When it is stored the real tile takes its place. A file that is refused, or is already in Media, is said in a line. Replace here, and the share picture in SEO, show the same count on their buttons.</p>
+<h2 id="alt-text-is-the-same-in-media-and-on-the-pages"><a class="anchor" href="#alt-text-is-the-same-in-media-and-on-the-pages" aria-label="Link to this section">#</a>Alt text is the same in Media and on the pages</h2>
+<ul><li><strong>Changed in Media:</strong> pages follow, unless they have words of their own.</li><li><strong>Written on a page</strong> (the editor, SEO, Fix with AI, the chat): Media takes it when it has none for that picture.</li><li><strong>SEO</strong> has the same "Decorative, skip it" for each picture, and Fix with AI leaves those pictures alone.</li><li>AI apps connected to Zejify can do both (<code>zejify_media_manage</code>, <code>set_alt</code>).</li></ul>
+<h2 id="when-a-site-is-deleted"><a class="anchor" href="#when-a-site-is-deleted" aria-label="Link to this section">#</a>When a site is deleted</h2>
+<p>Its media goes with it: every photo in every size, its published copies and previews. The space is free again. It cannot be brought back. A duplicate of the site has its own files and is not touched.</p>
+<h2 id="videos-sounds-and-pictures-from-other-websites"><a class="anchor" href="#videos-sounds-and-pictures-from-other-websites" aria-label="Link to this section">#</a>Videos, sounds and pictures from other websites</h2>
+<p><strong>What:</strong> a video, sound or picture that a page loads from another website is copied into the site's Media, and the page then uses the copy. The preview, the editor and the live site show the same file.</p>
+<p><strong>Why:</strong> a live site plays and shows only its own files, for safety. The preview took them from anywhere, so a banner video played in the preview and was black on the live site (owner, 2026-12-31).</p>
+<p><strong>How:</strong></p>
+<ul><li>When the AI's site is finished, before it is saved, and again at the start of every publish, so pages written by hand or imported are covered too. Saving one page as Published looks at that page, the header, the footer and the styles.</li><li>Each link is copied once for a site, up to 32 MB. The copy counts as storage and shows in Media.</li><li>When one cannot be copied (removed, too large, storage full), the site is still published, the link stays, and the publish message names the website and says to upload the file in Media.</li><li>Left alone: Unsplash pictures (the live site shows them from Unsplash), YouTube and other embedded frames, fonts, and counting pixels.</li></ul>
+<p><strong>Sites published before 2026-12-31</strong> get this at their next publish.</p>
+<p><strong>Where it is in the code:</strong> <code>packages/site/src/outsideMedia.ts</code> (finds and changes the links), <code>apps/web/src/server/outsideMedia.ts</code> (makes the copies), <code>ownMedia</code> in <code>packages/db/src/publish.ts</code> (runs it before a publish), <code>intoSite</code> in <code>apps/web/src/server/aiBuilder.ts</code>.</p>
+<h2 id="photos-are-made-light-by-themselves"><a class="anchor" href="#photos-are-made-light-by-themselves" aria-label="Link to this section">#</a>Photos are made light by themselves</h2>
+<p><strong>Why:</strong> people upload straight from a phone or camera, and do not know how to make a photo smaller. A heavy photo makes the site slow, above all on phones.</p>
+<p><strong>When a photo is uploaded</strong></p>
+<ul><li><strong>Up to 8 MB:</strong> sent as it is. The box says "Optimizing your photo…".</li><li><strong>Over 8 MB:</strong> the browser makes it smaller first, then sends it. The box says "Large photo. We're making it smaller for you…". Nobody is refused for a large photo.</li><li><strong>It cannot be opened</strong> (a broken file, or a type the browser does not know): it says so and what to do instead.</li><li>AI apps connected to Zejify have no browser step, so for them 8 MB is a firm limit. Videos and documents stay at 32 MB.</li></ul>
+<p><strong>What is kept:</strong> three sizes, all WebP at quality 80: 1920, 1200 and 800 pixels wide. The original is not kept. Media shows one picture. All three count as storage, and deleting the photo deletes all three. Logos, icons, SVG and GIF are left alone, a photo is never made larger, and a size that would save less than a fifth is not made. A picture under 300 KB keeps its own file.</p>
+<p><strong>On the live site:</strong> each visitor's browser takes the size that fits its screen. When the site is published, each page is opened once to see how wide its photos really show; if that cannot be done, the photo counts as full width, so it is never blurry. The first photo loads at once and the ones far down load when the visitor gets near. Unsplash photos get their sizes from Unsplash and take no storage. Only the published copy of a page changes.</p>
+<p><strong>Background photos</strong> (behind a section, set in the CSS) get the same three sizes. A background shown at its own size, two photos in one background, or a stylesheet with a page that could not be measured keeps the full photo.</p>
+<p>Photos uploaded before 2026-12-26 have one size; upload them again to get all three. A live site gets this at its next publish.</p>
+<p><strong>Real numbers</strong> (KB):</p>
+<div class="tbl"><table><thead><tr><th>Photo</th><th>Sent</th><th>1920</th><th>1200 and 800 together</th></tr></thead><tbody><tr><td>Camera photo, 9.3 MB</td><td>718, after the browser step</td><td>145</td><td>100</td></tr><tr><td>Face</td><td>1,891</td><td>83</td><td>66</td></tr><tr><td>Restaurant</td><td>2,492</td><td>321</td><td>218</td></tr><tr><td>Landscape</td><td>1,903</td><td>262</td><td>157</td></tr><tr><td>Picture with text (PNG)</td><td>6,735</td><td>154</td><td>120</td></tr></tbody></table></div>
+<p><strong>Where it is in the code:</strong> <code>apps/web/src/media/photoPrep.ts</code> (browser step), <code>apps/web/src/server/mediaThumb.ts</code> (the sizes), <code>packages/site/src/photoSizes.ts</code> (what the published page says), <code>apps/web/src/server/photoPlaces.ts</code> (how wide photos show), <code>sizePhotos</code> in <code>packages/db/src/publish.ts</code>. Alt text: <code>apps/web/src/media/pageAlt.ts</code> and <code>apps/web/src/server/mediaAlt.ts</code>. Deleting a site: <code>apps/web/src/server/deleteSite.ts</code>.</p>
+<h2 id="test-cases-covered"><a class="anchor" href="#test-cases-covered" aria-label="Link to this section">#</a>Test cases covered</h2>
+<p><strong>Files from other websites, automated:</strong> <code>packages/site/test/outsideMedia.test.ts</code> (which links are found, which are left alone, only those change), <code>packages/db/test/publishOwnMedia.test.ts</code> (the copy goes live, one page or all, the message, never stops a publish), <code>apps/web/test/outsideMedia.test.ts</code> (copied once, header and footer, a file that cannot be copied).</p>
+<p><strong>Photo sizes, automated:</strong> <code>packages/site/test/photoSizes.test.ts</code>, <code>packages/db/test/publishPhotoSizes.test.ts</code> (password pages, publishing one page, copying a site, storage), <code>apps/web/test/photoPrep.test.ts</code> and <code>mediaShrink.test.ts</code>.</p>
+<p><strong>Photo sizes, in a real browser on 2026-12-26</strong>, on a throwaway site:</p>
+<div class="tbl"><table><thead><tr><th>Screen</th><th>Photo in a card</th><th>Full-width photo</th><th>Photo filling a tall top section</th></tr></thead><tbody><tr><td>Normal phone</td><td>800</td><td>800</td><td>1200</td></tr><tr><td>Sharp phone (2x)</td><td>800</td><td>800</td><td>1920</td></tr><tr><td>Very sharp phone (3x)</td><td>1200</td><td>1200</td><td>1920</td></tr><tr><td>Tablet (2x)</td><td>800</td><td>1920</td><td>1920</td></tr><tr><td>Computer</td><td>800</td><td>1920</td><td>1920</td></tr></tbody></table></div>
+<p><strong>Background photos, in a real browser on 2026-12-26</strong>, on a throwaway site. Each screen loaded one file only:</p>
+<div class="tbl"><table><thead><tr><th>Screen</th><th>Behind a card</th><th>Behind a full-width section</th><th>Behind a tall top section</th></tr></thead><tbody><tr><td>Normal phone</td><td>800</td><td>800</td><td>1200</td></tr><tr><td>Sharp phone (2x)</td><td>800</td><td>800</td><td>1920</td></tr><tr><td>Very sharp phone (3x)</td><td>1200</td><td>1200</td><td>1920</td></tr><tr><td>Tablet (2x)</td><td>800</td><td>1920</td><td>1920</td></tr><tr><td>Computer</td><td>800</td><td>1920</td><td>1920</td></tr></tbody></table></div>
+<p><strong>In the running app on 2026-12-26</strong>, on a copy of Bright Studio that was deleted afterwards:</p>
+<div class="tbl"><table><thead><tr><th>Case</th><th>Result</th></tr></thead><tbody><tr><td>Alt text saved in Media</td><td>The page has it; the message says "updated on 1 page"</td></tr><tr><td>A picture with words of its own on the page</td><td>Kept, and counted in the message</td></tr><tr><td>Alt text written on a page, none in Media</td><td>Media has it</td></tr><tr><td>Media took its words from a page, then they are changed in Media</td><td>Pages with those words follow</td></tr><tr><td>Decorative ticked in Media</td><td>Marked on the page; SEO shows it as skipped</td></tr><tr><td>A background photo, published (4.3 s)</td><td>Phone 1200, tablet and computer 1920; nothing missing</td></tr><tr><td>The site is deleted</td><td>None of its files are left; the original site is untouched</td></tr></tbody></table></div>
+<p><strong>Alt text, Decorative, background photos and deleting a site, automated:</strong> <code>apps/web/test/pageAlt.test.ts</code>, <code>apps/web/test/deleteSiteMedia.test.ts</code>, <code>packages/site/test/backgroundSizes.test.ts</code>.</p>
+<p><strong>A copy of a real site (Bright Studio), published through the app on 2026-12-26:</strong> 3 photos uploaded, 9 photos given sizes (3 from Media, 6 from Unsplash), published in 2.8 seconds, nothing missing.</p>
+<div class="tbl"><table><thead><tr><th>Screen</th><th>All pictures, one size</th><th>All pictures, right size</th></tr></thead><tbody><tr><td>Sharp phone (2x)</td><td>1,370 KB</td><td>828 KB</td></tr><tr><td>Very sharp phone (3x)</td><td>1,370 KB</td><td>1,056 KB</td></tr><tr><td>Tablet (2x)</td><td>1,343 KB</td><td>1,005 KB</td></tr><tr><td>Computer</td><td>1,343 KB</td><td>786 KB</td></tr></tbody></table></div>
+<p>A tall top section on a phone shows only the middle of a wide photo, enlarged, so it needs the large file to stay sharp.</p>
+<p><strong>Automated:</strong> <code>apps/web/test/mediaLibrary.test.ts</code> (filters and counts, search, order, file names, "Used on" links, delete wording) and <code>siteScreenRole.test.ts</code> (who can write).</p>
+<p><strong>Checked in the browser on 2026-12-26</strong>, on a test site that was put back afterwards:</p>
+<div class="tbl"><table><thead><tr><th>Case</th><th>Result</th></tr></thead><tbody><tr><td>Upload 3 pictures, a video, a PDF and a 33 MB file together</td><td>5 added; the big one refused with "Over 32 MB"</td></tr><tr><td>The connection drops during an upload, then Retry</td><td>Says why; Retry adds it</td></tr><tr><td>Rename and alt text, then Save</td><td>Saved; the "No alt text" label goes</td></tr><tr><td>Close the panel, or open another screen, with unsaved changes</td><td>Held back, and points to Save and Discard</td></tr><tr><td>Replace a picture a page uses</td><td>The page has the new one</td></tr><tr><td>Delete a file a page uses</td><td>The page is named first, then it is deleted</td></tr><tr><td>Delete 3 files, then Undo</td><td>All 3 back, nothing was deleted</td></tr><tr><td>Delete, then open another screen within 5 seconds</td><td>Deleted</td></tr><tr><td>Copy link and Download</td><td>Right link, right file name</td></tr><tr><td>Desktop (1440) and phone (375)</td><td>Nothing runs off the screen</td></tr></tbody></table></div>
+<p><strong>AI alt text with the real AI, tried on 2026-12-26:</strong> the request reached Claude, which refused the app's key (401), so no text came back. To try again with a working <code>ANTHROPIC_API_KEY</code>.</p>
+<p><strong>Upload tiles:</strong> the words they show are in <code>apps/web/src/media/uploadWords.ts</code>, the tile in <code>apps/web/src/media/parts.tsx</code>.</p>
+<p><strong>Not tested:</strong> a real download of several files at once.</p>
+<h2 id="different-from-the-design-and-why"><a class="anchor" href="#different-from-the-design-and-why" aria-label="Link to this section">#</a>Different from the design, and why</h2>
+<ul><li><strong>No dropping files on the page.</strong> The owner removed dragging on 2026-12-09.</li><li><strong>Folders are not on this screen,</strong> as in the design. Files already in folders all show here; the editor's picker still has its folders.</li></ul>
+<h2 id="still-open"><a class="anchor" href="#still-open" aria-label="Link to this section">#</a>Still open</h2>
+<ul><li>A video or picture from another website that only a script names is not copied.</li><li>Photos in a <code>&lt;picture&gt;</code>, or with sizes the page already chose, are left as they are.</li><li>Sites deleted before 2026-12-26 still have their media stored.</li><li>A way to see the Unsplash photos a site uses.</li></ul>
+    
+    <p class="nohit" id="nohit" hidden>Nothing on this page matches your search.</p>
+  </main>
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li class="l2"><a href="#status">Status</a></li><li class="l2"><a href="#what-it-is-and-why">What it is, and why</a></li><li class="l2"><a href="#the-screen">The screen</a></li><li class="l2"><a href="#alt-text-is-the-same-in-media-and-on-the-pages">Alt text is the same in Media and on the pages</a></li><li class="l2"><a href="#when-a-site-is-deleted">When a site is deleted</a></li><li class="l2"><a href="#videos-sounds-and-pictures-from-other-websites">Videos, sounds and pictures from other websites</a></li><li class="l2"><a href="#photos-are-made-light-by-themselves">Photos are made light by themselves</a></li><li class="l2"><a href="#test-cases-covered">Test cases covered</a></li><li class="l2"><a href="#different-from-the-design-and-why">Different from the design, and why</a></li><li class="l2"><a href="#still-open">Still open</a></li></ul></aside>
+</div>
+<script>(function(){
+  var menu=document.getElementById('menu'),side=document.getElementById('side');
+  function setMenu(o){menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');side.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+  menu.addEventListener('click',function(){setMenu(!side.classList.contains('open'))});
+  side.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // highlight the paragraph that states "the one rule"
+  document.querySelectorAll('.doc p').forEach(function(p){if(/^the one rule/i.test(p.textContent.trim()))p.classList.add('rule')});
+
+  // scroll spy for both the right-hand list and the sidebar sub-list
+  var heads=[].slice.call(document.querySelectorAll('.doc h2[id],.doc h3[id]'));
+  var links=[].slice.call(document.querySelectorAll('.toc a,.side .sub a'));
+  function spy(){
+    var cur=null,y=innerHeight*0.25;
+    heads.forEach(function(h){if(h.getBoundingClientRect().top<y)cur=h.id});
+    var h2=cur;if(cur){var el=document.getElementById(cur);while(el&&el.tagName!=='H2'){el=el.previousElementSibling}if(el)h2=el.id}
+    links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.classList.toggle('on',a.closest('.side')?id===h2:id===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  // search: highlight matches, dim blocks without one, jump to the first
+  var q=document.getElementById('q'),doc=document.getElementById('doc'),nohit=document.getElementById('nohit');
+  var blocks=[].slice.call(doc.querySelectorAll(':scope > p, :scope > ul, :scope > ol, :scope > .tbl, :scope > h2, :scope > h3, :scope > h4'));
+  function clear(){doc.querySelectorAll('mark').forEach(function(m){m.replaceWith(document.createTextNode(m.textContent))});doc.normalize();blocks.forEach(function(b){b.classList.remove('dim')})}
+  function run(){
+    clear();var t=q.value.trim().toLowerCase();nohit.hidden=true;if(t.length<2)return;
+    var first=null,any=false;
+    blocks.forEach(function(b){
+      if(b.textContent.toLowerCase().indexOf(t)<0){b.classList.add('dim');return}
+      any=true;var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),n,list=[];
+      while(n=w.nextNode())list.push(n);
+      list.forEach(function(n){var s=n.nodeValue,i=s.toLowerCase().indexOf(t);if(i<0)return;var f=document.createDocumentFragment(),p=0;
+        while(i>=0){f.appendChild(document.createTextNode(s.slice(p,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.appendChild(m);if(!first)first=m;p=i+t.length;i=s.toLowerCase().indexOf(t,p)}
+        f.appendChild(document.createTextNode(s.slice(p)));n.parentNode.replaceChild(f,n)});
+    });
+    nohit.hidden=any;if(first)first.scrollIntoView({block:'center'});
+  }
+  var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,180)});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();q.blur()}});
+  addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>

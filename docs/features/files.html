@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Files · Feature docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 9h9l4 4v10H10z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--soft:#f7f7fb;--line:#e7e7ef;--ink:#17171f;--body:#3b3b4a;--mute:#6b6b7b;--acc:#4f46e5;--acc-soft:#eef0ff;--code:#f2f2f7;--top:60px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 20px)}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.7 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+code{font:500 max(14px,.86em)/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--code);color:#2b2b8f;padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;white-space:nowrap;flex:none;align-items:center;gap:10px;font-weight:700;color:var(--ink);font-size:16px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--mute);width:280px;cursor:text}
+.search:focus-within{border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.search input{border:0;background:none;outline:0;font:inherit;font-size:15px;color:var(--ink);flex:1;min-width:0}
+kbd{font:500 12px/1 "JetBrains Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:3px 6px;background:#fff;color:var(--mute)}
+.menu{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;flex:none}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);border-radius:2px;content:"";transition:.2s}
+.menu span{top:18px}.menu span::before{left:0;right:0;top:-6px}.menu span::after{left:0;right:0;top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr) 240px;max-width:1440px;margin:0 auto}
+.side,.toc{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow:auto;padding:32px 20px}
+.side{border-right:1px solid var(--line)}
+.side-h,.toc-h{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.side ul,.toc ul{list-style:none;margin:0;padding:0}
+.side>ul>li>a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink);font-weight:500;font-size:15px}
+.side>ul>li>a:hover{background:var(--soft);text-decoration:none}
+.side li.cur>a{background:var(--acc-soft);color:var(--acc);font-weight:600}
+.side .sub{margin:6px 0 10px 12px;border-left:1px solid var(--line)}
+.side .sub a{display:block;padding:5px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.side .sub a:hover,.toc a:hover{color:var(--ink);text-decoration:none}
+.side .sub a.on{color:var(--acc);font-weight:600;border-left:2px solid var(--acc);margin-left:-1px}
+.side-foot{margin:24px 0 0;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mute)}
+.toc{padding-left:8px}
+.toc li a{display:block;padding:4px 0 4px 12px;font-size:14px;line-height:1.45;color:var(--mute);border-left:2px solid transparent}
+.toc li.l3 a{padding-left:24px}
+.toc a.on{color:var(--acc);border-left-color:var(--acc);font-weight:500}
+
+.doc{padding:40px 56px 120px;min-width:0;max-width:900px}
+.doc h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 12px}
+.meta{display:inline-block;margin:0 0 28px;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.5}
+.meta em{font-style:normal}
+.doc h2{font-size:26px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:56px 0 14px}
+.doc h3{font-size:19px;color:var(--ink);margin:36px 0 10px}
+.doc h4{font-size:16px;color:var(--ink);margin:26px 0 8px}
+.doc h2,.doc h3,.doc h4{position:relative}
+.anchor{position:absolute;left:-1.1em;opacity:0;color:var(--mute);font-weight:400;padding-right:.3em}
+h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:1}
+.anchor:hover{text-decoration:none;color:var(--acc)}
+.doc p{margin:0 0 16px}
+.doc strong{color:var(--ink);font-weight:600}
+.doc hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+.doc ul,.doc ol{margin:0 0 18px;padding-left:22px}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--acc)}
+.doc li ul,.doc li ol{margin:6px 0 4px}
+.arr{color:var(--mute)}
+
+.tbl{overflow-x:auto;margin:8px 0 24px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+th{text-align:left;background:var(--soft);color:var(--ink);font-weight:600;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:500;width:26%;min-width:150px}
+table.num td:first-child{width:44px;min-width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+table.num td:nth-child(2){color:var(--ink);font-weight:500;width:36%}
+table.num td:nth-child(2)~td{font-weight:400}
+tr.hl td{background:#fafaff}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+
+/* callout for the "one rule" paragraph */
+.doc p.rule{background:var(--acc-soft);border:1px solid #dcdffd;border-radius:12px;padding:16px 20px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:28px 0}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--body);transition:.2s}
+.card:hover{text-decoration:none;border-color:var(--acc);box-shadow:0 10px 30px -18px rgba(79,70,229,.5);transform:translateY(-2px)}
+.card b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.card span{font-size:15px;line-height:1.55;color:var(--mute);display:block}
+.card i{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--acc)}
+
+mark{background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px}
+.dim{opacity:.25}
+.nohit{color:var(--mute);font-style:italic}
+
+@media (max-width:1180px){.wrap{grid-template-columns:240px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  :root{--top:56px}
+  .top{padding:0 14px;gap:10px}
+  .menu{display:block}
+  .crumb{display:none}
+  .search{width:auto;flex:1;min-width:0;max-width:none}
+  .search input{font-size:16px}
+  .search kbd{display:none}
+  .wrap{display:block}
+  .side{position:fixed;inset:var(--top) 0 0 0;max-height:none;align-self:stretch;background:#fff;z-index:15;border-right:0;padding:24px 20px;transform:translateX(-100%);transition:transform .25s;visibility:hidden}
+  .side.open{transform:none;visibility:visible}
+  .doc{padding:28px 18px 80px}
+  .doc h1{font-size:30px}
+  .doc h2{font-size:22px;margin-top:44px}
+  .anchor{display:none}
+  td:first-child{min-width:120px}
+}
+.callout{border:1px solid #dcdffd;background:var(--acc-soft);border-radius:12px;padding:16px 20px;margin:0 0 24px}
+.callout.warn{border-color:#f5d48a;background:#fff8e6}
+.callout.warn strong:first-child{color:#8a5a00}
+.callout>*:last-child{margin-bottom:0}
+.callout ol,.callout ul{margin-bottom:12px}
+.toc code,.side code{background:none;padding:0;font:inherit;color:inherit}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span></button>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Feature docs</a>
+  <span class="crumb">/ Files</span>
+  <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search this page" aria-label="Search this page"><kbd>/</kbd></label>
+</header>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Docs"><p class="side-h">Features</p><ul><li><a href="index.html">Overview</a></li><li><a href="editor-and-publishing.html">Editor saving and publishing</a></li><li class="cur"><a href="files.html" aria-current="page">Files</a><ul class="sub"><li><a href="#what-is-in-it">What is in it</a></li><li><a href="#the-screen">The screen</a></li><li><a href="#what-keeps-people-safe">What keeps people safe</a></li><li><a href="#why-it-looks-as-it-does">Why it looks as it does</a></li><li><a href="#where-it-is-in-the-code">Where it is in the code</a></li><li><a href="#test-cases-covered">Test cases covered</a></li><li><a href="#still-open">Still open</a></li></ul></li><li><a href="inbox.html">Inbox (form messages)</a></li><li><a href="instant-pages.html">Pages that open at once</a></li><li><a href="mcp.html">Zejify MCP (your own AI app)</a></li><li><a href="media.html">Media</a></li><li><a href="pages.html">Pages</a></li><li><a href="prompt-parts.html">What you name in the prompt is on the page</a></li><li><a href="seo.html">SEO page (dashboard)</a></li><li><a href="site-settings.html">Site settings</a></li><li><a href="spam-check.html">Spam check (a "Verify you are human" box on forms)</a></li></ul><p class="side-foot">Built from <code>docs/features</code><br>Source updated 2026-12-31</p></nav>
+  <main class="doc" id="doc">
+    <h1>Files</h1>
+    
+    <p>The Files screen (Dashboard <span class="arr">→</span> a site <span class="arr">→</span> <strong>Files</strong>) shows the site's own files: its pages, styles, scripts and fonts. They can be opened, changed by hand, moved, and brought back to an earlier version.</p>
+<p><strong>The one rule behind all of it:</strong> these files are the site. The editor, the chat, AI apps, Files and publishing all read and write the same ones, so a change made here shows in the editor, and the other way round.</p>
+<p><strong>Who it is for:</strong> someone who knows a little code, or was given a file to add. Everyone else can do the same work in the editor.</p>
+<hr>
+<h2 id="what-is-in-it"><a class="anchor" href="#what-is-in-it" aria-label="Link to this section">#</a>What is in it</h2>
+<div class="tbl"><table><thead><tr><th>Where</th><th>What</th></tr></thead><tbody><tr><td><code>index.html</code>, <code>about.html</code>…</td><td>One file per page. <code>index.html</code> is the home page.</td></tr><tr><td><code>partials/header.html</code>, <code>partials/footer.html</code></td><td>The site's header and footer, kept once for the whole site. A page that uses them holds a small mark where each goes.</td></tr><tr><td><code>css/</code></td><td>The styles. <code>css/site.css</code> holds the site's colours and fonts; each page has its own file too.</td></tr><tr><td><code>js/</code>, fonts</td><td>Scripts and fonts.</td></tr><tr><td><code>seo.json</code></td><td>The SEO settings.</td></tr></tbody></table></div>
+<p><strong>Pictures, videos, sounds and PDFs are not here.</strong> They live in <a href="media.html">Media</a>. Uploading one here sends it to Media and says so, with a link.</p>
+<hr>
+<h2 id="the-screen"><a class="anchor" href="#the-screen" aria-label="Link to this section">#</a>The screen</h2>
+<p>The list of files is on the left. Opened files are tabs on the right.</p>
+<p><strong>Top bar:</strong> Open editor and <strong>Upload</strong>.</p>
+<p><strong>The list</strong></p>
+<ul><li><strong>Search</strong> by name. Press <strong>/</strong> to jump to it.</li><li><strong>New file</strong> and <strong>New folder</strong> are beside the search. The new one goes into the folder that is picked. Enter makes it, Esc cancels.</li><li>Point at a row for <strong>Rename</strong> and <strong>Delete</strong>.</li><li><strong>Drag</strong> a file onto a folder to move it. Drop files from the computer to upload them.</li><li><strong>Keys:</strong> arrows move through the list, Enter opens, F2 renames, Delete asks to delete.</li></ul>
+<p><strong>An open file</strong></p>
+<ul><li>The code, with find, replace and go to line. <strong>Save</strong> is the button or Ctrl+S (⌘S on a Mac). An unsaved file has a dot on its tab.</li><li><strong>Discard</strong> goes back to the last saved text.</li><li><strong>History</strong> lists the earlier versions. <strong>Restore</strong> makes one of them the newest again; nothing is lost by it. It waits until unsaved changes are saved or discarded.</li><li>A picture that is still among the files shows a preview with its path, type and size, <strong>Copy path</strong> and <strong>Open in new tab</strong>.</li></ul>
+<p><strong>Messages</strong> go away by themselves. An error stays until it is closed.</p>
+<hr>
+<h2 id="what-keeps-people-safe"><a class="anchor" href="#what-keeps-people-safe" aria-label="Link to this section">#</a>What keeps people safe</h2>
+<ul><li><strong>Closing an unsaved file</strong> asks: Don't save, Cancel, or Save. Leaving the page with unsaved changes is held back too.</li><li><strong>Someone else saved the same file meanwhile</strong> (in the editor, or another tab): Files never writes over it silently. It asks: Keep mine, Use theirs, or Decide later.</li><li><strong>Deleting</strong> asks first, and says when a folder takes everything inside it along.</li><li><strong>A deleted file cannot be brought back from this screen:</strong> there is no Undo here. To be able to undo, delete a page on the <a href="pages.html">Pages</a> screen instead.</li><li><strong>Moving or renaming a page</strong> sends visitors from the old address to the new one, for every page in a moved folder too. Menu links are not rewritten here; the redirect catches them. More in <a href="seo.html">seo.md</a>, "Renaming a page on the Files page".</li><li><strong>A mistake in <code>seo.json</code></strong> is refused with the reason, so a typing error cannot break the site's SEO.</li><li><strong>A new page made here</strong> starts as a Draft, as everywhere else (<a href="pages.html">pages.md</a>).</li><li>Someone who may only look can open files, but sees no Upload, New, Rename, Delete or Save.</li></ul>
+<p><strong>Going live:</strong> saving a file does not change the live site. It goes live with the next publish.</p>
+<hr>
+<h2 id="why-it-looks-as-it-does"><a class="anchor" href="#why-it-looks-as-it-does" aria-label="Link to this section">#</a>Why it looks as it does</h2>
+<ul><li><strong>It opens on the home page's code,</strong> not on an empty screen.</li><li><strong>2026-12-30:</strong> it was the only screen that did not look like the rest of the dashboard. It now has the same title, top bar, buttons, icons and question windows. The site's name above the list went, because the path at the top already says it.</li><li>In a delete question the safe answer has the keyboard, so pressing Enter by habit deletes nothing.</li></ul>
+<hr>
+<h2 id="where-it-is-in-the-code"><a class="anchor" href="#where-it-is-in-the-code" aria-label="Link to this section">#</a>Where it is in the code</h2>
+<p><code>apps/web/src/files/</code>: <code>FilesWorkspace.tsx</code> (the screen), <code>FileTreePane.tsx</code> (the list), <code>FileEditorPane.tsx</code> (the tabs and the code), <code>FileHistoryPanel.tsx</code>, <code>FilePreview.tsx</code>, <code>FileModal.tsx</code> (the questions). Saving and versions: <code>packages/db/src/siteFiles.ts</code>. The addresses it calls: <code>apps/web/app/api/v1/sites/[siteId]/files/</code>. Old addresses of moved pages: <code>apps/web/src/server/pageMoves.ts</code>.</p>
+<h2 id="test-cases-covered"><a class="anchor" href="#test-cases-covered" aria-label="Link to this section">#</a>Test cases covered</h2>
+<p><strong>Automated:</strong></p>
+<div class="tbl"><table><thead><tr><th>Case</th><th>Test</th></tr></thead><tbody><tr><td>The list, search, opening a file, the design system note on <code>css/site.css</code></td><td><code>apps/web/test/screens.test.ts</code></td></tr><tr><td>Save by button and by Ctrl+S, Discard</td><td>same</td></tr><tr><td>Changed somewhere else: Keep mine and Use theirs</td><td>same</td></tr><tr><td>New file and folder, Esc, a refused name</td><td>same</td></tr><tr><td>Rename by button and F2, arrow keys, Enter</td><td>same</td></tr><tr><td>Delete asks, Cancel keeps it, its tab closes</td><td>same</td></tr><tr><td>Pictures go to Media, other files to the picked folder, refused files are listed</td><td>same</td></tr><tr><td>Closing with unsaved changes, and leaving the page</td><td>same</td></tr><tr><td>History and Restore</td><td>same</td></tr><tr><td>Someone who may only look</td><td>same</td></tr><tr><td>Who may read and write, versions, uploads, wrong names</td><td><code>apps/web/test/filesRoutes.test.ts</code></td></tr><tr><td>Old address to new, one page and a whole folder</td><td><code>apps/web/test/pageMoves.test.ts</code></td></tr></tbody></table></div>
+<p><strong>One test needs an update:</strong> in <code>filesRoutes.test.ts</code>, "answers /about from about.html" expects a page made in Files to be live after a publish. Since new pages start as Drafts, visitors are sent to Home instead. The app is right; the test is older than that rule.</p>
+<p><strong>Not tested by hand after the new look:</strong> dragging files, and very long lists.</p>
+<h2 id="still-open"><a class="anchor" href="#still-open" aria-label="Link to this section">#</a>Still open</h2>
+<ul><li>An Undo after deleting. The question says "Earlier versions are kept", but this screen has no button to get them back, and a page's are removed after 5 minutes.</li></ul>
+    
+    <p class="nohit" id="nohit" hidden>Nothing on this page matches your search.</p>
+  </main>
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li class="l2"><a href="#what-is-in-it">What is in it</a></li><li class="l2"><a href="#the-screen">The screen</a></li><li class="l2"><a href="#what-keeps-people-safe">What keeps people safe</a></li><li class="l2"><a href="#why-it-looks-as-it-does">Why it looks as it does</a></li><li class="l2"><a href="#where-it-is-in-the-code">Where it is in the code</a></li><li class="l2"><a href="#test-cases-covered">Test cases covered</a></li><li class="l2"><a href="#still-open">Still open</a></li></ul></aside>
+</div>
+<script>(function(){
+  var menu=document.getElementById('menu'),side=document.getElementById('side');
+  function setMenu(o){menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close menu':'Open menu');side.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+  menu.addEventListener('click',function(){setMenu(!side.classList.contains('open'))});
+  side.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // highlight the paragraph that states "the one rule"
+  document.querySelectorAll('.doc p').forEach(function(p){if(/^the one rule/i.test(p.textContent.trim()))p.classList.add('rule')});
+
+  // scroll spy for both the right-hand list and the sidebar sub-list
+  var heads=[].slice.call(document.querySelectorAll('.doc h2[id],.doc h3[id]'));
+  var links=[].slice.call(document.querySelectorAll('.toc a,.side .sub a'));
+  function spy(){
+    var cur=null,y=innerHeight*0.25;
+    heads.forEach(function(h){if(h.getBoundingClientRect().top<y)cur=h.id});
+    var h2=cur;if(cur){var el=document.getElementById(cur);while(el&&el.tagName!=='H2'){el=el.previousElementSibling}if(el)h2=el.id}
+    links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.classList.toggle('on',a.closest('.side')?id===h2:id===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  // search: highlight matches, dim blocks without one, jump to the first
+  var q=document.getElementById('q'),doc=document.getElementById('doc'),nohit=document.getElementById('nohit');
+  var blocks=[].slice.call(doc.querySelectorAll(':scope > p, :scope > ul, :scope > ol, :scope > .tbl, :scope > h2, :scope > h3, :scope > h4'));
+  function clear(){doc.querySelectorAll('mark').forEach(function(m){m.replaceWith(document.createTextNode(m.textContent))});doc.normalize();blocks.forEach(function(b){b.classList.remove('dim')})}
+  function run(){
+    clear();var t=q.value.trim().toLowerCase();nohit.hidden=true;if(t.length<2)return;
+    var first=null,any=false;
+    blocks.forEach(function(b){
+      if(b.textContent.toLowerCase().indexOf(t)<0){b.classList.add('dim');return}
+      any=true;var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT),n,list=[];
+      while(n=w.nextNode())list.push(n);
+      list.forEach(function(n){var s=n.nodeValue,i=s.toLowerCase().indexOf(t);if(i<0)return;var f=document.createDocumentFragment(),p=0;
+        while(i>=0){f.appendChild(document.createTextNode(s.slice(p,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.appendChild(m);if(!first)first=m;p=i+t.length;i=s.toLowerCase().indexOf(t,p)}
+        f.appendChild(document.createTextNode(s.slice(p)));n.parentNode.replaceChild(f,n)});
+    });
+    nohit.hidden=any;if(first)first.scrollIntoView({block:'center'});
+  }
+  var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,180)});
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();q.blur()}});
+  addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>

@@ -10597,7 +10597,7 @@ window.DESIGNS = {
       "cat": "docs",
       "slug": "feature-docs",
       "title": "Feature docs · AI Builder",
-      "desc": "Feature docs for the AI Builder (Site settings, Inbox, Spam check, SEO, Pages, Editor & publishing, MCP): what each feature is, how it works for each way a site is made, and what is tested. Sidebar, on-page contents, search. Built from the Markdown in docs/features.",
+      "desc": "Feature docs for the AI Builder (Site settings, Inbox, Spam check, SEO, Pages, Editor & publishing, MCP, Media, Files, prompt parts, instant pages): what each feature is, how it works for each way a site is made, and what is tested. Sidebar, on-page contents, search. Built from the Markdown in docs/features.",
       "tags": [
         "Docs"
       ],
@@ -10634,6 +10634,22 @@ window.DESIGNS = {
         {
           "label": "Spam check",
           "href": "docs/features/spam-check.html"
+        },
+        {
+          "label": "Media",
+          "href": "docs/features/media.html"
+        },
+        {
+          "label": "Files",
+          "href": "docs/features/files.html"
+        },
+        {
+          "label": "Prompt parts on the page",
+          "href": "docs/features/prompt-parts.html"
+        },
+        {
+          "label": "Pages that open at once",
+          "href": "docs/features/instant-pages.html"
         }
       ]
     }
